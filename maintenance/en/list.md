@@ -363,6 +363,7 @@ The following entries are ordered by gojūon. See [Gojūon sorting rules](五十
 - Hikaru Miyanishi
 - Haru Minami
 - MINAMO
+- Rena Misumi
 
 ### Me column (め段)
 

@@ -29,3 +29,4 @@ This column lists actresses whose stage name begins with み (row ま, column �
 - [Kanna Misaki](美咲かんな.md)
 - [MINAMO](MINAMO.md)
 - [Haru Minami](みなみ羽琉.md)
+- [Rena Misumi](美澄れな.md)
