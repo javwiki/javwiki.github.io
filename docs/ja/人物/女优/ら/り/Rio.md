@@ -1,11 +1,11 @@
 ---
 tags: [C杯, T-POWERS, MAX-A, S1, IdeaPocket]
-thumbnail: https://i.namu.wiki/i/_4XxbpPbgO-XuGaqKIK7eFfgEk369tcMWuXQbHw6GQ-ngU5AjaQsUJdPg4MDwye8g-JZh9ZOntHgLDAYJlYrvWKjUUn_M43UGjk7yYRg7aU_hysTTHwUdIqSHX3FAJ_fSMJ-Moo8gm5oclIxvCTqKQ.webp
+thumbnail: "https://www.javdatabase.com/idolimages/full/rio.webp"
 ---
 
 # Rio
 
-<img src="https://i.namu.wiki/i/_4XxbpPbgO-XuGaqKIK7eFfgEk369tcMWuXQbHw6GQ-ngU5AjaQsUJdPg4MDwye8g-JZh9ZOntHgLDAYJlYrvWKjUUn_M43UGjk7yYRg7aU_hysTTHwUdIqSHX3FAJ_fSMJ-Moo8gm5oclIxvCTqKQ.webp" alt="Rio" class="actress-photo" style="float: right; max-width: 280px; margin-left: 20px; border-radius: 8px;" />
+<img src="https://www.javdatabase.com/idolimages/full/rio.webp" alt="Rio" class="actress-photo" style="float: right; max-width: 280px; margin-left: 20px; border-radius: 8px;" />
 
 ## 基本情報
 
@@ -67,3 +67,4 @@ Rio（りお）は1986年10月29日生まれ、東京都出身、T-POWERS所属�
 - <https://zh.wikipedia.org/wiki/Rio_(AV女优)>
 - <https://ja.wikipedia.org/wiki/Rio_(AV女優)>
 - <https://www.wikidata.org/wiki/Q2426408>
+- [画像出典](https://www.javdatabase.com/idols/rio/)
