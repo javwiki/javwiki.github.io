@@ -44,7 +44,7 @@ Emergency contraception is a post-coital backup, not a substitute for ongoing co
 
 ## What STI testing can and cannot guarantee
 
-The AV industry has no single statutory testing regime. In a 2017 conversation, male performer [Shimiken](../人物/男优/清水健.md) (Ken Shimizu) said he was tested every two weeks, while actresses had “no rules on testing”; later, the policy changed to requiring a test result before shooting. Throat gonorrhoea and chlamydia were said to be common in the industry. [Nikkei Medical: a male performer and an infectious disease specialist](https://medical.nikkeibp.co.jp/leaf/all/cadetto/tuusin/201706/551486_2.html)
+The AV industry has no single statutory testing regime. In a 2017 conversation, male performer [Shimiken](../人物/男优/さ/清水健.md) (Ken Shimizu) said he was tested every two weeks, while actresses had “no rules on testing”; later, the policy changed to requiring a test result before shooting. Throat gonorrhoea and chlamydia were said to be common in the industry. [Nikkei Medical: a male performer and an infectious disease specialist](https://medical.nikkeibp.co.jp/leaf/all/cadetto/tuusin/201706/551486_2.html)
 
 The AV Human Rights and Ethics Organization, a third-party body founded in 2017, handles industry self-regulation and consultation. In September 2018, an actress's HIV infection was found through performer testing, and the organization notified those concerned in October. Reporting said the infection did not occur during a shoot and that no spread to contacts was identified. [Asahi Shimbun withnews: HIV disclosure](https://withnews.jp/article/f0181025003qq000000000000000W05s10101qq000018209A)
 

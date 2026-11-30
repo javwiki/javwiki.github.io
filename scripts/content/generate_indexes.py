@@ -130,8 +130,14 @@ def navigation(base: Path, folder: Path | None = None) -> list:
     if index.is_file():
         entries.append(index.relative_to(base).as_posix())
     preferred = SECTION_ORDER if folder == base else CHILD_ORDER.get(folder.name, ())
-    if folder.name == "女优":
+    if folder.name in {"女优", "男优"}:
         preferred = ROW_ORDER
+    elif folder.parent.name == "男优":
+        preferred = re.findall(
+            r"^- \[[^\]\n]+\]\(([^/)\n]+\.md)\)$",
+            index.read_text(encoding="utf-8"),
+            re.M,
+        )
     order = {name: number for number, name in enumerate(preferred)}
     for child in sorted(
         folder.iterdir(), key=lambda p: (order.get(p.name, len(order)), p.name)

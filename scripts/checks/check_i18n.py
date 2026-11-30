@@ -247,12 +247,11 @@ def unprotected_problems(language: str, relative: Path, text: str) -> list[str]:
 
 
 def segment_index_problems(language: str) -> list[str]:
-    """Every `.md` in `人物/女优/{row}/{col}/` must be listed by that segment's index."""
+    """Every actor or actress profile must be listed by its directory index."""
     problems = []
     base = ROOT / language
-    for directory in sorted(
-        path for path in base.glob("人物/女优/*/*") if path.is_dir()
-    ):
+    directories = (*base.glob("人物/女优/*/*"), *base.glob("人物/男优/*"))
+    for directory in sorted(path for path in directories if path.is_dir()):
         index = directory / "index.md"
         relative = directory.relative_to(base)
         if not index.is_file():
