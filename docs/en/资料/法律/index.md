@@ -20,7 +20,7 @@ This directory collects the Japanese laws and regulations related to the AV indu
 | [職業安定法](職業安定法.md) | Employment Security Act | 1 December 1947 | Regulates job placement and employment services |
 | [労働者派遣法](労働者派遣法.md) | Worker Dispatch Act | 1 July 1986 | Regulates the dispatching of workers |
 | [人身売買禁止条約](人身売買禁止条約.md) | Convention against human trafficking | 25 July 1951 (international) | An international convention banning the trade in persons |
-| [リベンジポルノ防止法](リベンジポルノ防止法.md) | Revenge-porn prevention law | 27 November 2014 | Bans non-consensual distribution of intimate images |
+| [リベンジポルノ防止法](リベンジポルノ防止法.md) | Revenge-porn prevention law | 27 November 2014 | Restricts public distribution of legally defined private sexual images when the subject can be identified |
 
 Dates distinguish original commencement, phased commencement and international treaty entry into force; they are not necessarily the commencement dates of every current provision. Chapter II and related provisions of the Anti-Prostitution Act took effect on 1 April 1958, and the private sexual images law also had phased commencement. Individual entries link to statutory texts and official explanations.
 
@@ -45,7 +45,7 @@ Dates distinguish original commencement, phased commencement and international t
 
 ### Regulation of image distribution
 
-- [リベンジポルノ防止法](リベンジポルノ防止法.md) - bans the distribution of intimate images
+- [リベンジポルノ防止法](リベンジポルノ防止法.md) - restricts public distribution of legally defined private sexual images when the subject can be identified
 
 ### International conventions
 
