@@ -42,9 +42,10 @@ class ImageParser(HTMLParser):
 
 def image_references(content: str) -> list[dict[str, str]]:
     references: list[dict[str, str]] = []
-    if content.startswith("---\n"):
-        _, front, content = content.split("---", 2)
-        metadata = yaml.safe_load(front) or {}
+    front = re.match(r"\A---\n(.*?)^---(?:\n|\Z)", content, re.MULTILINE | re.DOTALL)
+    if front:
+        metadata = yaml.safe_load(front[1]) or {}
+        content = content[front.end() :]
         thumbnail = metadata.get("thumbnail")
         if thumbnail:
             references.append({"kind": "thumbnail", "url": str(thumbnail), "alt": ""})

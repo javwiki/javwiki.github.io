@@ -1,9 +1,12 @@
 ---
 tags: []
 verified_at: '2026-11-23'
+thumbnail: "https://www.javdatabase.com/idolimages/full/minamo.webp"
 ---
 
 # MINAMO
+
+<img src="https://www.javdatabase.com/idolimages/full/minamo.webp" alt="MINAMO" class="actress-photo" style="float: right; max-width: 280px; margin-left: 20px; border-radius: 8px;" />
 
 日本のモデル、AV女優、グラビアアイドル。以下の資料は日本語版Wikipediaと記載の出典に基づき、ランキングを人物資料の代わりには用いない。
 
@@ -72,3 +75,4 @@ MINAMOは2000年生まれ、京都府出身の日本のモデル、AV女優、�
 
 - [日本語版Wikipedia](https://ja.wikipedia.org/wiki/MINAMO_(%E3%83%A2%E3%83%87%E3%83%AB))
 - [FANZA 女優ページ](https://video.dmm.co.jp/av/list/?actress=1069697)
+- [画像出典](https://www.javdatabase.com/idols/minamo/)

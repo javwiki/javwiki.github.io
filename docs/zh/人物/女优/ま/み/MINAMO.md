@@ -1,9 +1,12 @@
 ---
 tags: []
 verified_at: '2026-11-23'
+thumbnail: "https://www.javdatabase.com/idolimages/full/minamo.webp"
 ---
 
 # MINAMO
+
+<img src="https://www.javdatabase.com/idolimages/full/minamo.webp" alt="MINAMO" class="actress-photo" style="float: right; max-width: 280px; margin-left: 20px; border-radius: 8px;" />
 
 日本模特、AV女优、写真偶像。以下资料据日文维基百科与所列来源整理，排名不作为人物资料使用。
 
@@ -73,3 +76,4 @@ MINAMO，2000年生于京都府，日本模特、AV女优、写真偶像，テ�
 
 - [日文维基百科](https://ja.wikipedia.org/wiki/MINAMO_(%E3%83%A2%E3%83%87%E3%83%AB))
 - [FANZA 演员页](https://video.dmm.co.jp/av/list/?actress=1069697)
+- [图片来源](https://www.javdatabase.com/idols/minamo/)

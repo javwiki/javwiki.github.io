@@ -9,9 +9,9 @@ def test_all_reference_types_without_claiming_visual_verification(
     tmp_path: Path,
 ) -> None:
     body = """---
-thumbnail: https://example.test/portrait.jpg
+thumbnail: "https://example.test/portrait---2026.jpg"
 ---
-<img src='https://example.test/portrait.jpg' alt="Person" />
+<img src='https://example.test/portrait---2026.jpg' alt="Person" />
 ![Portrait](https://example.test/other.png)
 ![Archive][photo]
 [photo]: https://example.test/archive.jpg

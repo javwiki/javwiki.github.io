@@ -1,9 +1,12 @@
 ---
 tags: []
 verified_at: '2026-11-23'
+thumbnail: "https://www.javdatabase.com/idolimages/full/minamo.webp"
 ---
 
 # MINAMO
+
+<img src="https://www.javdatabase.com/idolimages/full/minamo.webp" alt="MINAMO" class="actress-photo" style="float: right; max-width: 280px; margin-left: 20px; border-radius: 8px;" />
 
 A Japanese model, adult-film actress and gravure idol. The information below follows Japanese Wikipedia and the sources listed; rankings are not used as biographical evidence.
 
@@ -72,3 +75,4 @@ This entry draws mainly on Japanese Wikipedia's "MINAMO (モデル)" (accessed 2
 
 - [Japanese Wikipedia](https://ja.wikipedia.org/wiki/MINAMO_(%E3%83%A2%E3%83%87%E3%83%AB))
 - [FANZA performer page](https://video.dmm.co.jp/av/list/?actress=1069697)
+- [Image source](https://www.javdatabase.com/idols/minamo/)
