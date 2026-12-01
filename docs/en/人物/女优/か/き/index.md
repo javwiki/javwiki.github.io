@@ -12,6 +12,7 @@ This column lists actresses whose stage name begins with き (row か, column �
 - [Kanon Kimiiro](君色花音.md)
 - [Koko Kimino](君野ここ.md)
 - [Rino Kirishima](桐嶋りの.md)
+- [Sakura Kiryu](桐生さくら.md)
 - [Airi Kijima](希岛爱理.md)
 - [Kimura Ako](木村愛心.md)
 - [Karin Kitaoka](北岡果林.md)

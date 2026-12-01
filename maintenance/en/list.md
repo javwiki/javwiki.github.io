@@ -111,6 +111,7 @@ The following entries are ordered by gojūon. See [Gojūon sorting rules](五十
 - Kanon Kimiiro
 - Koko Kimino
 - Rino Kirishima
+- Sakura Kiryu
 - Airi Kijima
 - Kimura Ako
 - Karin Kitaoka
