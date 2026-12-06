@@ -6,7 +6,7 @@
 scripts/
 ├── build_site.sh         # 手动三语严格构建与校验入口
 ├── checks/               # 源内容和生成站点的校验
-├── content/              # 分类索引与导航生成
+├── content/              # 分类索引、导航生成与图片镜像
 ├── i18n/                 # 翻译装配、显示名和五十音索引维护
 └── legacy/               # 归档的一次性抓取与修复脚本
 ```
@@ -21,9 +21,10 @@ scripts/
 | `i18n/en_index_pages.py` | 重建英文五十音行段索引和维护列表标题。 |
 | `i18n/en_fix_name_openings.py` | 修正文首的英文显示名；`--check` 只报告。 |
 | `checks/audit_images.py` | 清点当前三语全部 Markdown 中的 thumbnail、HTML、srcset、Markdown图片及引用式图片，报告缺图、三语差异、缩略图与正文不一致、缺少alt。拒绝空内容树；不把清点结果当作远程或视觉审查。`--output /tmp/image-inventory.json`可导出逐页记录。 |
+| `content/mirror_images.py` | 把外链图片下载到 GitHub Release `images`，校验图片类型、写入 `maintenance/image-assets.json` 并改写三语页面；`--check` 离线检查是否有外链或清单缺失，`--check --verify` 再确认 release 资源存在。 |
 | `i18n/assemble_actress.py` | 装配英文女优条目的 front matter 和图片，再检查结构；`--check` 只报告。 |
 
-CI 按官方示例通过 `pip install zensical` 安装并直接执行三语普通构建、部署，不读取本地维护的 `uv.lock`，不调用本目录中的校验脚本。`build_site.sh` 保留为手动完整校验入口。
+CI 通过 `pip install zensical pyyaml` 安装构建依赖，发布前执行 `mirror_images.py --check`；独立的 Images workflow 在内容或清单变化时执行 `--check --verify`。CI 不读取本地维护的 `uv.lock`，不调用其他维护脚本；`build_site.sh` 保留为手动完整校验入口。
 
 每次 push 前，先完成修改；新增或移动页面、调整标题或关系元数据后，先生成索引与导航。随后从仓库根目录依次执行完整校验、测试、Ruff、依赖审计和差异检查：
 
@@ -50,5 +51,14 @@ git diff --check
 ```bash
 uv run --locked --no-dev python scripts/checks/audit_images.py --output /tmp/image-inventory.json
 ```
+
+内容图片本身存放在 GitHub Release `images`，页面只引用 release 下载地址，来源、哈希和引用页面记录在 `maintenance/image-assets.json`。新增外链图片后先发布，再做离线检查：
+
+```bash
+uv run --locked --no-dev python scripts/content/mirror_images.py --publish
+uv run --locked --no-dev python scripts/content/mirror_images.py --check
+```
+
+`--publish` 需要已登录且对仓库有写权限的 `gh`。详细流程和失败处理见[图片存放与 CI](../maintenance/image-hosting.md)。
 
 [2026-10-11审查记录](../maintenance/image-audit-20261011.md)分别保存清点、访问、实际查看与来源核验范围。旧`legacy/audit_images.py`已转到当前入口，不再扫描迁移前的`src/`目录。

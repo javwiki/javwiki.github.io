@@ -5,10 +5,12 @@ number: EBOD-613
 studio: E-BODY
 release_date: 2017年12月23日
 tags: [业余, 巨乳, 第一人称摄影, 各种职业]
-thumbnail: https://c0.jdbstatic.com/samples/9d/9DBm6_l_0.jpg
+thumbnail: https://github.com/javwiki/javwiki.github.io/releases/download/images/bb7d126f0c3dc781c8ba.jpg
 ---
 
 # EBOD-613
+
+<img src="https://github.com/javwiki/javwiki.github.io/releases/download/images/bb7d126f0c3dc781c8ba.jpg" alt="EBOD-613" class="work-cover" style="float: right; max-width: 280px; margin-left: 20px; border-radius: 8px;" />
 
 ## 基本信息
 

@@ -16,6 +16,18 @@ After adding or moving pages, or changing classification metadata, regenerate in
 uv run --locked --no-dev python scripts/content/generate_indexes.py
 ```
 
+## Image hosting
+
+Content images are not tracked in Git. Actress portraits, work covers, and similar images are stored as assets on the GitHub Release `images`, and each page's `thumbnail:` and body `<img>` point to `https://github.com/javwiki/javwiki.github.io/releases/download/images/<hash>.<ext>`. The original source URL, SHA-256, byte size, and referencing pages are recorded in `maintenance/image-assets.json`.
+
+After adding an external image, first confirm the person, source, and permission with [Adding actress images](.reasonix/skills/add-actress-images/SKILL.md), then run:
+
+```bash
+uv run --locked --no-dev python scripts/content/mirror_images.py --publish
+```
+
+The script downloads and validates the image type, uploads it to the release, rewrites the three language trees, and updates the manifest. If a source is unreachable, it lists the failure and does not rewrite that URL. Use `--check` for the offline check; the Images workflow additionally runs `--check --verify` to confirm that release assets still exist. See [Image hosting and CI](maintenance/image-hosting.md) for the full policy.
+
 ## Local preview
 
 Local tools or scraping tasks that need a proxy with a Japanese exit IP can use the [Docker proxy configuration](docker/japan-vpn/README.md). Supply your own subscription for Japanese proxy nodes.
@@ -47,11 +59,11 @@ Translation methods, structural requirements, quality limitations, and ongoing m
 
 CI follows the [official Zensical GitHub Pages workflow](https://zensical.org/docs/publish-your-site/), defined in [.github/workflows/zensical.yml](.github/workflows/zensical.yml): configure Pages, check out the repository, install Python and dependencies, build the three editions sequentially, upload the entire `site/` directory, and deploy. Publishing runs on pushes to `master` or `main`. Set the repository’s Pages publishing source to **GitHub Actions**.
 
-Build Japanese into `site/` first, then Chinese into `site/zh/` and English into `site/en/`. CI does not invoke maintenance scripts or run index checks, cross-language validation, HTML link checks, pytest, Ruff, or dependency audits. It also omits `--strict` and build caching. Maintainers run these checks manually. CI uses `ubuntu-latest`, Python `3.x`, and Actions major-version tags, and runs `pip install zensical` directly. It does not use `uv.lock`, exact version pins, manual triggers, or additional branch guards. The only adaptation of the official example is expanding its single build into three language builds.
+Build Japanese into `site/` first, then Chinese into `site/zh/` and English into `site/en/`. CI does not invoke other maintenance scripts or run index checks, cross-language validation, HTML link checks, pytest, Ruff, or dependency audits. It also omits `--strict` and build caching; maintainers run those checks manually. Before deployment CI runs `mirror_images.py --check` to reject external image links, and the separate [Images workflow](.github/workflows/images.yml) runs `--check --verify` to confirm release assets still exist. CI uses `ubuntu-latest`, Python `3.x`, and Actions major-version tags, and runs `pip install zensical pyyaml` directly. It does not use `uv.lock`, exact version pins, manual triggers, or additional branch guards.
 
 ## Validation before pushing
 
-Before every `git push`, finish your changes. If pages were added or moved, or classification metadata changed, regenerate indexes and navigation first. Run the following checks in order from the repository root. Once all checks pass, inspect the working tree, stage only the intended files, commit, and push. Fix any failed check and rerun it. If you make further edits after validation, rerun the affected checks. CI only builds and publishes after a push; it does not replace validation before pushing.
+Before every `git push`, finish your changes. If pages were added or moved, or classification metadata changed, regenerate indexes and navigation first. Run the following checks in order from the repository root. Once all checks pass, inspect the working tree, stage only the intended files, commit, and push. Fix any failed check and rerun it. If you make further edits after validation, rerun the affected checks. After a push, CI builds, checks image references, and publishes; it does not replace validation before pushing.
 
 `./scripts/build_site.sh` is the manual full-validation entry point: check that indexes and navigation are up to date, validate the three content trees, build all editions in strict mode, then check generated links, anchors, language switching, and size budgets. It does not deploy and is not called by CI.
 

@@ -6,6 +6,8 @@
 maintenance/
 ├── README.md
 ├── TRANSLATION.md        # 翻译、三语结构契约与历史记录
+├── image-hosting.md      # Release 图片存放、发布与 CI 策略
+├── image-assets.json     # 图片原始 URL、哈希、大小与引用页面
 ├── todo.md               # 建设计划与执行记录
 ├── ja_name_map.json      # 中文文件名与日文艺名对照
 ├── zh/                  # 中文维护资料
@@ -68,4 +70,4 @@ relationships:
 
 ## 自动发布与手动校验
 
-[发布 workflow](../.github/workflows/zensical.yml) 采用 [Zensical 官方 GitHub Pages 流程](https://zensical.org/docs/publish-your-site/)，在推送到 `master` 或 `main` 时依次构建日文、中文、英文，上传 `site/` 并部署。除三语构建外，workflow 与官方示例一致：使用 `ubuntu-latest`、Python `3.x`、Actions 主版本标签和 `pip install zensical`，不读取 `uv.lock`，不增加手动触发或分支判断。CI 只构建和发布，不自动检查索引、三语结构、生成页面链接，不运行 pytest、Ruff、pip-audit 或 `--strict`。`scripts/build_site.sh` 保留为手动完整校验入口；维护者须在每次 push 前完成上述校验，通过后再提交、推送。
+[发布 workflow](../.github/workflows/zensical.yml) 采用 [Zensical 官方 GitHub Pages 流程](https://zensical.org/docs/publish-your-site/)，在推送到 `master` 或 `main` 时依次构建日文、中文、英文，上传 `site/` 并部署。除三语构建外，workflow 使用 `ubuntu-latest`、Python `3.x`、Actions 主版本标签和 `pip install zensical pyyaml`，不读取 `uv.lock`，不增加手动触发或分支判断。CI 只增加图片引用离线检查，不自动检查索引、三语结构、生成页面链接，不运行 pytest、Ruff、pip-audit 或 `--strict`；独立的 [Images workflow](../.github/workflows/images.yml) 负责校验 Release 图片资源存在。图片发布流程见[图片存放与 CI](image-hosting.md)。`scripts/build_site.sh` 保留为手动完整校验入口；维护者须在每次 push 前完成上述校验，通过后再提交、推送。

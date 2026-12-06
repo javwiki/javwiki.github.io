@@ -1,12 +1,12 @@
 ---
 tags: []
 verified_at: '2026-11-23'
-thumbnail: "https://www.javdatabase.com/idolimages/full/minamo.webp"
+thumbnail: "https://github.com/javwiki/javwiki.github.io/releases/download/images/33e7d9870ddbb2519848.webp"
 ---
 
 # MINAMO
 
-<img src="https://www.javdatabase.com/idolimages/full/minamo.webp" alt="MINAMO" class="actress-photo" style="float: right; max-width: 280px; margin-left: 20px; border-radius: 8px;" />
+<img src="https://github.com/javwiki/javwiki.github.io/releases/download/images/33e7d9870ddbb2519848.webp" alt="MINAMO" class="actress-photo" style="float: right; max-width: 280px; margin-left: 20px; border-radius: 8px;" />
 
 A Japanese model, adult-film actress and gravure idol. The information below follows Japanese Wikipedia and the sources listed; rankings are not used as biographical evidence.
 

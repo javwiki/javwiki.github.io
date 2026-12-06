@@ -1,10 +1,10 @@
 ---
 tags: [Q杯, ハーベスターズ, SOD, MOODYZ, OPPAI, E-BODY, 溜池ゴロー, Attackers]
-thumbnail: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Hitomi_Tanaka_2017.jpg/500px-Hitomi_Tanaka_2017.jpg
+thumbnail: https://github.com/javwiki/javwiki.github.io/releases/download/images/6fa4a8111abe1708e707.jpg
 ---
 # Hitomi
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Hitomi_Tanaka_2017.jpg/500px-Hitomi_Tanaka_2017.jpg" alt="Hitomi" class="actress-photo" style="float: right; max-width: 280px; margin-left: 20px; border-radius: 8px;" />
+<img src="https://github.com/javwiki/javwiki.github.io/releases/download/images/6fa4a8111abe1708e707.jpg" alt="Hitomi" class="actress-photo" style="float: right; max-width: 280px; margin-left: 20px; border-radius: 8px;" />
 
 
 ## Basic information

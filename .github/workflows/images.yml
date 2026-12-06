@@ -1,0 +1,30 @@
+name: Images
+
+on:
+  push:
+    branches:
+      - master
+      - main
+    paths:
+      - "docs/**/*.md"
+      - "maintenance/image-assets.json"
+      - "scripts/content/mirror_images.py"
+      - "scripts/checks/audit_images.py"
+      - ".github/workflows/images.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v6
+        with:
+          python-version: 3.x
+      - run: pip install pyyaml
+      - run: python scripts/content/mirror_images.py --check --verify
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

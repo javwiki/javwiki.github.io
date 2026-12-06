@@ -43,7 +43,11 @@ def test_ci_uses_the_official_runtime_and_actions() -> None:
         "actions/deploy-pages@v5",
     ]
     assert (
-        next(step["run"] for step in steps if "run" in step) == "pip install zensical"
+        next(step["run"] for step in steps if "run" in step)
+        == "pip install zensical pyyaml"
+    )
+    assert "python scripts/content/mirror_images.py --check" in "\n".join(
+        step.get("run", "") for step in steps
     )
 
 
@@ -73,8 +77,9 @@ def test_ci_builds_all_languages_without_running_manual_checks() -> None:
 def test_build_uses_the_locked_runtime_without_development_tools() -> None:
     build_script = BUILD_SCRIPT.read_text(encoding="utf-8")
 
-    assert build_script.count("uv run --locked --no-dev") == 7
+    assert build_script.count("uv run --locked --no-dev") == 8
     assert "python scripts/checks/audit_images.py" in build_script
+    assert "python scripts/content/mirror_images.py --check" in build_script
     assert "uvx" not in build_script
 
 
@@ -112,3 +117,17 @@ def test_navigation_covers_every_page_once_in_each_language() -> None:
         assert set(paths) == expected
         assert len(paths) == len(expected)
         assert not (base / "_meta").exists()
+
+
+def test_image_workflow_verifies_release_assets() -> None:
+    workflow = yaml.load(
+        (ROOT / ".github" / "workflows" / "images.yml").read_text(encoding="utf-8"),
+        Loader=yaml.BaseLoader,
+    )
+    commands = "\n".join(
+        step.get("run", "") for step in workflow["jobs"]["verify"]["steps"]
+    )
+
+    assert workflow["permissions"]["contents"] == "read"
+    assert "python scripts/content/mirror_images.py --check --verify" in commands
+    assert workflow["jobs"]["verify"]["steps"][-1]["env"]["GH_TOKEN"]

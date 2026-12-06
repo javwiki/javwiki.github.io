@@ -16,6 +16,18 @@
 uv run --locked --no-dev python scripts/content/generate_indexes.py
 ```
 
+## 图片存放
+
+仓库不跟踪内容图片。女优头像、作品封面等图片存放在 GitHub Release `images` 的资源中，页面里的 `thumbnail:` 和正文 `<img>` 都指向 `https://github.com/javwiki/javwiki.github.io/releases/download/images/<hash>.<ext>`。原始来源、SHA-256、字节数和引用页面记录在 `maintenance/image-assets.json`。
+
+新增外部图片后，先按[添加女优图片](.reasonix/skills/add-actress-images/SKILL.md)确认人物、来源和许可，再运行：
+
+```bash
+uv run --locked --no-dev python scripts/content/mirror_images.py --publish
+```
+
+脚本会下载并校验图片类型、上传到 release、改写三语页面并更新清单。某个来源不可访问时，命令会列出失败项，且不会把未上传的 URL 改写成 release 地址。日常离线检查使用 `--check`；CI 的 Images workflow 另用 `--check --verify` 确认 release 资源仍然存在。完整策略见[图片存放与 CI](maintenance/image-hosting.md)。
+
 ## 本地预览
 
 需要日本出口代理的本地工具或抓取任务，可使用 [Docker 日本代理配置](docker/japan-vpn/README.md)，并提供自己的日本节点订阅。
@@ -47,11 +59,11 @@ uv run --locked --no-dev zensical serve --config-file zensical.ja.toml
 
 CI 采用 [Zensical 官方 GitHub Pages 流程](https://zensical.org/docs/publish-your-site/)，配置位于 [.github/workflows/zensical.yml](.github/workflows/zensical.yml)：设置 Pages、检出仓库、安装 Python 和依赖、依次构建三语、上传整个 `site/`，最后部署。推送到 `master` 或 `main` 时触发发布；仓库 Pages 的发布来源需设为 **GitHub Actions**。
 
-日文先构建到 `site/`，再将中文和英文构建到 `site/zh/`、`site/en/`。CI 不调用维护脚本，不执行索引检查、三语校验、HTML 链接检查、pytest、Ruff 或依赖审计，也不启用 `--strict` 或构建缓存。这些检查由维护者手动执行。CI 使用 `ubuntu-latest`、Python `3.x` 和 Actions 主版本标签，直接执行 `pip install zensical`；不使用 `uv.lock`、精确版本、手动触发或额外分支判断。相较官方示例，仅将单次构建展开为三语构建。
+日文先构建到 `site/`，再将中文和英文构建到 `site/zh/`、`site/en/`。CI 不调用其他维护脚本，不执行索引检查、三语校验、HTML 链接检查、pytest、Ruff 或依赖审计，也不启用 `--strict` 或构建缓存；这些检查由维护者手动执行。发布前 CI 会运行 `mirror_images.py --check` 阻止残留外链，独立 [Images workflow](.github/workflows/images.yml) 再用 `--check --verify` 校验 release 资源存在。CI 使用 `ubuntu-latest`、Python `3.x` 和 Actions 主版本标签，直接执行 `pip install zensical pyyaml`；不使用 `uv.lock`、精确版本、手动触发或额外分支判断。
 
 ## Push 前校验
 
-每次 `git push` 前，先完成修改；涉及新增、移动页面或分类元数据时，先生成索引和导航，再从仓库根目录依次执行下列校验。全部通过后检查工作区，只暂存本次修改的文件，提交并 push。任何检查失败都应先修复并重新运行；校验后若继续修改，应重跑受影响的检查。CI 在 push 后只负责构建和发布，不能代替 push 前校验。
+每次 `git push` 前，先完成修改；涉及新增、移动页面或分类元数据时，先生成索引和导航，再从仓库根目录依次执行下列校验。全部通过后检查工作区，只暂存本次修改的文件，提交并 push。任何检查失败都应先修复并重新运行；校验后若继续修改，应重跑受影响的检查。CI 在 push 后负责构建、图片引用检查和发布，不能代替 push 前校验。
 
 `./scripts/build_site.sh` 是手动完整校验入口：检查索引和导航是否已更新、校验三语内容、严格构建三个版本，再检查生成页面的链接、锚点、语言切换和体积预算。它不负责部署，也不由 CI 调用。
 

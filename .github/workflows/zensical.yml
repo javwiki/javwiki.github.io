@@ -24,7 +24,8 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: 3.x
-      - run: pip install zensical
+      - run: pip install zensical pyyaml
+      - run: python scripts/content/mirror_images.py --check
       - run: |
           zensical build --config-file zensical.ja.toml --clean
           zensical build --config-file zensical.toml --clean

@@ -1,0 +1,3508 @@
+{
+  "assets": {
+    "https://actenter.com/wp-content/plugins/act-luxury-design/assets/act-himari-kinosita.webp": {
+      "asset": "164329a541f8e37dd0a3.webp",
+      "bytes": 76838,
+      "content_type": "image/webp",
+      "pages": [
+        "docs/en/人物/女优/か/き/木下ひまり.md",
+        "docs/ja/人物/女优/か/き/木下ひまり.md",
+        "docs/zh/人物/女优/か/き/木下ひまり.md"
+      ],
+      "sha256": "164329a541f8e37dd0a3cc719096a5f73c96eeefd7bf4351273f426094a8a47b"
+    },
+    "https://actenter.com/wp-content/plugins/act-luxury-design/assets/act-moka-haruhi.webp": {
+      "asset": "f832fcd8bb146f4870f1.webp",
+      "bytes": 50220,
+      "content_type": "image/webp",
+      "pages": [
+        "docs/en/人物/女优/は/は/春陽モカ.md",
+        "docs/ja/人物/女优/は/は/春陽モカ.md",
+        "docs/zh/人物/女优/は/は/春陽モカ.md"
+      ],
+      "sha256": "f832fcd8bb146f4870f1537b4c4c63c084c4d08a1191e16ab16432896bfb1333"
+    },
+    "https://assets.st-note.com/production/uploads/images/149884522/profile_305dc29cfd91335c127bf6daf3dfe0a2.jpeg?fit=bounds&format=jpeg&quality=85&width=330": {
+      "asset": "e83581a558f4fe4d4fc5.webp",
+      "bytes": 22936,
+      "content_type": "image/webp",
+      "pages": [
+        "docs/en/人物/女优/ま/み/美波あいり.md",
+        "docs/ja/人物/女优/ま/み/美波あいり.md",
+        "docs/zh/人物/女优/ま/み/美波あいり.md"
+      ],
+      "sha256": "e83581a558f4fe4d4fc5de2fe4631b48fe4044daa7e18c4ad8603b9e93e8946a"
+    },
+    "https://avprofiles.com/img/asagiri_akari.png": {
+      "asset": "73d6a061e57235e9944b.png",
+      "bytes": 43411,
+      "content_type": "image/png",
+      "pages": [
+        "docs/en/人物/女优/あ/あ/朝桐光.md",
+        "docs/ja/人物/女优/あ/あ/朝桐光.md",
+        "docs/zh/人物/女优/あ/あ/朝桐光.md"
+      ],
+      "sha256": "73d6a061e57235e9944b0709a586b59b89041f9c684707a16cabc902e3137286"
+    },
+    "https://avprofiles.com/img/kitagawa_yuzu.png": {
+      "asset": "f71d00266d84d0cfb8b6.png",
+      "bytes": 44765,
+      "content_type": "image/png",
+      "pages": [
+        "docs/en/人物/女优/か/き/北川ゆず.md",
+        "docs/ja/人物/女优/か/き/北川ゆず.md",
+        "docs/zh/人物/女优/か/き/北川ゆず.md"
+      ],
+      "sha256": "f71d00266d84d0cfb8b6fed3a40c423ecc9de0d6c8f61646a860633954c91368"
+    },
+    "https://avprofiles.com/img/nisina_momoka.png": {
+      "asset": "b874e577fa6c458f8219.png",
+      "bytes": 43983,
+      "content_type": "image/png",
+      "pages": [
+        "docs/en/人物/女优/な/に/仁科百华.md",
+        "docs/ja/人物/女优/な/に/仁科百华.md",
+        "docs/zh/人物/女优/な/に/仁科百华.md"
+      ],
+      "sha256": "b874e577fa6c458f8219b75372c6455da0a05aef66a63019479d1fce2ab06d3f"
+    },
+    "https://bambi.ne.jp/images/_/model/145/p/1.webp": {
+      "asset": "1f30dd01f7aaf980d439.webp",
+      "bytes": 20744,
+      "content_type": "image/webp",
+      "pages": [
+        "docs/en/人物/女优/ま/み/皆月ひかる.md",
+        "docs/ja/人物/女优/ま/み/皆月ひかる.md",
+        "docs/zh/人物/女优/ま/み/皆月ひかる.md"
+      ],
+      "sha256": "1f30dd01f7aaf980d439b38d477ed077cc554072374e8350ae04c00b799546a0"
+    },
+    "https://bambi.ne.jp/images/_/model/355/p/1.webp": {
+      "asset": "8e1a474c0298176c7afd.webp",
+      "bytes": 14120,
+      "content_type": "image/webp",
+      "pages": [
+        "docs/en/人物/女优/ま/み/みなみ羽琉.md",
+        "docs/ja/人物/女优/ま/み/みなみ羽琉.md",
+        "docs/zh/人物/女优/ま/み/みなみ羽琉.md"
+      ],
+      "sha256": "8e1a474c0298176c7afdc8464c96ec9f32919748305eeb71c289ab9ede04e16b"
+    },
+    "https://bfccx48g.user.webaccel.jp/wp-content/uploads/2021/03/HP香坂-scaled-1105x1473.jpg": {
+      "asset": "9d5e6bde02cc36d5b050.jpg",
+      "bytes": 204687,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/か/こ/香坂紗梨.md",
+        "docs/ja/人物/女优/か/こ/香坂紗梨.md",
+        "docs/zh/人物/女优/か/こ/香坂紗梨.md"
+      ],
+      "sha256": "9d5e6bde02cc36d5b050116e340d28a2fc5cc518f08df192595ede517568256c"
+    },
+    "https://c0.jdbstatic.com/samples/9d/9DBm6_l_0.jpg": {
+      "asset": "bb7d126f0c3dc781c8ba.jpg",
+      "bytes": 59326,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/作品/单部/EBOD-613.md",
+        "docs/ja/作品/单部/EBOD-613.md",
+        "docs/zh/作品/单部/EBOD-613.md"
+      ],
+      "sha256": "bb7d126f0c3dc781c8ba4501bd08aec5e7afc6594eb5bbb3b124122bffc6f738"
+    },
+    "https://cdn.up-timely.com/image/10/actress_main/207631/QpfZvrgEM80JsQJ3VP1ObsL438r9s5vtkrMymEpU.jpg": {
+      "asset": "1027fcaa497ead1e6cd6.jpg",
+      "bytes": 63967,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/か/か/风间由美.md",
+        "docs/ja/人物/女优/か/か/风间由美.md",
+        "docs/zh/人物/女优/か/か/风间由美.md"
+      ],
+      "sha256": "1027fcaa497ead1e6cd69ed075586a2a31af7a7eec9fe857d458cd4e885f87c8"
+    },
+    "https://cdn.up-timely.com/image/10/actress_main/223854/Eb0yX7c9E4ofcrU8gT8UzzaPauOlLrKhRl5cyl7Z.jpeg": {
+      "asset": "200f97984705e19c3643.jpg",
+      "bytes": 20695,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/か/こ/児玉るみ.md",
+        "docs/ja/人物/女优/か/こ/児玉るみ.md",
+        "docs/zh/人物/女优/か/こ/児玉るみ.md"
+      ],
+      "sha256": "200f97984705e19c36437cac4621495347f15482cfbb8d8f042ef2e83da9f1f0"
+    },
+    "https://cdn.up-timely.com/image/10/actress_main/227380/YY15fL7nxqEqS8h7DfgYAoyunkZAZ1wo0AT9PH2f.jpg": {
+      "asset": "f2c605f2564b23de534f.jpg",
+      "bytes": 22091,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/あ/あ/葵百合香.md",
+        "docs/ja/人物/女优/あ/あ/葵百合香.md",
+        "docs/zh/人物/女优/あ/あ/葵百合香.md"
+      ],
+      "sha256": "f2c605f2564b23de534f1efe558faa15b55b23e88918c0532979c0fd3a299810"
+    },
+    "https://cdn.up-timely.com/image/10/actress_main/800706/2tfYBbIu2FdHq287u67CowJOqtiVsDTEgyZ6pMAg.jpg": {
+      "asset": "8ce04fefd75c95aea686.jpg",
+      "bytes": 22432,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/や/よ/米倉穂香.md",
+        "docs/ja/人物/女优/や/よ/米倉穂香.md",
+        "docs/zh/人物/女优/や/よ/米倉穂香.md"
+      ],
+      "sha256": "8ce04fefd75c95aea686cff567f1be527348a09f2a9c4911b44efee049da9271"
+    },
+    "https://cdn.up-timely.com/image/10/actress_main/820424/YUEZiOiVifpp38G7YcgTVqZQhrzhbznxE8ZQ1OlD.jpg": {
+      "asset": "1931c1c67c3a84f2a85e.jpg",
+      "bytes": 83165,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/は/ふ/藤かんな.md",
+        "docs/ja/人物/女优/は/ふ/藤かんな.md",
+        "docs/zh/人物/女优/は/ふ/藤かんな.md"
+      ],
+      "sha256": "1931c1c67c3a84f2a85ecb647745e8ec5ccd61f6b83d1b588a863f9148749d60"
+    },
+    "https://cdn.up-timely.com/image/11/actress_main/237942/CQzjFBduGe7uCCp00ao4GLU8cBjJ5hZ8YBhdc0fV.jpg": {
+      "asset": "ff7ea60700cf773fbc86.jpg",
+      "bytes": 14818,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/た/た/壇玲奈.md",
+        "docs/ja/人物/女优/た/た/壇玲奈.md",
+        "docs/zh/人物/女优/た/た/壇玲奈.md"
+      ],
+      "sha256": "ff7ea60700cf773fbc862e7743d046e49e1efe636a74faec9b5461fa0389f6ff"
+    },
+    "https://cdn.up-timely.com/image/11/actress_main/253730/9nDbnlEQQqXVAFNbrS66goJAhUrhS1ZHf1vWgmil.jpg": {
+      "asset": "0a249854998bc3fff53e.jpg",
+      "bytes": 13081,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/な/な/中野七绪.md",
+        "docs/ja/人物/女优/な/な/中野七绪.md",
+        "docs/zh/人物/女优/な/な/中野七绪.md"
+      ],
+      "sha256": "0a249854998bc3fff53efdb7a5f4ac1e317c161db78f4322d7b007b3943b2915"
+    },
+    "https://cdn.up-timely.com/image/12/actress_main/278808/4wmzDqUC2wkrPj0RU5LVhJld1DMtGkFATgis2NuB.jpg": {
+      "asset": "3654f1aee52116f46063.jpg",
+      "bytes": 27226,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/な/な/渚みつき.md",
+        "docs/ja/人物/女优/な/な/渚みつき.md",
+        "docs/zh/人物/女优/な/な/渚みつき.md"
+      ],
+      "sha256": "3654f1aee52116f46063c80a92b5b71ec14c6f300e89eed7cda9506206f946c9"
+    },
+    "https://cdn.up-timely.com/image/12/actress_main/843186/eGsCInM8WuLz5kgZv7qTX2cXlF5ujDg4pNiDNjRg.jpg": {
+      "asset": "e1dce27f1a50bde71be4.jpg",
+      "bytes": 87884,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/ま/ま/松井日奈子.md",
+        "docs/ja/人物/女优/ま/ま/松井日奈子.md",
+        "docs/zh/人物/女优/ま/ま/松井日奈子.md"
+      ],
+      "sha256": "e1dce27f1a50bde71be42194977ee551fd694a1b3fd12b75ea7e86cd8df22581"
+    },
+    "https://cdn.up-timely.com/image/15/actress_main/343404/jDfyP5YgMGz4p3qUhDxZbJhizSq5IVmw1A4WXqYW.jpg": {
+      "asset": "da5cb4dcf5c8862e1f35.jpg",
+      "bytes": 17440,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/あ/い/一之濑亚美莉.md",
+        "docs/ja/人物/女优/あ/い/一之濑亚美莉.md",
+        "docs/zh/人物/女优/あ/い/一之濑亚美莉.md"
+      ],
+      "sha256": "da5cb4dcf5c8862e1f35223a0b5e46ae72741a28c03b97e60ecd92c4377bd7ba"
+    },
+    "https://cdn.up-timely.com/image/15/actress_main/353968/XTxHTVflXc3Vhu1dNzI8kg23pGz5BrgiAji91Vk8.jpg": {
+      "asset": "e0b629b1e4f5ef6f47db.jpg",
+      "bytes": 12166,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/さ/さ/岬奈奈美.md",
+        "docs/ja/人物/女优/さ/さ/岬奈奈美.md",
+        "docs/zh/人物/女优/さ/さ/岬奈奈美.md"
+      ],
+      "sha256": "e0b629b1e4f5ef6f47db447ae2c75bf4caaf1ba38f420a39b37ef3545b01b823"
+    },
+    "https://cdn.up-timely.com/image/15/actress_main/801684/kbtWiHaYm0TMZwgUX1sfqtdQnDcGRIPsX7hyGNJ7.jpg": {
+      "asset": "12a131036b8f681ecca3.jpg",
+      "bytes": 15281,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/か/か/花狩まい.md",
+        "docs/ja/人物/女优/か/か/花狩まい.md",
+        "docs/zh/人物/女优/か/か/花狩まい.md"
+      ],
+      "sha256": "12a131036b8f681ecca38f663d3864227eecfa618838384cc335d3be26c876a6"
+    },
+    "https://cdn.up-timely.com/image/2/actress_main/25371/tDFnOCTQtHAntGFHAJrW5QE3bsbsivzBnxSxa82u.jpg": {
+      "asset": "956e5031ead5769756df.jpg",
+      "bytes": 63998,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/わ/わ/鷲尾めい.md",
+        "docs/ja/人物/女优/わ/わ/鷲尾めい.md",
+        "docs/zh/人物/女优/わ/わ/鷲尾めい.md"
+      ],
+      "sha256": "956e5031ead5769756df859062b51717264bf775fa3e7fb78bed38527fd47e5b"
+    },
+    "https://cdn.up-timely.com/image/2/actress_main/827801/JiFiY3OWFuCIdT1nIJhFRx4cC2gu1rLpmF6ZiEJB.jpg": {
+      "asset": "bbcf787d313f4e3a851a.jpg",
+      "bytes": 64693,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/な/な/凪ひかる.md",
+        "docs/ja/人物/女优/な/な/凪ひかる.md",
+        "docs/zh/人物/女优/な/な/凪ひかる.md"
+      ],
+      "sha256": "bbcf787d313f4e3a851a7a8d503aaeeca5681c418ad704c15fc0f24c8334fa78"
+    },
+    "https://cdn.up-timely.com/image/2/actress_main/834192/GqJsutiRiV2Unjj4JJOxvWwCqdUISZHwkBLtar2i.jpg": {
+      "asset": "8994e56e487dc8bb85c9.jpg",
+      "bytes": 62371,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/あ/あ/浅野こころ.md",
+        "docs/ja/人物/女优/あ/あ/浅野こころ.md",
+        "docs/zh/人物/女优/あ/あ/浅野こころ.md"
+      ],
+      "sha256": "8994e56e487dc8bb85c953aa9f04c2d2f831a60c5a50763106696aa29ef6fa5e"
+    },
+    "https://cdn.up-timely.com/image/2/actress_main/839889/jCCu5b9KH0ebERsWLyJ2H3ZG2MUTGeEARE7fc57Y.jpg": {
+      "asset": "36c16db033779408ba06.jpg",
+      "bytes": 77728,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/か/く/倉木華.md",
+        "docs/ja/人物/女优/か/く/倉木華.md",
+        "docs/zh/人物/女优/か/く/倉木華.md"
+      ],
+      "sha256": "36c16db033779408ba06a21e72ee210805a4c9df677188aaed035ba5a15fabb5"
+    },
+    "https://cdn.up-timely.com/image/2/actress_main/845163/sFmdFji1b6mAMx62k6T8spYoSXzzn9p97pITWzZ4.jpg": {
+      "asset": "029cd3ffa0130da3c885.jpg",
+      "bytes": 71167,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/さ/さ/榊原萌.md",
+        "docs/ja/人物/女优/さ/さ/榊原萌.md",
+        "docs/zh/人物/女优/さ/さ/榊原萌.md"
+      ],
+      "sha256": "029cd3ffa0130da3c8858f3cb18693565f9fc88520871b5820f01be83e7a7274"
+    },
+    "https://cdn.up-timely.com/image/2/actress_main/849776/U6f50S6m6vQjyyx4s8PJeJugADcmRXX9ymRJccoZ.jpg": {
+      "asset": "9f0ab4980ac3d29641ca.jpg",
+      "bytes": 70472,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/さ/せ/瀬戸環奈.md",
+        "docs/ja/人物/女优/さ/せ/瀬戸環奈.md",
+        "docs/zh/人物/女优/さ/せ/瀬戸環奈.md"
+      ],
+      "sha256": "9f0ab4980ac3d29641ca37de7c4a23785ea36b2a656c8fe0b2518c1789091390"
+    },
+    "https://cdn.up-timely.com/image/2/actress_main/851980/jzVHraaHg1RadmXFYMBoBjZ03HAn2zhrjnQnQn9p.jpg": {
+      "asset": "11a848961176393da1fb.jpg",
+      "bytes": 86347,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/か/き/木村愛心.md",
+        "docs/ja/人物/女优/か/き/木村愛心.md",
+        "docs/zh/人物/女优/か/き/木村愛心.md"
+      ],
+      "sha256": "11a848961176393da1fb32d1abdeeeb6cb54cd4d0cdf3a64cfa04a4ca15c918e"
+    },
+    "https://cdn.up-timely.com/image/20/actress_main/482931/njs78T24s0h8TQBcfHiOLMC0Yi4fWA9rc1jlGnxB.jpg": {
+      "asset": "c16a17d9f1b7240f2acd.jpg",
+      "bytes": 7110,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/あ/あ/逢見リカ.md",
+        "docs/ja/人物/女优/あ/あ/逢見リカ.md",
+        "docs/zh/人物/女优/あ/あ/逢見リカ.md"
+      ],
+      "sha256": "c16a17d9f1b7240f2acd62679fdedde912e8a9942b3fbeee8c7b6c5f8e6b417a"
+    },
+    "https://cdn.up-timely.com/image/26/actress_main/637114/sPfakAQIYEFO1UKZsEQfB8ZteIRXEXVNtbx8NE1H.jpg": {
+      "asset": "8cb5cdc2bc36fbb0612b.jpg",
+      "bytes": 89465,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/た/つ/椿りか.md",
+        "docs/ja/人物/女优/た/つ/椿りか.md",
+        "docs/zh/人物/女优/た/つ/椿りか.md"
+      ],
+      "sha256": "8cb5cdc2bc36fbb0612b8ecb6334ca44fad2da998506cb2d86187190ccbbd9b1"
+    },
+    "https://cdn.up-timely.com/image/30/actress_main/692247/HZWK6QAD83Ddej3V8HVmhKrCdPtJKQOTdtQgKFJI.jpeg": {
+      "asset": "2972376f1a2b8a77c33d.jpg",
+      "bytes": 14013,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/た/と/友田真希.md",
+        "docs/ja/人物/女优/た/と/友田真希.md",
+        "docs/zh/人物/女优/た/と/友田真希.md"
+      ],
+      "sha256": "2972376f1a2b8a77c33d187724df9776e56fb0a633b57045f9ed8e83883d9111"
+    },
+    "https://cdn.up-timely.com/image/30/actress_main/702943/UYT3KMiiW1baGZ4I596uOnx1QPkVGp4XCLC7lMXZ.jpeg": {
+      "asset": "d049ba93506b365719cf.jpg",
+      "bytes": 14555,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/か/く/倉多まお.md",
+        "docs/ja/人物/女优/か/く/倉多まお.md",
+        "docs/zh/人物/女优/か/く/倉多まお.md"
+      ],
+      "sha256": "d049ba93506b365719cf6fdad4902840d3a8a4cc08bc3743fe94196e99530363"
+    },
+    "https://cdn.up-timely.com/image/30/actress_main/704956/hBQhXWKPhHGPZL5DD0uJZTm40iXlhj2dIQLo7KVr.jpeg": {
+      "asset": "7da54a6d4bf3644f8a07.jpg",
+      "bytes": 19705,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/あ/あ/荒木レナ.md",
+        "docs/ja/人物/女优/あ/あ/荒木レナ.md",
+        "docs/zh/人物/女优/あ/あ/荒木レナ.md"
+      ],
+      "sha256": "7da54a6d4bf3644f8a07828f11be76a9578abfc417ee3ceeada2a19d9abde482"
+    },
+    "https://cdn.up-timely.com/image/30/actress_main/711315/SIzCoulZaexvBwEPDFCHEQI6FgmmLEF2hCqkii2f.jpg": {
+      "asset": "c982f222f8135194d164.jpg",
+      "bytes": 68100,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/ま/み/水卜樱.md",
+        "docs/ja/人物/女优/ま/み/水卜樱.md",
+        "docs/zh/人物/女优/ま/み/水卜樱.md"
+      ],
+      "sha256": "c982f222f8135194d164aba3c56eec1ca6f50f8be5639bc7e67dec4c021f179f"
+    },
+    "https://cdn.up-timely.com/image/30/actress_main/806976/lGu5kU7IWhECDM1Gl6fHvBoThmGWgRZb2eeqLCD8.jpg": {
+      "asset": "a19685ca6396608bcb0a.jpg",
+      "bytes": 74609,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/か/く/工藤ララ.md",
+        "docs/ja/人物/女优/か/く/工藤ララ.md",
+        "docs/zh/人物/女优/か/く/工藤ララ.md"
+      ],
+      "sha256": "a19685ca6396608bcb0a3f8098149ee8c778eab427cd454e61156c6838051775"
+    },
+    "https://cdn.up-timely.com/image/30/actress_main/867863/kO1Oqhrf53L3ZneTaydkutA1j91SD6nykV8Nb1Ld.jpg": {
+      "asset": "64920827eebffc2397a1.jpg",
+      "bytes": 137354,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/さ/さ/彩月七緒.md",
+        "docs/ja/人物/女优/さ/さ/彩月七緒.md",
+        "docs/zh/人物/女优/さ/さ/彩月七緒.md"
+      ],
+      "sha256": "64920827eebffc2397a15783268826938a605da90bd2860aff516e259cec67fb"
+    },
+    "https://cdn.up-timely.com/image/32/actress_main/763376/b7s57ehiwBoMOCEtCK0wFaISWp7rMkZYx3GPS35s.jpg": {
+      "asset": "4e9f1328a35a1566367e.jpg",
+      "bytes": 101009,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/な/な/永瀬ゆい.md",
+        "docs/ja/人物/女优/な/な/永瀬ゆい.md",
+        "docs/zh/人物/女优/な/な/永瀬ゆい.md"
+      ],
+      "sha256": "4e9f1328a35a1566367ebd705752d2728c9a52099b955851eba8c393d793dfa6"
+    },
+    "https://cdn.up-timely.com/image/32/actress_main/816087/ZoRANFYZciM9FD9Guza6es67M5FeSvd9AtzH7OCy.jpg": {
+      "asset": "ebf13477cff40a81596b.jpg",
+      "bytes": 52537,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/か/か/柏木こなつ.md",
+        "docs/ja/人物/女优/か/か/柏木こなつ.md",
+        "docs/zh/人物/女优/か/か/柏木こなつ.md"
+      ],
+      "sha256": "ebf13477cff40a81596b1ab51419f4c725a03896c522c111fb1144a69903045e"
+    },
+    "https://cdn.up-timely.com/image/4/actress_main/74589/Iwmiv7bWgOArCk5fuC8E76AWJGuyrG8gMmC75on7.jpg": {
+      "asset": "4228ab44817a9d18ba01.jpg",
+      "bytes": 63737,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/か/か/楓カレン.md",
+        "docs/ja/人物/女优/か/か/楓カレン.md",
+        "docs/zh/人物/女优/か/か/楓カレン.md"
+      ],
+      "sha256": "4228ab44817a9d18ba01c0a9e2e5d5e150c512902d8605fca5036591936b899d"
+    },
+    "https://cdn.up-timely.com/image/4/actress_main/875805/ppHf16qYfowf2zyHuI0gY8bqWqZCHyoMrJzLOCeQ.jpg": {
+      "asset": "065baac123899ab25fac.jpg",
+      "bytes": 60941,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/あ/お/大原伶菜.md",
+        "docs/ja/人物/女优/あ/お/大原伶菜.md",
+        "docs/zh/人物/女优/あ/お/大原伶菜.md"
+      ],
+      "sha256": "065baac123899ab25fac6df3d94a03c860279766142310c7dcb073597b652d59"
+    },
+    "https://cdn.up-timely.com/image/6/actress_main/125780/cFa9Y6dfmJowrplks2D8nDXQtnZAcSt4KSwWbXwo.jpg": {
+      "asset": "6e1dd4587f02b6304fe0.jpg",
+      "bytes": 72855,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/た/つ/九十九メイ.md",
+        "docs/ja/人物/女优/た/つ/九十九メイ.md",
+        "docs/zh/人物/女优/た/つ/九十九メイ.md"
+      ],
+      "sha256": "6e1dd4587f02b6304fe060b64f9e82d7dc444fbcb3a0af1de43ef122075595c7"
+    },
+    "https://cdn.up-timely.com/image/6/actress_main/802815/J2wi2SoHDtO8do60rUXM325LXjBk9SgbOx2uguA3.jpg": {
+      "asset": "ff5fd5417a090bab5500.jpg",
+      "bytes": 79443,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/か/き/北野未奈.md",
+        "docs/ja/人物/女优/か/き/北野未奈.md",
+        "docs/zh/人物/女优/か/き/北野未奈.md"
+      ],
+      "sha256": "ff5fd5417a090bab55001b8c486f94eec32b7f8fd4342bc5b7c46898a236b639"
+    },
+    "https://cdn.up-timely.com/image/8/actress_main/170113/Uah4Pu2XsyY8V0UvftW4XvD9yD7dZhvRb1Z4SYn0.jpg": {
+      "asset": "63181b2db5fc81a449d8.jpg",
+      "bytes": 72711,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/は/は/浜崎真緒.md",
+        "docs/ja/人物/女优/は/は/浜崎真緒.md",
+        "docs/zh/人物/女优/は/は/浜崎真緒.md"
+      ],
+      "sha256": "63181b2db5fc81a449d857528be9f0720d948ce1158ba4577bb34d8b3680d305"
+    },
+    "https://cdn.up-timely.com/image/8/actress_main/807044/pnDN7rylnh0ymVCIP1KHN5vpFIS9fFcTr9so7eyi.jpg": {
+      "asset": "a11b94109547644ec530.jpg",
+      "bytes": 72866,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/や/ゆ/結城りの.md",
+        "docs/ja/人物/女优/や/ゆ/結城りの.md",
+        "docs/zh/人物/女优/や/ゆ/結城りの.md"
+      ],
+      "sha256": "a11b94109547644ec53027c125f17f497eceb9a8d41ce8ac121622795b0d40d0"
+    },
+    "https://cdn.up-timely.com/image/8/actress_main/808695/0bqB88rGvOuuBTS3ubPd2LQxu8V97ZYwLljpOYFh.jpg": {
+      "asset": "b94118966cc70f44d6d1.jpg",
+      "bytes": 67373,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/や/よ/横宮七海.md",
+        "docs/ja/人物/女优/や/よ/横宮七海.md",
+        "docs/zh/人物/女优/や/よ/横宮七海.md"
+      ],
+      "sha256": "b94118966cc70f44d6d1c564a593396ad67022019365d704df598e6cc82c74e8"
+    },
+    "https://cdn.up-timely.com/image/8/actress_main/833537/HbylLUPq2iIT27SpEAEUCYvUZOaO37dsbPFNTWsF.jpg": {
+      "asset": "683b0bf7b962fb12d739.jpg",
+      "bytes": 93052,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/や/や/山岸あや花.md",
+        "docs/ja/人物/女优/や/や/山岸あや花.md",
+        "docs/zh/人物/女优/や/や/山岸あや花.md"
+      ],
+      "sha256": "683b0bf7b962fb12d7397bdda2d5c4a2cf93ebe9f1b916bfbe5176f11e80113a"
+    },
+    "https://cdn.up-timely.com/image/8/actress_main/860975/vlKplbbnZVC1rSpYSmdc0ysiXsWBJOXAeQHULRdE.jpg": {
+      "asset": "c885d953c4fc2a1c8bd5.jpg",
+      "bytes": 76953,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/や/ゆ/幸村泉希.md",
+        "docs/ja/人物/女优/や/ゆ/幸村泉希.md",
+        "docs/zh/人物/女优/や/ゆ/幸村泉希.md"
+      ],
+      "sha256": "c885d953c4fc2a1c8bd5785777804a99d8b7f1478d273321b26d0e4d445259b3"
+    },
+    "https://cmore.jp/official/img/model/miru/miru.jpg": {
+      "asset": "7ff4478727affdfbd017.jpg",
+      "bytes": 169366,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/ま/み/Miru.md",
+        "docs/ja/人物/女优/ま/み/Miru.md",
+        "docs/zh/人物/女优/ま/み/Miru.md"
+      ],
+      "sha256": "7ff4478727affdfbd0178bd5b2f1ad69bc5766ab18453f60c7f46d5573ab3979"
+    },
+    "https://i.namu.wiki/i/1IeM16PPhhu4lTUrNcA-L9hX3t8n00TG8CZuH3Lc3WLh9R2zJuq1u3qNOdDR6hFkUr_46oMz0SCDLZ6jXc58c9IZuyGVbWoXAWdpq3DzXicl59fGG81peLezkpGO30NpsesgsxYeEw1Kf5AcFgyI7A.webp": {
+      "asset": "751a5c83801696fdda02.webp",
+      "bytes": 10176,
+      "content_type": "image/webp",
+      "mirrored_at": "2026-12-03T14:51:27+00:00",
+      "pages": [
+        "docs/zh/人物/女优/か/く/红音萤.md",
+        "docs/ja/人物/女优/か/く/红音萤.md",
+        "docs/en/人物/女优/か/く/红音萤.md"
+      ],
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/9bb44dc3e9668dd80ee1.webp"
+      ],
+      "sha256": "751a5c83801696fdda0234c0219581bbfe352116c4b5ce3c5a78a58b92a26311",
+      "source_alt": "external/warashi...",
+      "source_page": "https://namu.wiki/w/%EC%95%84%EC%B9%B4%EB%84%A4%20%ED%98%B8%ED%83%80%EB%A3%A8"
+    },
+    "https://i.namu.wiki/i/5A8yVrbDdFu6rh6Xp2l0ucBUjcHBO-czBOb2gd5DoUvQDov0peLRi3Uq220qtsiWrie5LurboAPyvpccrop00v-0NVFmXi4HNwFbsMUYvmMX3vjX02rvYc3uOJnJjkrT3S0PLYym43MaYCeM804YHw.webp": {
+      "asset": "d69fb832cc120ccdea79.webp",
+      "bytes": 40620,
+      "content_type": "image/webp",
+      "mirrored_at": "2026-12-03T14:51:27+00:00",
+      "pages": [
+        "docs/zh/人物/女优/あ/い/一条みお.md",
+        "docs/ja/人物/女优/あ/い/一条みお.md",
+        "docs/en/人物/女优/あ/い/一条みお.md"
+      ],
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/8d807b2710ca1f50a963.jpg"
+      ],
+      "sha256": "d69fb832cc120ccdea795a9c6792d4c83215640688747900c0517d1cd039e1e0",
+      "source_alt": "20260112 이치조 미오",
+      "source_page": "https://namu.wiki/w/%EC%9D%B4%EC%B9%98%EC%A1%B0%20%EB%AF%B8%EC%98%A4"
+    },
+    "https://i.namu.wiki/i/8ElcRhi8mCtsIjGfzZfRQn2yjQzDslV2eYQx5Niyed-vBGGTclz49BPB3312lSwfZgaFQdJD822MjR8Fs0x0q4kP1wZajsjFMc8z256P4bIq3A6y79DnbDO1HtvyJw6LmdxsDjQ5UXrC8Cge-Jj6pA.webp": {
+      "asset": "d8d98923d8f258c56c62.webp",
+      "bytes": 68192,
+      "content_type": "image/webp",
+      "mirrored_at": "2026-12-03T14:51:27+00:00",
+      "pages": [
+        "docs/zh/人物/女优/な/な/永野一夏.md",
+        "docs/ja/人物/女优/な/な/永野一夏.md",
+        "docs/en/人物/女优/な/な/永野一夏.md"
+      ],
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/5b0c8d86e892af6b5f7d.jpg"
+      ],
+      "sha256": "d8d98923d8f258c56c62c40a17ed02c068f1cb53be204304dcba9a2c6fad2768",
+      "source_alt": "NaganoIchika",
+      "source_page": "https://namu.wiki/w/%EB%82%98%EA%B0%80%EB%85%B8%20%EC%9D%B4%EC%B9%98%EC%B9%B4"
+    },
+    "https://i.namu.wiki/i/97fsPekZRJWrVnHORBKG_Ny3sxgfcxpZZthPYGARlT_z4TBFIRJ5SGcVfZz9yHt1DPUaZWngsJHh2M7umQ-VK7FGpF3VsglRdkhozUc9QGJMJCnfIPf2Uq3N6UboRovuuzkUkHtcrdCqV1qnLyklAw.webp": {
+      "asset": "067bf2a989ba42293c78.webp",
+      "bytes": 9966,
+      "content_type": "image/webp",
+      "mirrored_at": "2026-12-03T14:51:27+00:00",
+      "pages": [
+        "docs/zh/人物/女优/は/は/羽生ありさ.md",
+        "docs/ja/人物/女优/は/は/羽生ありさ.md",
+        "docs/en/人物/女优/は/は/羽生ありさ.md"
+      ],
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/ee69ee6f13d61c4ed5af.webp"
+      ],
+      "sha256": "067bf2a989ba42293c78642c2a2d7a38b69d1b2bfba8db3d9ba101e3a2de78df",
+      "source_alt": "hanyuarisa",
+      "source_page": "https://namu.wiki/w/%ED%95%98%EB%89%B4%20%EC%95%84%EB%A6%AC%EC%82%AC"
+    },
+    "https://i.namu.wiki/i/9nwLM9cyhkF3MXdyfPgHakSPD97EDXIEqQMh9bylhueWMFGokOvjdOl-xp8TOrV8VgvPvgc_J8aIHkK_zQaZ8_xyusa7vTZBl5PUVzNSJFRUKFFP2ZWnPKGrNXFB6IZt41BxigYriYj_V5UGGRMlPA.webp": {
+      "asset": "789156194083a5caa7e1.webp",
+      "bytes": 30012,
+      "content_type": "image/webp",
+      "mirrored_at": "2026-12-03T14:51:27+00:00",
+      "pages": [
+        "docs/zh/人物/女优/や/ゆ/优月真里奈.md",
+        "docs/ja/人物/女优/や/ゆ/优月真里奈.md",
+        "docs/en/人物/女优/や/ゆ/优月真里奈.md"
+      ],
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/a004d49a00c491c324e6.jpg"
+      ],
+      "sha256": "789156194083a5caa7e12019571e3291406f7444f84dea6a2aacf7c39870723d",
+      "source_alt": "유즈키 마리나",
+      "source_page": "https://namu.wiki/w/%EC%9C%A0%EC%A6%88%ED%82%A4%20%EB%A7%88%EB%A6%AC%EB%82%98"
+    },
+    "https://i.namu.wiki/i/CU6c7WnPjhnVxo7qsvARzjmBCZ2gKXDIgvqvnK7KWm1cqx1PLfl6ouRS-IdJq8MreYB3kxW3Q0eucwNvpgdQ9S8qjx1w4xJ8bLl3Phxil73apA7xB5AKBLCzwqsi9YcE_S4T-cwC6M53AVb40UlsJQ.webp": {
+      "asset": "cfb12d7c95e3f85a274d.webp",
+      "bytes": 261014,
+      "content_type": "image/webp",
+      "mirrored_at": "2026-12-03T14:51:27+00:00",
+      "pages": [
+        "docs/zh/人物/女优/や/ゆ/由爱可奈.md",
+        "docs/ja/人物/女优/や/ゆ/由爱可奈.md",
+        "docs/en/人物/女优/や/ゆ/由爱可奈.md"
+      ],
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/4eccba439e695e2a3c74.webp"
+      ],
+      "sha256": "cfb12d7c95e3f85a274d16068c66a7ba8adcfd9c127d9f53ce05305461969510",
+      "source_alt": "Shirogane Blue P...",
+      "source_page": "https://namu.wiki/w/%EB%AF%B8%EC%A6%88%EC%B9%B4%EC%99%80%20%EC%A4%80"
+    },
+    "https://i.namu.wiki/i/HHcom7ePy41FL7l5BfLFjeC1Trwtir3YiAZbxjONySFFN6OjEv7d4NN97fz03ZF1JhaDvA1qm76Tng9k5mhKC95KIgkXQgMJGFVbPK3-bKO4MtrzO4xYC9IWEan2McA2SqS26ph3j_sm8-ms4vbkvQ.webp": {
+      "asset": "88b28d63904c376d2f93.webp",
+      "bytes": 14590,
+      "content_type": "image/webp",
+      "mirrored_at": "2026-12-03T14:51:27+00:00",
+      "pages": [
+        "docs/zh/人物/女优/あ/い/饭岛爱.md",
+        "docs/ja/人物/女优/あ/い/饭岛爱.md",
+        "docs/en/人物/女优/あ/い/饭岛爱.md"
+      ],
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/ed338822f7b6e2360b9c.jpg"
+      ],
+      "sha256": "88b28d63904c376d2f93296d0d30ddbf4e7cd566eef2ff127b8efbf57c439e47",
+      "source_alt": "external/s32.pos...",
+      "source_page": "https://namu.wiki/w/%EC%9D%B4%EC%9D%B4%EC%A7%80%EB%A7%88%20%EC%95%84%EC%9D%B4"
+    },
+    "https://i.namu.wiki/i/MCGC5SskYW4hRd2kwGgOyd90RZuN7ddojK_yjP2gvdV1xRPP_B-HNnphV1MB1gC1LiTeA5jHhQnapA-xTJyFVXYxFf7yLgbV-WDzOvxDbBlFtnOMDyt1k623_Ay8f5ZGOwsKd_ZYiFMe4NrtIdSJow.webp": {
+      "asset": "4b751d5215b310f4b700.webp",
+      "bytes": 87262,
+      "content_type": "image/webp",
+      "mirrored_at": "2026-12-03T14:51:27+00:00",
+      "pages": [
+        "docs/zh/人物/女优/た/た/玉城マイ.md",
+        "docs/ja/人物/女优/た/た/玉城マイ.md",
+        "docs/en/人物/女优/た/た/玉城マイ.md"
+      ],
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/8b7e22ea56f959d5ca30.jpg"
+      ],
+      "sha256": "4b751d5215b310f4b7002852ee363deb22b0f9fa1e356bbe6015b95ebfcbfe98",
+      "source_alt": "타마키 마이",
+      "source_page": "https://namu.wiki/w/%ED%83%80%EB%A7%88%ED%82%A4%20%EB%A7%88%EC%9D%B4"
+    },
+    "https://i.namu.wiki/i/MbzbLKnEGYvZu1otkDX-KsepmTOW1Bun0qXzPAr5Ql65ieix0dmplJrJ_SUmQVTT6QEjQc-Yc4F32p6au_CjhnHGx6P_VlNoloCbKkeVJEDR6zyw6qCGzJ80CZLZXYc_P-NR1YobcSKaJobZwdbkjw.webp": {
+      "asset": "7231e34fe8f2c92fc6e3.webp",
+      "bytes": 126892,
+      "content_type": "image/webp",
+      "mirrored_at": "2026-12-03T14:51:27+00:00",
+      "pages": [
+        "docs/zh/人物/女优/ら/り/凛音とうか.md",
+        "docs/ja/人物/女优/ら/り/凛音とうか.md",
+        "docs/en/人物/女优/ら/り/凛音とうか.md"
+      ],
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/46eee7bd746095466c05.jpg"
+      ],
+      "sha256": "7231e34fe8f2c92fc6e3a9abee1ba711ed021f7592c08843d64a63c7b9b84128",
+      "source_alt": "린네토카",
+      "source_page": "https://namu.wiki/w/%EB%A6%B0%EB%84%A4%20%ED%86%A0%EC%9A%B0%EC%B9%B4"
+    },
+    "https://i.namu.wiki/i/OBZPRf_wyyrCzSDeiXOxzwR2uFCn0HQTu6k36_iEFX9mtWBDpQU4gybG4nIwGtLuNfzZQ_lQT5taMdHmW3k0LXMcRKzRB2DG0eBeKybnP0OF0SnKmNDavhMQ33XI5Hm2le349Ip1-wiziVoXf_do5Q.webp": {
+      "asset": "c9c6f8165192e3222dd5.webp",
+      "bytes": 31748,
+      "content_type": "image/webp",
+      "mirrored_at": "2026-12-03T14:51:27+00:00",
+      "pages": [
+        "docs/zh/人物/女优/や/や/山手梨爱.md",
+        "docs/ja/人物/女优/や/や/山手梨爱.md",
+        "docs/en/人物/女优/や/や/山手梨爱.md"
+      ],
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/4804a8bd87b6584388f1.jpg"
+      ],
+      "sha256": "c9c6f8165192e3222dd5ab2e156d674c601cbc9ce6c8bfdaeeb4b14210696ff2",
+      "source_alt": "yamate-ria",
+      "source_page": "https://namu.wiki/w/%EC%95%BC%EB%A7%88%ED%85%8C%20%EB%A6%AC%EC%95%84"
+    },
+    "https://i.namu.wiki/i/PMyv17HAgEcMANQe7-YaC4Go9ew_6InSNA9YR2CRnTINEhDDW0ZBdURPPrkX3jjRVvvjAFh90gRVro-3XvPk6wT4Tlhqgkpz0vp0eYP9IyGV_SxEMYwC1CRwEbM2kPHrhGKw0Tv1NBru3vN84xfhVw.webp": {
+      "asset": "215bb8a5b9a9341efc8d.webp",
+      "bytes": 51888,
+      "content_type": "image/webp",
+      "mirrored_at": "2026-12-03T14:51:27+00:00",
+      "pages": [
+        "docs/zh/人物/女优/ま/み/美乃すずめ.md",
+        "docs/ja/人物/女优/ま/み/美乃すずめ.md",
+        "docs/en/人物/女优/ま/み/美乃すずめ.md"
+      ],
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/f045400415f1e92f8a78.jpg"
+      ],
+      "sha256": "215bb8a5b9a9341efc8d49b8ae608d0c399dd719c42a7faee5d7313432007e1a",
+      "source_alt": "1128888hhjj",
+      "source_page": "https://namu.wiki/w/%EB%AF%B8%EB%85%B8%20%EC%8A%A4%EC%A6%88%EB%A9%94"
+    },
+    "https://i.namu.wiki/i/aiUv9Nuhn8iYk7iKuexs-7Mnz6vmVgp9tiGmHyrJlhzPR1T9MVhVhV7PXLpXcOfv800CQ2e1A0n_FXQdQQXs67WBZvtHfzQVXOk-7rTK9c7Jp1cSYpVlYsAQ_SdXv7Y5UZCpqEwn0JKDoCysa961Gg.webp": {
+      "asset": "8e0a58f2cd375e4906dc.webp",
+      "bytes": 43034,
+      "content_type": "image/webp",
+      "mirrored_at": "2026-12-03T14:51:27+00:00",
+      "pages": [
+        "docs/zh/人物/女优/あ/お/乙都咲乃.md",
+        "docs/ja/人物/女优/あ/お/乙都咲乃.md",
+        "docs/en/人物/女优/あ/お/乙都咲乃.md"
+      ],
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/baef313b5a3753463731.webp"
+      ],
+      "sha256": "8e0a58f2cd375e4906dcf126064d3c1ada352806ced8c187a53432408376c74f",
+      "source_alt": "EJeGhUyUUAA2MyU",
+      "source_page": "https://namu.wiki/w/%EC%98%A4%ED%86%A0%20%EC%82%AC%ED%82%A4%EB%85%B8"
+    },
+    "https://i.namu.wiki/i/boNX7lEs3xgRiPOfTSMATvdQrucC2vddmR5q1Nqq5_y-NIu8ll4vbzXYhoEeZAJhP8z7xC5_GjhW2BBcGE6saSc60MUoMzDnY2B1z7kXtCQ_szpXhDHyiYXGzddfZVZA0Da6xxc1q1rdjRvHGEI5LA.webp": {
+      "asset": "36827f61ff52e7fa371c.webp",
+      "bytes": 57690,
+      "content_type": "image/webp",
+      "mirrored_at": "2026-12-03T14:51:27+00:00",
+      "pages": [
+        "docs/zh/人物/女优/さ/さ/佐佐木明希.md",
+        "docs/ja/人物/女优/さ/さ/佐佐木明希.md",
+        "docs/en/人物/女优/さ/さ/佐佐木明希.md"
+      ],
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/bb03de942db5f2288473.jpg"
+      ],
+      "sha256": "36827f61ff52e7fa371c8a30d86be5ff0b002e3138d8cf50614b27a7ac88a451",
+      "source_alt": "3463463463466343...",
+      "source_page": "https://namu.wiki/w/%EC%82%AC%EC%82%AC%ED%82%A4%20%EC%95%84%ED%82%A4"
+    },
+    "https://i.namu.wiki/i/gk0kSNFTyYp979CGsKlJn_ysJ0DxGH8dU-bwxxNEw7A3OxgevErYA4MOdao1IETIow_kOjj6VLZ__tYv04vml5yHJq_VmvkdwwfCxV9lL08xUIc6MXwIw2sxOsaSy--vkxKREXPGVUn7f-4asZ_fsA.webp": {
+      "asset": "86a9e4c20e829cbf90dc.webp",
+      "bytes": 46632,
+      "content_type": "image/webp",
+      "mirrored_at": "2026-12-03T14:51:27+00:00",
+      "pages": [
+        "docs/zh/人物/女优/ら/り/Rio.md",
+        "docs/ja/人物/女优/ら/り/Rio.md",
+        "docs/en/人物/女优/ら/り/Rio.md"
+      ],
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/1270010d25da74b0d319.webp"
+      ],
+      "sha256": "86a9e4c20e829cbf90dc094ea7801dc0211db885868b41321f810a38f4bfa13a",
+      "source_alt": "리오2",
+      "source_page": "https://namu.wiki/w/%EB%A6%AC%EC%98%A4%28AV%20%EB%B0%B0%EC%9A%B0%29"
+    },
+    "https://i.namu.wiki/i/jY5_NYZYtB_h5cmyM3bqg8GjC0VQHJ4q60q1vpfI7uyBW4k3iuWJ_-2WJplK0ggzDJ78wVSRM9DOl2-Y0GRx1YjOJb-N6CwRormdupYUMEfW2AclLhpxeiMSD895sKreeo3u6qXzwrCsdrVyDHM72Q.webp": {
+      "asset": "22abf0929e7138ec4de6.webp",
+      "bytes": 80150,
+      "content_type": "image/webp",
+      "mirrored_at": "2026-12-03T14:51:27+00:00",
+      "pages": [
+        "docs/zh/人物/女优/や/ゆ/柚月向日葵.md",
+        "docs/ja/人物/女优/や/ゆ/柚月向日葵.md",
+        "docs/en/人物/女优/や/ゆ/柚月向日葵.md"
+      ],
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/c3f5cc54706a1c73ac60.webp"
+      ],
+      "sha256": "22abf0929e7138ec4de65284c44c155223c2a9a9757f4f4766789d9f96f42d6d",
+      "source_alt": "柚月ひまわり",
+      "source_page": "https://namu.wiki/w/%EC%9C%A0%EC%A6%88%ED%82%A4%20%ED%9E%88%EB%A7%88%EC%99%80%EB%A6%AC"
+    },
+    "https://i.namu.wiki/i/nit_cE3q3Wd9b1KO1qFTFv5b4ETB88Hfp_m2wG-udjHDm8cly_tFLd8IDRXLIDPyci_e74k3zU3ORL8yATlg04vRDpqGYZK2uwZcPARqZFd-SyAF1MXABvOdR0u_SQDxnhU72vh7ZjVNPp5oB5tF1g.webp": {
+      "asset": "66631f8ece77012126ce.webp",
+      "bytes": 28778,
+      "content_type": "image/webp",
+      "mirrored_at": "2026-12-03T14:51:27+00:00",
+      "pages": [
+        "docs/zh/人物/女优/さ/し/篠田步美.md",
+        "docs/ja/人物/女优/さ/し/篠田步美.md",
+        "docs/en/人物/女优/さ/し/篠田步美.md"
+      ],
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/60b9a9550c83e4b278a4.jpg"
+      ],
+      "sha256": "66631f8ece77012126ce0a6591d0e126b038c62e11d000c9d89ff05aefef8909",
+      "source_alt": "shinoda ayumi1",
+      "source_page": "https://namu.wiki/w/%EC%8B%9C%EB%85%B8%EB%8B%A4%20%EC%95%84%EC%9C%A0%EB%AF%B8"
+    },
+    "https://i.namu.wiki/i/np0jHUDLh4urqjyWIkOPcETF72NLUHL449wxwSUKcQvE-P0BdgIv_BI4VfT6c_Yw1o7xnxYKdu8dddSgCw6-TySBBJSmyRjYq1NyPTnTJpDnSDloARu-rHVig1fe-qOTQdFurBLoUyDmaJ0kuDXg6Q.webp": {
+      "asset": "1134009d80baf9ca3f9f.webp",
+      "bytes": 6792,
+      "content_type": "image/webp",
+      "mirrored_at": "2026-12-03T14:51:27+00:00",
+      "pages": [
+        "docs/zh/人物/女优/は/ふ/冬月枫.md",
+        "docs/ja/人物/女优/は/ふ/冬月枫.md",
+        "docs/en/人物/女优/は/ふ/冬月枫.md"
+      ],
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/03cb734bab22ba16e305.jpg"
+      ],
+      "sha256": "1134009d80baf9ca3f9f85050da3eadaa18435bd11cd06e3a915f0d6732886b9",
+      "source_alt": "external/warashi...",
+      "source_page": "https://namu.wiki/w/%ED%9B%84%EC%9C%A0%EC%B8%A0%ED%82%A4%20%EC%B9%B4%EC%97%90%EB%8D%B0"
+    },
+    "https://i.namu.wiki/i/o9WVv5MJERJxQCZK-YFChg34C64DWoaecAmFcht-hLIQej5eTCV6xhXmt5fmnsvZDyvlwnlYWZhc10Prlp5EUsUJJ9eKMvZqUcbQquW12FJyOy0kuaiGMc6ZQ-Bg8y4JTy80ZMpeSrBEDoo2Wuk-Rw.webp": {
+      "asset": "14f4c6163dafe279f74c.webp",
+      "bytes": 134464,
+      "content_type": "image/webp",
+      "mirrored_at": "2026-12-03T14:51:27+00:00",
+      "pages": [
+        "docs/zh/人物/女优/ま/み/蜜美杏.md",
+        "docs/ja/人物/女优/ま/み/蜜美杏.md",
+        "docs/en/人物/女优/ま/み/蜜美杏.md"
+      ],
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/964bee38bd29c5f107a6.jpg"
+      ],
+      "sha256": "14f4c6163dafe279f74c58dd6061438d67522fc2f668a24d8d316b1379c84734",
+      "source_alt": "HD2W1d8bwAAU6gB",
+      "source_page": "https://namu.wiki/w/%ED%9B%84%EC%A7%80%EC%9D%B4%20%EB%9E%80%EB%9E%80"
+    },
+    "https://i.namu.wiki/i/ohYyagqXwp_EBhGYMBijBZ2Lhgqq_JpcfwWg2d2kRGugux0TjNWF1X7K0Enfv6-C27tNuTmqU6kZAd0utevOgD6VZF6ctxURCPObtRTxeh5IBuCNhvsOZg-5lXQ4rjfPIukaP1bJtMQDBqHxkyBURg.webp": {
+      "asset": "55c9589ee92603530c36.webp",
+      "bytes": 58740,
+      "content_type": "image/webp",
+      "mirrored_at": "2026-12-03T14:51:27+00:00",
+      "pages": [
+        "docs/zh/人物/女优/か/こ/九井スナオ.md",
+        "docs/ja/人物/女优/か/こ/九井スナオ.md",
+        "docs/en/人物/女优/か/こ/九井スナオ.md"
+      ],
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/49bec00219ce34596ae5.jpg"
+      ],
+      "sha256": "55c9589ee92603530c36ccb851016a833e1ebccfcac8b2b35cd829e2d86d4a08",
+      "source_alt": "HFQ7g5zaUAAOmeW",
+      "source_page": "https://namu.wiki/w/%EC%BD%94%EC%BD%94%EB%85%B8%EC%9D%B4%20%EC%8A%A4%EB%82%98%EC%98%A4"
+    },
+    "https://i.namu.wiki/i/vxRO075A84GhYdGWWEN8T8_RtgwJ6gYjX0a-QuBH4AxOK-Bex80stb5qpkY3wcdoozWPlurz8EVPky9dHSb7iFC6FHEe__KKctBrXvBxPZKk6BnMtlTFz5mwrd6-wsKMaUsbSVmjTNlUMRZ4eL3Cuw.webp": {
+      "asset": "3e8934555891e2f69de3.webp",
+      "bytes": 65720,
+      "content_type": "image/webp",
+      "mirrored_at": "2026-12-03T14:51:27+00:00",
+      "pages": [
+        "docs/zh/人物/女优/な/に/二宫光.md",
+        "docs/ja/人物/女优/な/に/二宫光.md",
+        "docs/en/人物/女优/な/に/二宫光.md"
+      ],
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/80d76a651e00a2141938.jpg"
+      ],
+      "sha256": "3e8934555891e2f69de3491e4c32fba3ac8d18026e98627071c9ef4875d905d9",
+      "source_alt": "2402220614さぶひー",
+      "source_page": "https://namu.wiki/w/%EB%8B%88%EB%85%B8%EB%AF%B8%EC%95%BC%20%ED%9E%88%EC%B9%B4%EB%A6%AC"
+    },
+    "https://i.namu.wiki/i/wOkIFxO3aZkImXoaFiZbI3u9UmRBc-MdFVcYW3l1auDDOh4CVJ9q2zyQK6mP_33pnPLfQhfxGcTFe8xnZf9Lmi-aIR3xzU-fp58qPHRxYp8vnvuxmR26tcvYQQDyAqmn1m5hiYMaDrcoIYwj6MrozQ.webp": {
+      "asset": "799bcafbe891c4aacff8.webp",
+      "bytes": 155826,
+      "content_type": "image/webp",
+      "mirrored_at": "2026-12-03T14:51:27+00:00",
+      "pages": [
+        "docs/zh/人物/女优/か/か/奏音花音.md",
+        "docs/ja/人物/女优/か/か/奏音花音.md",
+        "docs/en/人物/女优/か/か/奏音花音.md"
+      ],
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/38a7791a0d148fbd7889.webp"
+      ],
+      "sha256": "799bcafbe891c4aacff88313c4e714738b5981d1c84c80f5f205568791730f54",
+      "source_alt": "奏音かのん",
+      "source_page": "https://namu.wiki/w/%EC%B9%B4%EB%82%98%EB%8D%B0%20%EC%B9%B4%EB%85%BC"
+    },
+    "https://i.namu.wiki/i/z0Y3VtCMYdgs4zWoZiSr3DIiEMZsqe3PaLQzc31XXQFhrLMGeK9ITYLyfy7Tt_UGDOappWcpHUd2avQM4jZNl5i3cxCO7rYC1HjPAnp60U0owGYcNL2TpFoiDDA4GhDvAAKIZ37SMD_5EMBYjcITmw.webp": {
+      "asset": "2f1333fe9055d7de8579.webp",
+      "bytes": 55864,
+      "content_type": "image/webp",
+      "mirrored_at": "2026-12-03T14:51:27+00:00",
+      "pages": [
+        "docs/zh/人物/女优/か/き/北川绘里香.md",
+        "docs/ja/人物/女优/か/き/北川绘里香.md",
+        "docs/en/人物/女优/か/き/北川绘里香.md"
+      ],
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/34251e7bd2ba1a0daa5a.webp"
+      ],
+      "sha256": "2f1333fe9055d7de8579d9c58cd8781d35ea83c88bcdf002ff0d63cdf78a0f61",
+      "source_alt": "EAKRWZHUEAcWxy7",
+      "source_page": "https://namu.wiki/w/%ED%82%A4%ED%83%80%EA%B0%80%EC%99%80%20%EC%97%90%EB%A6%AC%EC%B9%B4"
+    },
+    "https://image-optimizer.osusume.dmm.co.jp/actress/misumi_rena.jpg": {
+      "asset": "c52837688afbf42a5ab3.jpg",
+      "bytes": 6252,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/ま/み/美澄れな.md",
+        "docs/ja/人物/女优/ま/み/美澄れな.md",
+        "docs/zh/人物/女优/ま/み/美澄れな.md"
+      ],
+      "sha256": "c52837688afbf42a5ab392782740a76333427f53d633320010c10cf53b455112"
+    },
+    "https://image-optimizer.osusume.dmm.co.jp/actress/sirahama_kaho.jpg": {
+      "asset": "cce5483e2f5504de3715.jpg",
+      "bytes": 5979,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/さ/し/白浜果歩.md",
+        "docs/ja/人物/女优/さ/し/白浜果歩.md",
+        "docs/zh/人物/女优/さ/し/白浜果歩.md"
+      ],
+      "sha256": "cce5483e2f5504de3715ba4d96bff1ae91a9331fb24cf7413be3d822e9fe68a2"
+    },
+    "https://image.seyagha.com/avatar/KizukiSeri.jpg": {
+      "asset": "507882ba1474b4e0828b.jpg",
+      "bytes": 42566,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/さ/し/城星凜.md",
+        "docs/ja/人物/女优/さ/し/城星凜.md",
+        "docs/zh/人物/女优/さ/し/城星凜.md"
+      ],
+      "sha256": "507882ba1474b4e0828bf2d34303e948a89b647dc86f2d861358a80135740a78"
+    },
+    "https://image.seyagha.com/avatar/asosjwwmyjd.jpg": {
+      "asset": "365d92b2d61faba3c291.jpg",
+      "bytes": 34501,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/た/た/鷹宮ゆい.md",
+        "docs/ja/人物/女优/た/た/鷹宮ゆい.md",
+        "docs/zh/人物/女优/た/た/鷹宮ゆい.md"
+      ],
+      "sha256": "365d92b2d61faba3c291b8c9b7e76a9571af3a3417ee35ceb43b2254e96b0bff"
+    },
+    "https://image.yingzhiben.info/avatar/27iG534UIfE0.jpg": {
+      "asset": "7e738f2efc1c84902633.jpg",
+      "bytes": 55246,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/ま/も/守屋よしの.md",
+        "docs/ja/人物/女优/ま/も/守屋よしの.md",
+        "docs/zh/人物/女优/ま/も/守屋よしの.md"
+      ],
+      "sha256": "7e738f2efc1c8490263320945477d0d9faadfefc51fbb5f6491c4dcb71116edd"
+    },
+    "https://imagegw03.twitcasting.tv/image3/image.twitcasting.tv/image79_1/35/33/29913335-1.jpg": {
+      "asset": "c80b4fbf8dc386df5626.jpg",
+      "bytes": 85565,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/た/た/橘芹那.md",
+        "docs/ja/人物/女优/た/た/橘芹那.md",
+        "docs/zh/人物/女优/た/た/橘芹那.md"
+      ],
+      "sha256": "c80b4fbf8dc386df5626f4d8a469a51e4f0236456420984b06a8464544bcf224"
+    },
+    "https://img.faacd.com/profile//BcUz5M48803q.jpg": {
+      "asset": "67e15c329bac977db5b7.jpg",
+      "bytes": 46181,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/な/に/新山らん.md",
+        "docs/ja/人物/女优/な/に/新山らん.md",
+        "docs/zh/人物/女优/な/に/新山らん.md"
+      ],
+      "sha256": "67e15c329bac977db5b7e81dac57c343879a5371fada9d6b717496fbb07d7c2c"
+    },
+    "https://img.faacd.com/profile/8riroTsAykBTbnsDAZceqHle0Og.jpg": {
+      "asset": "50c9bfa3910f46f71588.jpg",
+      "bytes": 24372,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/あ/あ/あずみ恋.md",
+        "docs/ja/人物/女优/あ/あ/あずみ恋.md",
+        "docs/zh/人物/女优/あ/あ/あずみ恋.md"
+      ],
+      "sha256": "50c9bfa3910f46f715881ab9ed9f560d4ca0d2d0e5774597437364217d1a2e54"
+    },
+    "https://img.faacd.com/profile/K64630u1I95ZFhyN.jpg": {
+      "asset": "24a14df97298e6e3317e.jpg",
+      "bytes": 67290,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/な/な/渚光希.md",
+        "docs/ja/人物/女优/な/な/渚光希.md",
+        "docs/zh/人物/女优/な/な/渚光希.md"
+      ],
+      "sha256": "24a14df97298e6e3317ef43ff4d4575ec1c8f9c866ad5a1c49dcd9d8bc8e03ce"
+    },
+    "https://img.faacd.com/profile/Kurokikaoru.jpg": {
+      "asset": "64fb9ac12a7e450e7da8.jpg",
+      "bytes": 58135,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/か/く/黑木香.md",
+        "docs/ja/人物/女优/か/く/黑木香.md",
+        "docs/zh/人物/女优/か/く/黑木香.md"
+      ],
+      "sha256": "64fb9ac12a7e450e7da8c181ffc6bba5bac55b24a67f07126a316e559d7555ac"
+    },
+    "https://img.faacd.com/profile/u6e3v292hSL9.jpg": {
+      "asset": "81f61b3217b57967677a.jpg",
+      "bytes": 39876,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/か/き/君色花音.md",
+        "docs/ja/人物/女优/か/き/君色花音.md",
+        "docs/zh/人物/女优/か/き/君色花音.md"
+      ],
+      "sha256": "81f61b3217b57967677a7227906edbfa49952fbfaf89fb824f48ebe882b6c29d"
+    },
+    "https://img2.cityheaven.net/img/girls/tt/pink-panther/la_grpb0021252838_0000000000pc.jpg": {
+      "asset": "f772383e829b8815e76f.jpg",
+      "bytes": 41762,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/か/き/君野ここ.md",
+        "docs/ja/人物/女优/か/き/君野ここ.md",
+        "docs/zh/人物/女优/か/き/君野ここ.md"
+      ],
+      "sha256": "f772383e829b8815e76fa37fdb34a7648232204155c656b2b34655123981eec8"
+    },
+    "https://l-promotion.co.jp/companion/otsuarisu/normal/photo1.jpg": {
+      "asset": "eb03b5078e5ae1dca865.jpg",
+      "bytes": 395511,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/あ/お/乙アリス.md",
+        "docs/ja/人物/女优/あ/お/乙アリス.md",
+        "docs/zh/人物/女优/あ/お/乙アリス.md"
+      ],
+      "sha256": "eb03b5078e5ae1dca865a5301af2ff0339e309bf7239bcd2fd5b361b2006b124"
+    },
+    "https://lightpro.jp/img/talent/kuroshimarei_l.jpg": {
+      "asset": "6a1089308543eb5a8714.jpg",
+      "bytes": 49131,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/か/く/黒島玲衣.md",
+        "docs/ja/人物/女优/か/く/黒島玲衣.md",
+        "docs/zh/人物/女优/か/く/黒島玲衣.md"
+      ],
+      "sha256": "6a1089308543eb5a8714019474caa95003e31a3066b1a5d37a59d9e0d4435ea7"
+    },
+    "https://lightpro.jp/img/talent/miyanishihikaru_l.jpg": {
+      "asset": "587de2413726f807efc2.jpg",
+      "bytes": 188931,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/ま/み/宮西ひかる.md",
+        "docs/ja/人物/女优/ま/み/宮西ひかる.md",
+        "docs/zh/人物/女优/ま/み/宮西ひかる.md"
+      ],
+      "sha256": "587de2413726f807efc270d27b6451ffa876496b4aef7dd66497c357ab0eb3cb"
+    },
+    "https://lightpro.jp/img/talent/nakayamafumika_2l.jpg": {
+      "asset": "89cf7d9b77c5c83a1c0a.jpg",
+      "bytes": 51299,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/な/な/中山ふみか.md",
+        "docs/ja/人物/女优/な/な/中山ふみか.md",
+        "docs/zh/人物/女优/な/な/中山ふみか.md"
+      ],
+      "sha256": "89cf7d9b77c5c83a1c0a380eebc59d0a77f7264c5b50365bc97a9832feedf8b4"
+    },
+    "https://lightpro.jp/img/talent/ozakierika_l.jpg": {
+      "asset": "a013923f26c6c48703fa.jpg",
+      "bytes": 73829,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/あ/お/尾崎えりか.md",
+        "docs/ja/人物/女优/あ/お/尾崎えりか.md",
+        "docs/zh/人物/女优/あ/お/尾崎えりか.md"
+      ],
+      "sha256": "a013923f26c6c48703faea1b1724e98c91ff4fcb00630a02ee9ac80e01c5737d"
+    },
+    "https://listarpro.com/img/prof/20250108172056U2RBzHixuC.png": {
+      "asset": "c275be0f46c0df37ef32.png",
+      "bytes": 206492,
+      "content_type": "image/png",
+      "pages": [
+        "docs/en/人物/女优/た/つ/月野かすみ.md",
+        "docs/ja/人物/女优/た/つ/月野かすみ.md",
+        "docs/zh/人物/女优/た/つ/月野かすみ.md"
+      ],
+      "sha256": "c275be0f46c0df37ef32a744922cf293a71b6ddb73c5c89c18c7581ae1b9ca21"
+    },
+    "https://main.av-somurie.xyz/wp-content/uploads/2024/05/orin_rank2024050744-300x300.jpg": {
+      "asset": "6c59081b82fdf3be9419.jpg",
+      "bytes": 17202,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/あ/お/おりん.md",
+        "docs/ja/人物/女优/あ/お/おりん.md",
+        "docs/zh/人物/女优/あ/お/おりん.md"
+      ],
+      "sha256": "6c59081b82fdf3be9419d015c71ac6c8b0eef141e94015f7b96ac738e9ee3935"
+    },
+    "https://mines-pro.jp/talent_images/PartsImageResize%20(5)_10890_1.jpg": {
+      "asset": "54bf4f26872af9ab4c11.jpg",
+      "bytes": 155152,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/さ/し/宍戸里帆.md",
+        "docs/ja/人物/女优/さ/し/宍戸里帆.md",
+        "docs/zh/人物/女优/さ/し/宍戸里帆.md"
+      ],
+      "sha256": "54bf4f26872af9ab4c1137e9d3adb51982c7212436c753c62a36add3a0ce959c"
+    },
+    "https://mines-pro.jp/talent_images/S__3244181_0_11007_1.jpg": {
+      "asset": "eb1871687fdb03a3d2df.jpg",
+      "bytes": 228621,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/は/は/花守夏歩.md",
+        "docs/ja/人物/女优/は/は/花守夏歩.md",
+        "docs/zh/人物/女优/は/は/花守夏歩.md"
+      ],
+      "sha256": "eb1871687fdb03a3d2dfe3cb8d4c760dbb3822fad8e10bfa9cfd9c8c2251faf8"
+    },
+    "https://mines-pro.jp/talent_images/_01_10970_1.jpg": {
+      "asset": "7ecb69086761fc3afb4d.jpg",
+      "bytes": 108863,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/か/き/北岡果林.md",
+        "docs/ja/人物/女优/か/き/北岡果林.md",
+        "docs/zh/人物/女优/か/き/北岡果林.md"
+      ],
+      "sha256": "7ecb69086761fc3afb4d4f7c7d22209c9844c9e5fbbec4e203f4ee5cf8ed9f4b"
+    },
+    "https://mines-pro.jp/talent_images/_10815_1.jpg": {
+      "asset": "4b071a336d83a74b0547.jpg",
+      "bytes": 215438,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/さ/さ/さつき芽衣.md",
+        "docs/ja/人物/女优/さ/さ/さつき芽衣.md",
+        "docs/zh/人物/女优/さ/さ/さつき芽衣.md"
+      ],
+      "sha256": "4b071a336d83a74b054761606ae4e6ad0aad05ea272c1f2a59ebe5c963a315be"
+    },
+    "https://mines-pro.jp/talent_images/kojima_minami_10182_1.jpg": {
+      "asset": "81aa3e5bc409388ef90d.jpg",
+      "bytes": 142356,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/か/こ/小島みなみ.md",
+        "docs/ja/人物/女优/か/こ/小島みなみ.md",
+        "docs/zh/人物/女优/か/こ/小島みなみ.md"
+      ],
+      "sha256": "81aa3e5bc409388ef90d37b54874fb987ade31e4ed0c833c3af0ea2cc2bef38b"
+    },
+    "https://nikkan-spa.hyper-cdn.jp/wp-content/uploads/2020/04/Beako-01-550x413.jpg": {
+      "asset": "9d35880c22eaf8d10fd6.jpg",
+      "bytes": 39094,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/は/べ/ベアトリクス.md",
+        "docs/ja/人物/女优/は/べ/ベアトリクス.md",
+        "docs/zh/人物/女优/は/べ/ベアトリクス.md"
+      ],
+      "sha256": "9d35880c22eaf8d10fd6fa77e860f0fb358f3a33d0980d4883297681735d7807"
+    },
+    "https://official.nax-pro.com/naxwp/wp-content/uploads/2021/06/森日向子_アイキャッチ画像-1.jpg": {
+      "asset": "15a06433a668d1bb2ed4.jpg",
+      "bytes": 408721,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/ま/も/森日向子.md",
+        "docs/ja/人物/女优/ま/も/森日向子.md",
+        "docs/zh/人物/女优/ま/も/森日向子.md"
+      ],
+      "sha256": "15a06433a668d1bb2ed47b4ea0fda9c821a58bf260e11435a558cf373e334c8f"
+    },
+    "https://official.nax-pro.com/naxwp/wp-content/uploads/2024/11/逢沢みゆ_アイキャッチ画像.jpg": {
+      "asset": "7b81d83e498c4ea834e3.jpg",
+      "bytes": 273012,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/あ/あ/逢沢みゆ.md",
+        "docs/ja/人物/女优/あ/あ/逢沢みゆ.md",
+        "docs/zh/人物/女优/あ/あ/逢沢みゆ.md"
+      ],
+      "sha256": "7b81d83e498c4ea834e38f08a4526a6c63ed5d3816251ea10341dc3e951f0501"
+    },
+    "https://otona-park.chelsea5.com/wp-content/uploads/Otoha_Miyabi.webp": {
+      "asset": "ffaca25ce8bfa4f9a1d1.webp",
+      "bytes": 40150,
+      "content_type": "image/webp",
+      "pages": [
+        "docs/en/人物/女优/ま/み/みやび音羽.md",
+        "docs/ja/人物/女优/ま/み/みやび音羽.md",
+        "docs/zh/人物/女优/ま/み/みやび音羽.md"
+      ],
+      "sha256": "ffaca25ce8bfa4f9a1d1f7cd1ef29cda3bdf941169bdcac5dcf13b3de611d2ce"
+    },
+    "https://pbs.twimg.com/media/FmpwfI6aUAEGhRR.jpg": {
+      "asset": "18cc8b27099201506bbb.jpg",
+      "bytes": 187208,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/な/な/永井マリア.md",
+        "docs/ja/人物/女优/な/な/永井マリア.md",
+        "docs/zh/人物/女优/な/な/永井マリア.md"
+      ],
+      "sha256": "18cc8b27099201506bbb74090f67f4c7218e7b187ca7f9ed362763c4e7f86352"
+    },
+    "https://pbs.twimg.com/profile_images/1290338186/CIMG0291_400x400.jpg": {
+      "asset": "da0f29eddcd17d950b6c.jpg",
+      "bytes": 45244,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/か/き/希咲エマ.md",
+        "docs/ja/人物/女优/か/き/希咲エマ.md",
+        "docs/zh/人物/女优/か/き/希咲エマ.md"
+      ],
+      "sha256": "da0f29eddcd17d950b6cd6ceaa02962ecd1c1992a14ada5848ef23d7c07657f2"
+    },
+    "https://pbs.twimg.com/profile_images/1442512215869845505/g5keQgKS_400x400.jpg": {
+      "asset": "4db69623570efc3e7804.jpg",
+      "bytes": 20612,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/や/ゆ/由來千歲.md",
+        "docs/ja/人物/女优/や/ゆ/由來千歲.md",
+        "docs/zh/人物/女优/や/ゆ/由來千歲.md"
+      ],
+      "sha256": "4db69623570efc3e780444d7fa26d80dec5497aa9c7d5782cf7795fb2b0352e4"
+    },
+    "https://pbs.twimg.com/profile_images/1748986779037052928/wueDx12q.jpg": {
+      "asset": "305f96e15635b1df4633.jpg",
+      "bytes": 42497,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/は/ほ/帆志科南.md",
+        "docs/ja/人物/女优/は/ほ/帆志科南.md",
+        "docs/zh/人物/女优/は/ほ/帆志科南.md"
+      ],
+      "sha256": "305f96e15635b1df46333d306fe0d1a5635fbce7689726167e4a78544dbf974b"
+    },
+    "https://pbs.twimg.com/profile_images/1886043453928439808/U_x9gcfG_400x400.jpg": {
+      "asset": "c2811002273a6951bf40.jpg",
+      "bytes": 27007,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/さ/し/神宮寺ナオ.md",
+        "docs/ja/人物/女优/さ/し/神宮寺ナオ.md",
+        "docs/zh/人物/女优/さ/し/神宮寺ナオ.md"
+      ],
+      "sha256": "c2811002273a6951bf402630910b752aa0f70f1e80452b167fbb58191c496b15"
+    },
+    "https://pbs.twimg.com/profile_images/790552792972734464/nIkyt9W1_400x400.jpg": {
+      "asset": "1ba256cf115fe758b9f1.jpg",
+      "bytes": 32003,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/は/ひ/姫川ゆうな.md",
+        "docs/ja/人物/女优/は/ひ/姫川ゆうな.md",
+        "docs/zh/人物/女优/は/ひ/姫川ゆうな.md"
+      ],
+      "sha256": "1ba256cf115fe758b9f107fa26b9fe171922342d2244a27c43963809c80320e3"
+    },
+    "https://pbs.twimg.com/profile_images/792362895866597377/cXSjv8Gp_400x400.jpg": {
+      "asset": "04798831a1fb71e961b9.jpg",
+      "bytes": 28134,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/た/て/ティア.md",
+        "docs/ja/人物/女优/た/て/ティア.md",
+        "docs/zh/人物/女优/た/て/ティア.md"
+      ],
+      "sha256": "04798831a1fb71e961b9b3cabbfb08c51951768558c2e2b5f22cabe95d9367df"
+    },
+    "https://pics.dmm.co.jp/digital/video/oppw00107/oppw00107jp-1.jpg": {
+      "asset": "72ea2c8351ca2eae1f18.jpg",
+      "bytes": 102775,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/ま/も/桃谷りり.md",
+        "docs/ja/人物/女优/ま/も/桃谷りり.md",
+        "docs/zh/人物/女优/ま/も/桃谷りり.md"
+      ],
+      "sha256": "72ea2c8351ca2eae1f18465a154c8fd30d35874125351548da1fedd9a9e5220b"
+    },
+    "https://pics.dmm.co.jp/digital/video/pets00053/pets00053jp-1.jpg": {
+      "asset": "bc976198fd3e979cd7be.jpg",
+      "bytes": 112018,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/や/ゆ/夢城イヴ.md",
+        "docs/ja/人物/女优/や/ゆ/夢城イヴ.md",
+        "docs/zh/人物/女优/や/ゆ/夢城イヴ.md"
+      ],
+      "sha256": "bc976198fd3e979cd7be7d37344ed16c41d78ca524acbe52885f5f507c11b641"
+    },
+    "https://pics.dmm.co.jp/mono/actjpgs/amatuki_azu.jpg": {
+      "asset": "5aa47f4e9d9e66a16222.jpg",
+      "bytes": 5387,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/あ/あ/天月あず.md",
+        "docs/ja/人物/女优/あ/あ/天月あず.md",
+        "docs/zh/人物/女优/あ/あ/天月あず.md"
+      ],
+      "sha256": "5aa47f4e9d9e66a16222fa7ef01e51d0ed493e5df153a763a992ff2cb0fa1301"
+    },
+    "https://pics.dmm.co.jp/mono/actjpgs/arimura_nozomi.jpg": {
+      "asset": "c6dbd8908aefdd361632.jpg",
+      "bytes": 13753,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/あ/あ/有村のぞみ.md",
+        "docs/ja/人物/女优/あ/あ/有村のぞみ.md",
+        "docs/zh/人物/女优/あ/あ/有村のぞみ.md"
+      ],
+      "sha256": "c6dbd8908aefdd3616323053086d01fc6d7da294b1ca81e40b38f8f46ce2020d"
+    },
+    "https://pics.dmm.co.jp/mono/actjpgs/ayase_kokoro.jpg": {
+      "asset": "82f25febb51dd005ebe2.jpg",
+      "bytes": 6416,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/あ/あ/綾瀬こころ.md",
+        "docs/ja/人物/女优/あ/あ/綾瀬こころ.md",
+        "docs/zh/人物/女优/あ/あ/綾瀬こころ.md"
+      ],
+      "sha256": "82f25febb51dd005ebe2f2602fc9f7a4a7ba1ba8020da253fee9e95aa7161fe2"
+    },
+    "https://pics.dmm.co.jp/mono/actjpgs/haruna_noa.jpg": {
+      "asset": "cc9ea15eda0b3de1dc63.jpg",
+      "bytes": 6111,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/は/は/羽月乃蒼.md",
+        "docs/ja/人物/女优/は/は/羽月乃蒼.md",
+        "docs/zh/人物/女优/は/は/羽月乃蒼.md"
+      ],
+      "sha256": "cc9ea15eda0b3de1dc6325cdf9fcf8fda3a6caae9f30801e59c9211441df22dd"
+    },
+    "https://pics.dmm.co.jp/mono/actjpgs/hinata_yuna.jpg": {
+      "asset": "f4a41259b6938cb7bf0b.jpg",
+      "bytes": 6668,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/は/ひ/日向由奈.md",
+        "docs/ja/人物/女优/は/ひ/日向由奈.md",
+        "docs/zh/人物/女优/は/ひ/日向由奈.md"
+      ],
+      "sha256": "f4a41259b6938cb7bf0be8ccf5e29f408dc8a5cbea3e4c26c13306dd7f6e121c"
+    },
+    "https://pics.dmm.co.jp/mono/actjpgs/kotone_hana2.jpg": {
+      "asset": "122831d65706934f4af6.jpg",
+      "bytes": 10370,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/か/こ/琴音華.md",
+        "docs/ja/人物/女优/か/こ/琴音華.md",
+        "docs/zh/人物/女优/か/こ/琴音華.md"
+      ],
+      "sha256": "122831d65706934f4af65f30239fd34372fb8498d55a1d6942e3f05be2b6102d"
+    },
+    "https://pics.dmm.co.jp/mono/actjpgs/kuraki_siori.jpg": {
+      "asset": "14201b79e44060cbb092.jpg",
+      "bytes": 6095,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/か/く/倉木しおり.md",
+        "docs/ja/人物/女优/か/く/倉木しおり.md",
+        "docs/zh/人物/女优/か/く/倉木しおり.md"
+      ],
+      "sha256": "14201b79e44060cbb092492323386c00cb3f628d065cc1236c35a11d3dd85eef"
+    },
+    "https://pics.dmm.co.jp/mono/actjpgs/kurumi_sakura.jpg": {
+      "asset": "4613344510af919a370b.jpg",
+      "bytes": 11498,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/か/く/胡桃さくら.md",
+        "docs/ja/人物/女优/か/く/胡桃さくら.md",
+        "docs/zh/人物/女优/か/く/胡桃さくら.md"
+      ],
+      "sha256": "4613344510af919a370b6c4c74b246c2ea190125a342d995cdef18d0448d7084"
+    },
+    "https://pics.dmm.co.jp/mono/actjpgs/miyagi_rie.jpg": {
+      "asset": "0a3d9d4796c84278ee89.jpg",
+      "bytes": 5920,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/ま/み/宮城りえ.md",
+        "docs/ja/人物/女优/ま/み/宮城りえ.md",
+        "docs/zh/人物/女优/ま/み/宮城りえ.md"
+      ],
+      "sha256": "0a3d9d4796c84278ee8969e90eb273f0b0053238fa0f3aece47a8ff48fb9781b"
+    },
+    "https://pics.dmm.co.jp/mono/actjpgs/mizuhara_misono.jpg": {
+      "asset": "6273319dd277badfed56.jpg",
+      "bytes": 6247,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/ま/み/水原みその.md",
+        "docs/ja/人物/女优/ま/み/水原みその.md",
+        "docs/zh/人物/女优/ま/み/水原みその.md"
+      ],
+      "sha256": "6273319dd277badfed561e80fbb8ec805eca8eee3cbfe85320f3ea56d1e82570"
+    },
+    "https://pics.dmm.co.jp/mono/actjpgs/nanase_iori.jpg": {
+      "asset": "36deedda1af481594a7f.jpg",
+      "bytes": 17635,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/な/な/七瀬いおり.md",
+        "docs/ja/人物/女优/な/な/七瀬いおり.md",
+        "docs/zh/人物/女优/な/な/七瀬いおり.md"
+      ],
+      "sha256": "36deedda1af481594a7f77680de08434a26edcc7b3f9a4c2d91222d69d326a15"
+    },
+    "https://pics.dmm.co.jp/mono/actjpgs/okuna_anna.jpg": {
+      "asset": "8eacc0253b1d8ed2e343.jpg",
+      "bytes": 4720,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/あ/お/奥菜アンナ.md",
+        "docs/ja/人物/女优/あ/お/奥菜アンナ.md",
+        "docs/zh/人物/女优/あ/お/奥菜アンナ.md"
+      ],
+      "sha256": "8eacc0253b1d8ed2e3433aad4e99db7ef6cd6adb0493c13f8c6bf96bd0529b64"
+    },
+    "https://pics.dmm.co.jp/mono/actjpgs/sachiko.jpg": {
+      "asset": "dee936a9220a683fa889.jpg",
+      "bytes": 14496,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/さ/さ/佐知子.md",
+        "docs/ja/人物/女优/さ/さ/佐知子.md",
+        "docs/zh/人物/女优/さ/さ/佐知子.md"
+      ],
+      "sha256": "dee936a9220a683fa889770f5d2c76ae1647d1243956eb643f8d87580bbc36d0"
+    },
+    "https://pics.dmm.co.jp/mono/actjpgs/tanaka_nene.jpg": {
+      "asset": "0b22e81456b322395d00.jpg",
+      "bytes": 9058,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/た/た/田中ねね.md",
+        "docs/ja/人物/女优/た/た/田中ねね.md",
+        "docs/zh/人物/女优/た/た/田中ねね.md"
+      ],
+      "sha256": "0b22e81456b322395d0078e8f3910366180f5e56aa588c1e30a2b66bb9bbeabd"
+    },
+    "https://pics.dmm.co.jp/mono/actjpgs/tatikawa_rie.jpg": {
+      "asset": "1bb9710f0cfdf412f571.jpg",
+      "bytes": 6166,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/た/た/立川理恵.md",
+        "docs/ja/人物/女优/た/た/立川理恵.md",
+        "docs/zh/人物/女优/た/た/立川理恵.md"
+      ],
+      "sha256": "1bb9710f0cfdf412f57100ab9bbfbb3764cea306cfc52a60f195899e5d660d82"
+    },
+    "https://pics.dmm.co.jp/mono/actjpgs/totuki_ruisa.jpg": {
+      "asset": "47a59401eae4fd746397.jpg",
+      "bytes": 6871,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/た/と/都月るいさ.md",
+        "docs/ja/人物/女优/た/と/都月るいさ.md",
+        "docs/zh/人物/女优/た/と/都月るいさ.md"
+      ],
+      "sha256": "47a59401eae4fd746397810a025eda53bb6a18b669e8c28478b7316e94e5e4bd"
+    },
+    "https://pics.dmm.co.jp/mono/actjpgs/tukino_runa2.jpg": {
+      "asset": "bfff49e46d0c317a8568.jpg",
+      "bytes": 9218,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/た/つ/月乃ルナ.md",
+        "docs/ja/人物/女优/た/つ/月乃ルナ.md",
+        "docs/zh/人物/女优/た/つ/月乃ルナ.md"
+      ],
+      "sha256": "bfff49e46d0c317a8568046a831fc587ff2eb043fc125c45f169498de56d3d99"
+    },
+    "https://pics.dmm.co.jp/mono/actjpgs/yuuri_maina.jpg": {
+      "asset": "f8469d229d2c82f4a5c7.jpg",
+      "bytes": 5516,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/や/ゆ/優梨まいな.md",
+        "docs/ja/人物/女优/や/ゆ/優梨まいな.md",
+        "docs/zh/人物/女优/や/ゆ/優梨まいな.md"
+      ],
+      "sha256": "f8469d229d2c82f4a5c7171220ef1fd5bb45e2fe6e4d4f905e9c325316329c71"
+    },
+    "https://prd.resource-api.lit.link/v1/images/resized?image_url=images/creator/21993531-608d-4f1f-89e2-d1b0fe55a40b/9936cf39-b4e0-4a26-baf1-068afcb5564d.jpg&width=240": {
+      "asset": "bc911a4e98d3f25e2198.webp",
+      "bytes": 10210,
+      "content_type": "image/webp",
+      "pages": [
+        "docs/en/人物/女优/あ/い/今賀はる.md",
+        "docs/ja/人物/女优/あ/い/今賀はる.md",
+        "docs/zh/人物/女优/あ/い/今賀はる.md"
+      ],
+      "sha256": "bc911a4e98d3f25e2198fd8b4a717151d7117a45d0d81b0438e0c90e2db17a56"
+    },
+    "https://prd.storage.lit.link/images/creators/a9245bdd-9f60-4282-b166-5931d4157cd5/cfd32a28-660f-4e00-8f9d-720f776e0923.jpeg": {
+      "asset": "18364c6503a6bf7f6357.jpg",
+      "bytes": 47709,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/か/か/神崎ゆま.md",
+        "docs/ja/人物/女优/か/か/神崎ゆま.md",
+        "docs/zh/人物/女优/か/か/神崎ゆま.md"
+      ],
+      "sha256": "18364c6503a6bf7f6357d093eed2e467dc76e0066f76e5e0c4d6141af98be122"
+    },
+    "https://pub.linx.live/contents/img.php?model_id=5480&target_id=24&s=2": {
+      "asset": "de27225e8e75c13b2df4.jpg",
+      "bytes": 14219,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/あ/う/宇流木さら.md",
+        "docs/ja/人物/女优/あ/う/宇流木さら.md",
+        "docs/zh/人物/女优/あ/う/宇流木さら.md"
+      ],
+      "sha256": "de27225e8e75c13b2df41b2302e3a678e9cafb9525f5c990774ce28ffb29aa66"
+    },
+    "https://stat.profile.ameba.jp/profile_images/20130107/20/80/65/j/o028602031357558881533.jpg": {
+      "asset": "63b841854d8daf2e0bf8.jpg",
+      "bytes": 14503,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/さ/し/白鳥香里奈.md",
+        "docs/ja/人物/女优/さ/し/白鳥香里奈.md",
+        "docs/zh/人物/女优/さ/し/白鳥香里奈.md"
+      ],
+      "sha256": "63b841854d8daf2e0bf8608f81e785e74d7281861309a2dd7b0ee01ebd857b2c"
+    },
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Trend_Girls_Photo_Session_%28September_27%2C_2025%29IMG_2740.jpg/250px-Trend_Girls_Photo_Session_%28September_27%2C_2025%29IMG_2740.jpg": {
+      "asset": "286515dd6b2b73dcba48.jpg",
+      "bytes": 26593,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/は/ふ/藤森里穂.md",
+        "docs/ja/人物/女优/は/ふ/藤森里穂.md",
+        "docs/zh/人物/女优/は/ふ/藤森里穂.md"
+      ],
+      "sha256": "286515dd6b2b73dcba48f5274762f769ca2e6802854158acd78f8c403b8a5c04"
+    },
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Trend_Girls_Photo_Session_%28September_27%2C_2025%29IMG_1483.jpg/250px-Trend_Girls_Photo_Session_%28September_27%2C_2025%29IMG_1483.jpg": {
+      "asset": "a4ccf29fbe169197c162.jpg",
+      "bytes": 20936,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/ま/ま/松本菜奈実.md",
+        "docs/ja/人物/女优/ま/ま/松本菜奈実.md",
+        "docs/zh/人物/女优/ま/ま/松本菜奈実.md"
+      ],
+      "sha256": "a4ccf29fbe169197c162285ba4c1e0b9ea0feca55c76f568fbe38edd00eedb73"
+    },
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Trend_Girls_Photo_Session_%28September_28%2C_2025%29_IMG_3591.jpg/250px-Trend_Girls_Photo_Session_%28September_28%2C_2025%29_IMG_3591.jpg": {
+      "asset": "6b5d298aac0ed068dda3.jpg",
+      "bytes": 24540,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/や/よ/依本しおり.md",
+        "docs/ja/人物/女优/や/よ/依本しおり.md",
+        "docs/zh/人物/女优/や/よ/依本しおり.md"
+      ],
+      "sha256": "6b5d298aac0ed068dda301458a1815468d840adddc71840cd9f8d40a7ef0184b"
+    },
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/%E6%96%B0%E6%9D%91%E3%81%82%E3%81%8B%E3%82%8A.jpg/250px-%E6%96%B0%E6%9D%91%E3%81%82%E3%81%8B%E3%82%8A.jpg": {
+      "asset": "41fc94f82811f0db248d.jpg",
+      "bytes": 25780,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/な/に/新村あかり.md",
+        "docs/ja/人物/女优/な/に/新村あかり.md",
+        "docs/zh/人物/女优/な/に/新村あかり.md"
+      ],
+      "sha256": "41fc94f82811f0db248d431927defbcecd59c0a5bec00706af7b451d9ee66220"
+    },
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/August_15%2C_2024%2C_%E2%80%9CModern_Mahjong_Academy%E2%80%9D%2C_Konosu_City%2C_Saitama_Prefecture_IMG_6918.jpg/250px-August_15%2C_2024%2C_%E2%80%9CModern_Mahjong_Academy%E2%80%9D%2C_Konosu_City%2C_Saitama_Prefecture_IMG_6918.jpg": {
+      "asset": "a7f38c7e452fe1355888.jpg",
+      "bytes": 36505,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/な/な/渚あいか.md",
+        "docs/ja/人物/女优/な/な/渚あいか.md",
+        "docs/zh/人物/女优/な/な/渚あいか.md"
+      ],
+      "sha256": "a7f38c7e452fe1355888c110c910e66eb2ed29e5608c4b1120b82af9a1824ffd"
+    },
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Mana_Sakura%2C_2017_%28cropped%29.jpg/250px-Mana_Sakura%2C_2017_%28cropped%29.jpg": {
+      "asset": "e682b25cff297aaca3c1.jpg",
+      "bytes": 29272,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/さ/さ/紗倉まな.md",
+        "docs/ja/人物/女优/さ/さ/紗倉まな.md",
+        "docs/zh/人物/女优/さ/さ/紗倉まな.md"
+      ],
+      "sha256": "e682b25cff297aaca3c1791ca9d94bd3a7e2a9873c68ce50d15618d0a204d69a"
+    },
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Natsu_hinata_20250504.jpg/250px-Natsu_hinata_20250504.jpg": {
+      "asset": "8d90fd77df8a924a7cb5.jpg",
+      "bytes": 23560,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/は/ひ/ひなたなつ.md",
+        "docs/ja/人物/女优/は/ひ/ひなたなつ.md",
+        "docs/zh/人物/女优/は/ひ/ひなたなつ.md"
+      ],
+      "sha256": "8d90fd77df8a924a7cb5fcb81018507dd38090a35a04bdaa59295f60f76ca4c1"
+    },
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Kindai_Mahjong_Swimsuit_Festival_%28July_1%2C_2026%29IMG_8740.jpg/250px-Kindai_Mahjong_Swimsuit_Festival_%28July_1%2C_2026%29IMG_8740.jpg": {
+      "asset": "41e283ea0578ab15bf7f.jpg",
+      "bytes": 28602,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/さ/さ/斎藤あみり.md",
+        "docs/ja/人物/女优/さ/さ/斎藤あみり.md",
+        "docs/zh/人物/女优/さ/さ/斎藤あみり.md"
+      ],
+      "sha256": "41e283ea0578ab15bf7f540e71a75f4db34248e0f4bf881388f1cca2d7a3770b"
+    },
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Trend_Girls_Photo_Session_%28May_3%2C_2025%29Image_processing_IMG_1891.jpg/250px-Trend_Girls_Photo_Session_%28May_3%2C_2025%29Image_processing_IMG_1891.jpg": {
+      "asset": "29c0437eff3f0dab8fbb.jpg",
+      "bytes": 18994,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/た/と/通野未帆.md",
+        "docs/ja/人物/女优/た/と/通野未帆.md",
+        "docs/zh/人物/女优/た/と/通野未帆.md"
+      ],
+      "sha256": "29c0437eff3f0dab8fbbf83a3fff73d73a076001b6342ed828c5789c87459f31"
+    },
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Mary_Tachibana.jpg/250px-Mary_Tachibana.jpg": {
+      "asset": "71602ddc8e3381e8b741.jpg",
+      "bytes": 20290,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/た/た/橘メアリー.md",
+        "docs/ja/人物/女优/た/た/橘メアリー.md",
+        "docs/zh/人物/女优/た/た/橘メアリー.md"
+      ],
+      "sha256": "71602ddc8e3381e8b74191a238cf2b7f1b0c31749c8688c136a0529040f85854"
+    },
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Trend_Girls_Photo_Session_%28May_4%2C_2025%29IMG_1501.jpg/250px-Trend_Girls_Photo_Session_%28May_4%2C_2025%29IMG_1501.jpg": {
+      "asset": "f10ad7a912fe9f82eb82.jpg",
+      "bytes": 28380,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/た/つ/辻井ほのか.md",
+        "docs/ja/人物/女优/た/つ/辻井ほのか.md",
+        "docs/zh/人物/女优/た/つ/辻井ほのか.md"
+      ],
+      "sha256": "f10ad7a912fe9f82eb8271e4ae5413ebf0538c5ee84c151a3253541799bf3873"
+    },
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Fresh_Festival_2023_in_Shirakobato_Water_Park_IMG_3023.jpg/250px-Fresh_Festival_2023_in_Shirakobato_Water_Park_IMG_3023.jpg": {
+      "asset": "b1424a8fa10cd9699374.jpg",
+      "bytes": 24355,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/あ/う/うんぱい.md",
+        "docs/ja/人物/女优/あ/う/うんぱい.md",
+        "docs/zh/人物/女优/あ/う/うんぱい.md"
+      ],
+      "sha256": "b1424a8fa10cd9699374685d8a8d3fdfe15677dfb79cf7fc0811f951e27a84e2"
+    },
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Yura_Kano%27s_stage_greeting_IMG_4608.jpg/250px-Yura_Kano%27s_stage_greeting_IMG_4608.jpg": {
+      "asset": "46ba5ce43e0559e26d87.jpg",
+      "bytes": 16026,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/か/か/架乃ゆら.md",
+        "docs/ja/人物/女优/か/か/架乃ゆら.md",
+        "docs/zh/人物/女优/か/か/架乃ゆら.md"
+      ],
+      "sha256": "46ba5ce43e0559e26d87da1547c9ba8a4b89daf24ba758baa1af39ebb098aa96"
+    },
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Gravure_idol_photographed_on_May_10%2C_2026IMG_5867.jpg/250px-Gravure_idol_photographed_on_May_10%2C_2026IMG_5867.jpg": {
+      "asset": "397089760d634642f1e4.jpg",
+      "bytes": 25566,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/か/く/日下部加奈.md",
+        "docs/ja/人物/女优/か/く/日下部加奈.md",
+        "docs/zh/人物/女优/か/く/日下部加奈.md"
+      ],
+      "sha256": "397089760d634642f1e44e5055982d2da01b32ca3e9306e1f603afd42f08396c"
+    },
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Gravure_idol_photographed_on_May_10%2C_2026IMG_2264.jpg/250px-Gravure_idol_photographed_on_May_10%2C_2026IMG_2264.jpg": {
+      "asset": "a9aac1c96845ac426ad1.webp",
+      "bytes": 16164,
+      "content_type": "image/webp",
+      "pages": [
+        "docs/en/人物/女优/あ/あ/明里つむぎ.md",
+        "docs/ja/人物/女优/あ/あ/明里つむぎ.md",
+        "docs/zh/人物/女优/あ/あ/明里つむぎ.md"
+      ],
+      "sha256": "a9aac1c96845ac426ad184fa56b596e818a974a7be1cbab938e33887a79714d1"
+    },
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Stage_greeting_for_the_movie_%22Love_in_the_Diary_Box%22IMG_0312.jpg/250px-Stage_greeting_for_the_movie_%22Love_in_the_Diary_Box%22IMG_0312.jpg": {
+      "asset": "f86ab6dfc726b3b2feba.jpg",
+      "bytes": 17250,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/か/き/木下凛々子.md",
+        "docs/ja/人物/女优/か/き/木下凛々子.md",
+        "docs/zh/人物/女优/か/き/木下凛々子.md"
+      ],
+      "sha256": "f86ab6dfc726b3b2feba312a28a7c4548677faec27ec7d34c320d01cf2800aa7"
+    },
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Trend_Girls_Photo_Session_%28September_27%2C_2025%29IMG_1788.jpg/250px-Trend_Girls_Photo_Session_%28September_27%2C_2025%29IMG_1788.jpg": {
+      "asset": "19f77ce87f1ce834ebab.jpg",
+      "bytes": 23477,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/な/に/虹村ゆみ.md",
+        "docs/ja/人物/女优/な/に/虹村ゆみ.md",
+        "docs/zh/人物/女优/な/に/虹村ゆみ.md"
+      ],
+      "sha256": "19f77ce87f1ce834ebabcf8554c5bffa080f52de4a5dd88fb62f879176db9d58"
+    },
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Nekomanma%21%21_from_Otsuki-chan_no_Uta_1st_single_mini_live_Tower_Records_Ikebukuro_store_IMG_4565.jpg/250px-Nekomanma%21%21_from_Otsuki-chan_no_Uta_1st_single_mini_live_Tower_Records_Ikebukuro_store_IMG_4565.jpg": {
+      "asset": "6c23d5e79115c8a5c6b6.jpg",
+      "bytes": 27943,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/さ/さ/佐々木さき.md",
+        "docs/ja/人物/女优/さ/さ/佐々木さき.md",
+        "docs/zh/人物/女优/さ/さ/佐々木さき.md"
+      ],
+      "sha256": "6c23d5e79115c8a5c6b67b5cdb710699f3d2fc0f1b7c8889724c1b1499978cd5"
+    },
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/FALENO_presents_Liberation%21_No-Bra-dio_August_22%2C_2026IMG_4455.jpg/250px-FALENO_presents_Liberation%21_No-Bra-dio_August_22%2C_2026IMG_4455.jpg": {
+      "asset": "2eacba0f8e7484a45c89.jpg",
+      "bytes": 18910,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/ま/み/美咲かんな.md",
+        "docs/ja/人物/女优/ま/み/美咲かんな.md",
+        "docs/zh/人物/女优/ま/み/美咲かんな.md"
+      ],
+      "sha256": "2eacba0f8e7484a45c89522787bcf8f72008ea83d87b8d9a4d0a0e4c651ebca4"
+    },
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Trend_Girls_Photo_Session_%28September_28%2C_2025%29_IMG_3983.jpg/250px-Trend_Girls_Photo_Session_%28September_28%2C_2025%29_IMG_3983.jpg": {
+      "asset": "dc85e0107fbdc639bf0d.jpg",
+      "bytes": 23984,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/た/つ/月野江すい.md",
+        "docs/ja/人物/女优/た/つ/月野江すい.md",
+        "docs/zh/人物/女优/た/つ/月野江すい.md"
+      ],
+      "sha256": "dc85e0107fbdc639bf0d1b4dac39d72f1bbabcfe04c35a280628cbc0302b8234"
+    },
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Kindai_Mahjong_Swimsuit_Festival_%28October_1_%2C_2026%29IMG_1304.jpg/250px-Kindai_Mahjong_Swimsuit_Festival_%28October_1_%2C_2026%29IMG_1304.jpg": {
+      "asset": "78d1f657874b5888cc75.jpg",
+      "bytes": 27159,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/ま/み/三田真鈴.md",
+        "docs/ja/人物/女优/ま/み/三田真鈴.md",
+        "docs/zh/人物/女优/ま/み/三田真鈴.md"
+      ],
+      "sha256": "78d1f657874b5888cc759d9702d866ad048c7ef7361bab0717e057138976bb8a"
+    },
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Trend_Girls_Photo_Session_%28May_4%2C_2025%29IMG_3946.jpg/250px-Trend_Girls_Photo_Session_%28May_4%2C_2025%29IMG_3946.jpg": {
+      "asset": "810d85a39a1bed743160.webp",
+      "bytes": 21396,
+      "content_type": "image/webp",
+      "pages": [
+        "docs/en/人物/女优/あ/あ/青空ひかり.md",
+        "docs/ja/人物/女优/あ/あ/青空ひかり.md",
+        "docs/zh/人物/女优/あ/あ/青空ひかり.md"
+      ],
+      "sha256": "810d85a39a1bed743160dfd09ce214abc7820b7963be76ae1427ac5f99d1da67"
+    },
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/RamutaraMEDIA_WORLD_AKIBA_IMG_1947-01.jpg/250px-RamutaraMEDIA_WORLD_AKIBA_IMG_1947-01.jpg": {
+      "asset": "82256f58cf6073fcb7f9.jpg",
+      "bytes": 19568,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/か/か/加美杏奈.md",
+        "docs/ja/人物/女优/か/か/加美杏奈.md",
+        "docs/zh/人物/女优/か/か/加美杏奈.md"
+      ],
+      "sha256": "82256f58cf6073fcb7f9b2017a6c6871448e41f68be52b7fbce141cce68fe3f7"
+    },
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Kindai_Mahjong_Swimsuit_Festival_%28October_1_%2C_2026%29IMG_2271.jpg/250px-Kindai_Mahjong_Swimsuit_Festival_%28October_1_%2C_2026%29IMG_2271.jpg": {
+      "asset": "d708329873f6a76a8f17.jpg",
+      "bytes": 31780,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/あ/あ/明日葉みつは.md",
+        "docs/ja/人物/女优/あ/あ/明日葉みつは.md",
+        "docs/zh/人物/女优/あ/あ/明日葉みつは.md"
+      ],
+      "sha256": "d708329873f6a76a8f1734d20dac9bfed3be0f51c74dd4a9bf9e8b83ca8ebb2d"
+    },
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Tregal_Academy_Cultural_Festival_2026IMG_5485.jpg/250px-Tregal_Academy_Cultural_Festival_2026IMG_5485.jpg": {
+      "asset": "b87701cdc40d67bd2d87.webp",
+      "bytes": 17280,
+      "content_type": "image/webp",
+      "pages": [
+        "docs/en/人物/女优/あ/あ/新木希空.md",
+        "docs/ja/人物/女优/あ/あ/新木希空.md",
+        "docs/zh/人物/女优/あ/あ/新木希空.md"
+      ],
+      "sha256": "b87701cdc40d67bd2d878c32ba9f49c3704b979f05a6ea0e1391c46343074933"
+    },
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Stage_greeting_for_the_film_%22Love_is_Augmented_Reality%22IMG_0273cu.jpg/250px-Stage_greeting_for_the_film_%22Love_is_Augmented_Reality%22IMG_0273cu.jpg": {
+      "asset": "976fea52d30efadc7c00.jpg",
+      "bytes": 15583,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/さ/す/鈴木真夕.md",
+        "docs/ja/人物/女优/さ/す/鈴木真夕.md",
+        "docs/zh/人物/女优/さ/す/鈴木真夕.md"
+      ],
+      "sha256": "976fea52d30efadc7c006570a00c96b3f4957c0d0bb185d8edeed4eccfb3ef8e"
+    },
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Trend_Girls_Photo_Session_%28September_15%2C_2024%29IMG_9350.jpg/250px-Trend_Girls_Photo_Session_%28September_15%2C_2024%29IMG_9350.jpg": {
+      "asset": "c429a43c3f605fbfffd1.jpg",
+      "bytes": 13844,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/な/な/七瀬アリス.md",
+        "docs/ja/人物/女优/な/な/七瀬アリス.md",
+        "docs/zh/人物/女优/な/な/七瀬アリス.md"
+      ],
+      "sha256": "c429a43c3f605fbfffd17dfd074ba83742e5fd7695d7a11fb0e73d7c92cb3365"
+    },
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Niko-Kawagoe-Chef---2025-12-24_048.jpg/250px-Niko-Kawagoe-Chef---2025-12-24_048.jpg": {
+      "asset": "b5de73bf878ce97701ec.jpg",
+      "bytes": 20514,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/か/か/川越にこ.md",
+        "docs/ja/人物/女优/か/か/川越にこ.md",
+        "docs/zh/人物/女优/か/か/川越にこ.md"
+      ],
+      "sha256": "b5de73bf878ce97701ec76841ba43f0226f755720ec16cdb9cd661368ce5a177"
+    },
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Trend_Girls_Photo_Session_%28September_28%2C_2025%29_IMG_3583.jpg/250px-Trend_Girls_Photo_Session_%28September_28%2C_2025%29_IMG_3583.jpg": {
+      "asset": "3212c6c31165b11da71b.jpg",
+      "bytes": 30350,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/か/き/清宮仁愛.md",
+        "docs/ja/人物/女优/か/き/清宮仁愛.md",
+        "docs/zh/人物/女优/か/き/清宮仁愛.md"
+      ],
+      "sha256": "3212c6c31165b11da71b2e61aabd0c751ad94e4cfe50e1b429d8f4d16d061b09"
+    },
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Trend_Girls_Photo_Session_%28September_28%2C_2025%29_IMG_3640.jpg/250px-Trend_Girls_Photo_Session_%28September_28%2C_2025%29_IMG_3640.jpg": {
+      "asset": "42f1f7b7e86e56d64258.jpg",
+      "bytes": 24611,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/ま/む/村上悠華.md",
+        "docs/ja/人物/女优/ま/む/村上悠華.md",
+        "docs/zh/人物/女优/ま/む/村上悠華.md"
+      ],
+      "sha256": "42f1f7b7e86e56d642585bbee66b81049e2839fdc68bbfe1bcd691f40a5beaa8"
+    },
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Smiling_Ai_Hongo_%282024%2902.jpg/250px-Smiling_Ai_Hongo_%282024%2902.jpg": {
+      "asset": "5bd6157e538635af2684.jpg",
+      "bytes": 20105,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/は/ほ/本郷愛.md",
+        "docs/ja/人物/女优/は/ほ/本郷愛.md",
+        "docs/zh/人物/女优/は/ほ/本郷愛.md"
+      ],
+      "sha256": "5bd6157e538635af2684f62e9e260fd64e04c2f67bddc69a103df8b422d948a6"
+    },
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Kindai_Mahjong_Swimsuit_Festival_%28September_30%2C_2026%29IMG_8883.jpg/250px-Kindai_Mahjong_Swimsuit_Festival_%28September_30%2C_2026%29IMG_8883.jpg": {
+      "asset": "e8462d1c32291dbe03e9.jpg",
+      "bytes": 31768,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/あ/あ/安達夕莉.md",
+        "docs/ja/人物/女优/あ/あ/安達夕莉.md",
+        "docs/zh/人物/女优/あ/あ/安達夕莉.md"
+      ],
+      "sha256": "e8462d1c32291dbe03e9b6b3e539dc9cb6f849b319e649e6846281d82d41e94e"
+    },
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Fresh_Summer_Fes%21%21_Gold_Division_IMG_0074.jpg/250px-Fresh_Summer_Fes%21%21_Gold_Division_IMG_0074.jpg": {
+      "asset": "fd1a554c2bc7ad1eff48.jpg",
+      "bytes": 21418,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/か/く/枢木あおい.md",
+        "docs/ja/人物/女优/か/く/枢木あおい.md",
+        "docs/zh/人物/女优/か/く/枢木あおい.md"
+      ],
+      "sha256": "fd1a554c2bc7ad1eff48418dc58ac90325c3f3cd43fd13121e0a095af6389e15"
+    },
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Trend_Girls_Photo_Session_%28September_14%2C_2024%29IMG_4222.jpg/250px-Trend_Girls_Photo_Session_%28September_14%2C_2024%29IMG_4222.jpg": {
+      "asset": "5b589d8b7b0b73467bc6.jpg",
+      "bytes": 23714,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/あ/お/推川ゆうり.md",
+        "docs/ja/人物/女优/あ/お/推川ゆうり.md",
+        "docs/zh/人物/女优/あ/お/推川ゆうり.md"
+      ],
+      "sha256": "5b589d8b7b0b73467bc6d961f0b73f1e9918c71e7023514957d7b57dce0619ba"
+    },
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Woman_walking_the_runway_in_a_striped_swimsuit.png/250px-Woman_walking_the_runway_in_a_striped_swimsuit.png": {
+      "asset": "331c4ce27dacbaa0ccc3.png",
+      "bytes": 136506,
+      "content_type": "image/png",
+      "pages": [
+        "docs/en/人物/女优/あ/あ/蒼井すず.md",
+        "docs/ja/人物/女优/あ/あ/蒼井すず.md",
+        "docs/zh/人物/女优/あ/あ/蒼井すず.md"
+      ],
+      "sha256": "331c4ce27dacbaa0ccc313826ea7d93e55fb765538ea4c9099f73704da2d0f33"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/1/19/Hime_Tsukino_4.jpg": {
+      "asset": "2a788c519394a5a445e9.jpg",
+      "bytes": 406062,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/た/つ/月野姫.md",
+        "docs/ja/人物/女优/た/つ/月野姫.md",
+        "docs/zh/人物/女优/た/つ/月野姫.md"
+      ],
+      "sha256": "2a788c519394a5a445e9edc3567588bdf55fa6ccef68dc73acb4867512505cbb"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/2/22/TRE2025NEWS_Videoframe_885CUTOUT.png": {
+      "asset": "a05b7832d3323c29b011.png",
+      "bytes": 158707,
+      "content_type": "image/png",
+      "pages": [
+        "docs/en/人物/女优/な/に/西宫梦.md",
+        "docs/ja/人物/女优/な/に/西宫梦.md",
+        "docs/zh/人物/女优/な/に/西宫梦.md"
+      ],
+      "sha256": "a05b7832d3323c29b011be8ebff0eb8c3a0ecae436b3f1cdbd718d2ca3060c43"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/b/bc/20230804_TRE_%E5%8F%B0%E5%8C%97%E5%9C%8B%E9%9A%9B%E6%88%90%E4%BA%BA%E5%B1%9511-2.jpg?utm_source=ja.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled": {
+      "asset": "955e4264ad09d945d739.jpg",
+      "bytes": 14695,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/さ/す/末広純.md",
+        "docs/ja/人物/女优/さ/す/末広純.md",
+        "docs/zh/人物/女优/さ/す/末広純.md"
+      ],
+      "sha256": "955e4264ad09d945d7399b57b6ed611f4deb261f6d28ba5b409141b51078ff2e"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Kindai_Mahjong_Swimsuit_Festival_%28September_21%2C_2024%29IMG_1275.jpg/500px-Kindai_Mahjong_Swimsuit_Festival_%28September_21%2C_2024%29IMG_1275.jpg": {
+      "asset": "65c864bf89c9707f8e38.jpg",
+      "bytes": 63059,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/あ/あ/新有菜.md",
+        "docs/ja/人物/女优/あ/あ/新有菜.md",
+        "docs/zh/人物/女优/あ/あ/新有菜.md"
+      ],
+      "sha256": "65c864bf89c9707f8e38f70b20678b7ee9837f47542a2c1e84a3d9eb765578d8"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Kindai_Mahjong_Swimsuit_Festival_(September_21,_2024)IMG_1275.jpg/500px-Kindai_Mahjong_Swimsuit_Festival_(September_21,_2024)IMG_1275.jpg": {
+      "asset": "65c864bf89c9707f8e38.jpg",
+      "bytes": 63059,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/は/は/桥本有菜.md",
+        "docs/ja/人物/女优/は/は/桥本有菜.md",
+        "docs/zh/人物/女优/は/は/桥本有菜.md"
+      ],
+      "sha256": "65c864bf89c9707f8e38f70b20678b7ee9837f47542a2c1e84a3d9eb765578d8"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/20230804_TRE_%E5%8F%B0%E5%8C%97%E5%9C%8B%E9%9A%9B%E6%88%90%E4%BA%BA%E5%B1%9509Rora_Misaki.jpg/500px-20230804_TRE_%E5%8F%B0%E5%8C%97%E5%9C%8B%E9%9A%9B%E6%88%90%E4%BA%BA%E5%B1%9509Rora_Misaki.jpg": {
+      "asset": "910710647ca2a8c825b9.jpg",
+      "bytes": 33279,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/た/た/泷泽萝拉.md",
+        "docs/ja/人物/女优/た/た/泷泽萝拉.md",
+        "docs/zh/人物/女优/た/た/泷泽萝拉.md"
+      ],
+      "sha256": "910710647ca2a8c825b9f76a8e0ba30408d9644795d50dc0b9fd064eac956ffe"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Fresh_Summer_Fes%21%21_Gold_Division_IMG_9688.jpg/500px-Fresh_Summer_Fes%21%21_Gold_Division_IMG_9688.jpg": {
+      "asset": "4d0d0c2c6f88458f1e2b.jpg",
+      "bytes": 49366,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/あ/お/奥田咲.md",
+        "docs/ja/人物/女优/あ/お/奥田咲.md",
+        "docs/zh/人物/女优/あ/お/奥田咲.md"
+      ],
+      "sha256": "4d0d0c2c6f88458f1e2b3af3ecafccff29c532e8e3a3fbe8092138608e79ad75"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Tachibana_ayako_ha_miraretai_IMG_8836.jpg/500px-Tachibana_ayako_ha_miraretai_IMG_8836.jpg": {
+      "asset": "fbf851dace1c02585611.jpg",
+      "bytes": 48141,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/や/よ/吉根ゆりあ.md",
+        "docs/ja/人物/女优/や/よ/吉根ゆりあ.md",
+        "docs/zh/人物/女优/や/よ/吉根ゆりあ.md"
+      ],
+      "sha256": "fbf851dace1c02585611eaa36a5fcf18198d605e15078aa26afa5bb21ae1f835"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Trend_Girls_Photo_Session_%28May_4%2C_2025%29IMG_4229.jpg/500px-Trend_Girls_Photo_Session_%28May_4%2C_2025%29IMG_4229.jpg": {
+      "asset": "94962e9b30e910a2b5d3.jpg",
+      "bytes": 60320,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/や/や/八掛うみ.md",
+        "docs/ja/人物/女优/や/や/八掛うみ.md",
+        "docs/zh/人物/女优/や/や/八掛うみ.md"
+      ],
+      "sha256": "94962e9b30e910a2b5d3a35a8350a01b260839ad18f0743069712f274cada779"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Midsummer_Swimsuit_Festival_%28July_3%2C_2025%29DSC_6737.jpg/500px-Midsummer_Swimsuit_Festival_%28July_3%2C_2025%29DSC_6737.jpg": {
+      "asset": "6b584593225a1a3dadab.jpg",
+      "bytes": 89454,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/や/や/弥生みづき.md",
+        "docs/ja/人物/女优/や/や/弥生みづき.md",
+        "docs/zh/人物/女优/や/や/弥生みづき.md"
+      ],
+      "sha256": "6b584593225a1a3dadaba3908befd390ca410d4ddf387cf1afacb8e31bc11d12"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Trend_Girls_Photo_Session_%28September_27%2C_2025%29IMG_2053.jpg/500px-Trend_Girls_Photo_Session_%28September_27%2C_2025%29IMG_2053.jpg": {
+      "asset": "ec756aa5cf245b271fc9.jpg",
+      "bytes": 85774,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/あ/お/小那海あや.md",
+        "docs/ja/人物/女优/あ/お/小那海あや.md",
+        "docs/zh/人物/女优/あ/お/小那海あや.md"
+      ],
+      "sha256": "ec756aa5cf245b271fc962e271eb4213ea17b60c37eab37047049034d0371fe9"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/August_15%2C_2024%2C_%E2%80%9CModern_Mahjong_Academy%E2%80%9D%2C_Konosu_City%2C_Saitama_Prefecture_IMG_6758.jpg/500px-August_15%2C_2024%2C_%E2%80%9CModern_Mahjong_Academy%E2%80%9D%2C_Konosu_City%2C_Saitama_Prefecture_IMG_6758.jpg": {
+      "asset": "a19c14204ae6e249bd94.jpg",
+      "bytes": 81804,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/あ/あ/葵伊吹.md",
+        "docs/ja/人物/女优/あ/あ/葵伊吹.md",
+        "docs/zh/人物/女优/あ/あ/葵伊吹.md"
+      ],
+      "sha256": "a19c14204ae6e249bd944ee5d3dae128dbe526a09998d33116ab86d18582a1d4"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Midsummer_Swimsuit_Festival_%28July_2%2C_2025%29IMG_4902.jpg/500px-Midsummer_Swimsuit_Festival_%28July_2%2C_2025%29IMG_4902.jpg": {
+      "asset": "ff75f66984e20c579a8b.jpg",
+      "bytes": 93316,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/か/こ/小宵虎南.md",
+        "docs/ja/人物/女优/か/こ/小宵虎南.md",
+        "docs/zh/人物/女优/か/こ/小宵虎南.md"
+      ],
+      "sha256": "ff75f66984e20c579a8bb8ee8d31a6c73a4a4cf486b5725a6518bf655954d04e"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Shiina_Sora_CIMG5165.jpg/500px-Shiina_Sora_CIMG5165.jpg": {
+      "asset": "36cdc8a047c414a4e41d.jpg",
+      "bytes": 65152,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/さ/し/椎名空.md",
+        "docs/ja/人物/女优/さ/し/椎名空.md",
+        "docs/zh/人物/女优/さ/し/椎名空.md"
+      ],
+      "sha256": "36cdc8a047c414a4e41d84401a10c8c1aa4c29a98734e74863c5558676fd23c5"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/August_15,_2024,_%E2%80%9CModern_Mahjong_Academy%E2%80%9D,_Konosu_City,_Saitama_Prefecture_IMG_5631.jpg/500px-August_15,_2024,_%E2%80%9CModern_Mahjong_Academy%E2%80%9D,_Konosu_City,_Saitama_Prefecture_IMG_5631.jpg": {
+      "asset": "bfd36f71b1426e5aaf2a.jpg",
+      "bytes": 121185,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/さ/し/白上咲花.md",
+        "docs/ja/人物/女优/さ/し/白上咲花.md",
+        "docs/zh/人物/女优/さ/し/白上咲花.md"
+      ],
+      "sha256": "bfd36f71b1426e5aaf2a45915fa3731ade3046428e4122bea0fe6c858c716a22"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Fresh_Festival_2023_in_Shirakobato_Water_Park_IMG_1104.jpg/500px-Fresh_Festival_2023_in_Shirakobato_Water_Park_IMG_1104.jpg": {
+      "asset": "b57e4f6acf94c2796d4f.jpg",
+      "bytes": 66576,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/か/か/枫花.md",
+        "docs/ja/人物/女优/か/か/枫花.md",
+        "docs/zh/人物/女优/か/か/枫花.md"
+      ],
+      "sha256": "b57e4f6acf94c2796d4fa55d975e6153b92b12c8623e5a01e62f34ec55bb6cad"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Asami_Yuma.jpg/500px-Asami_Yuma.jpg": {
+      "asset": "bce5747db6d19d00ea4b.jpg",
+      "bytes": 78229,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/あ/あ/麻美由真.md",
+        "docs/ja/人物/女优/あ/あ/麻美由真.md",
+        "docs/zh/人物/女优/あ/あ/麻美由真.md"
+      ],
+      "sha256": "bce5747db6d19d00ea4b5dddf6a6c78cd072c840a4011042e0369aad613c0144"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Julia,_Japanese_porn_actress.jpg/500px-Julia,_Japanese_porn_actress.jpg": {
+      "asset": "9466083b5a3434384c2a.jpg",
+      "bytes": 94514,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/さ/し/Julia.md",
+        "docs/ja/人物/女优/さ/し/Julia.md",
+        "docs/zh/人物/女优/さ/し/Julia.md"
+      ],
+      "sha256": "9466083b5a3434384c2a42446fecefc637abe9ccfed7c249be0347ff2eb835a9"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/MAKOTO_TODA_CIMG3004.jpg/500px-MAKOTO_TODA_CIMG3004.jpg": {
+      "asset": "d6e9f8c84efa0b0d2e1c.jpg",
+      "bytes": 72536,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/た/と/户田真琴.md",
+        "docs/ja/人物/女优/た/と/户田真琴.md",
+        "docs/zh/人物/女优/た/と/户田真琴.md"
+      ],
+      "sha256": "d6e9f8c84efa0b0d2e1c3ee9651efdd428984e1a8eacc8726f44f3eb7ca0dbaf"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Tukumo_Yoru.jpg/500px-Tukumo_Yoru.jpg": {
+      "asset": "176a78d2975aa26572b2.jpg",
+      "bytes": 54129,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/た/つ/月雲よる.md",
+        "docs/ja/人物/女优/た/つ/月雲よる.md",
+        "docs/zh/人物/女优/た/つ/月雲よる.md"
+      ],
+      "sha256": "176a78d2975aa26572b23a3eeeac70a881e9e5cc985e419ee02ee7a39e6b41e6"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Gravure_idol_photographed_on_May_10%2C_2026IMG_2240.jpg/500px-Gravure_idol_photographed_on_May_10%2C_2026IMG_2240.jpg": {
+      "asset": "55580fc2fb262ee966a4.jpg",
+      "bytes": 66420,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/さ/し/白峰美羽.md",
+        "docs/ja/人物/女优/さ/し/白峰美羽.md",
+        "docs/zh/人物/女优/さ/し/白峰美羽.md"
+      ],
+      "sha256": "55580fc2fb262ee966a48015661e1cc4118f4694ea5c00850c1ce0d3597c4596"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Mikami_Yua_to_K-POP_CIMG6553_%28cropped%29.jpg/500px-Mikami_Yua_to_K-POP_CIMG6553_%28cropped%29.jpg": {
+      "asset": "7b561d3fa23ddbec8c3e.webp",
+      "bytes": 42764,
+      "content_type": "image/webp",
+      "pages": [
+        "docs/en/人物/女优/ま/み/三上悠亚.md",
+        "docs/ja/人物/女优/ま/み/三上悠亚.md",
+        "docs/zh/人物/女优/ま/み/三上悠亚.md"
+      ],
+      "sha256": "7b561d3fa23ddbec8c3ebca9ac9ddc84c9510becf69719706d5f39f1717771a9"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Iori-Kogawa-Hitotsunagi1-2022-03-15.jpg/500px-Iori-Kogawa-Hitotsunagi1-2022-03-15.jpg": {
+      "asset": "8ac4d431191d02e37307.jpg",
+      "bytes": 51364,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/は/ふ/古川伊织.md",
+        "docs/ja/人物/女优/は/ふ/古川伊织.md",
+        "docs/zh/人物/女优/は/ふ/古川伊织.md"
+      ],
+      "sha256": "8ac4d431191d02e373073d4693d60aaecee1ebbb1e227c090d156659996dc151"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Midsummer_Swimsuit_Festival_%28July_2%2C_2025%29IMG_3396.jpg/500px-Midsummer_Swimsuit_Festival_%28July_2%2C_2025%29IMG_3396.jpg": {
+      "asset": "5330001dd2ffd72c7eed.jpg",
+      "bytes": 76007,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/あ/い/五日市芽依.md",
+        "docs/ja/人物/女优/あ/い/五日市芽依.md",
+        "docs/zh/人物/女优/あ/い/五日市芽依.md"
+      ],
+      "sha256": "5330001dd2ffd72c7eed5f7df95b061f7f0e40aa5afa56e987f7cc8d182e9809"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Ai_Haneda%2C_2010_%28cropped%29.JPG/500px-Ai_Haneda%2C_2010_%28cropped%29.JPG": {
+      "asset": "8e95d24c88bba595bfb8.jpg",
+      "bytes": 99051,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/は/は/羽田爱.md",
+        "docs/ja/人物/女优/は/は/羽田爱.md",
+        "docs/zh/人物/女优/は/は/羽田爱.md"
+      ],
+      "sha256": "8e95d24c88bba595bfb8f3f73dcb00f155b694d97b38e870842fc8e53bf27934"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Rena_Miyashita_TREND_GIRLS_Photo_session202505031032.jpg/500px-Rena_Miyashita_TREND_GIRLS_Photo_session202505031032.jpg": {
+      "asset": "0b7ee21dff4cf4c60158.jpg",
+      "bytes": 73138,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/ま/み/宫下玲奈.md",
+        "docs/ja/人物/女优/ま/み/宫下玲奈.md",
+        "docs/zh/人物/女优/ま/み/宫下玲奈.md"
+      ],
+      "sha256": "0b7ee21dff4cf4c60158e18047367c427c2d8aee69ca65c00b4b27615d65fad2"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/%E9%88%B4%E6%9D%91%E3%81%82%E3%81%84%E3%82%8A2015%E5%B9%B4.jpg/500px-%E9%88%B4%E6%9D%91%E3%81%82%E3%81%84%E3%82%8A2015%E5%B9%B4.jpg": {
+      "asset": "4bdb5e1a9d16518ea93f.jpg",
+      "bytes": 52058,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/さ/す/鈴村あいり.md",
+        "docs/ja/人物/女优/さ/す/鈴村あいり.md",
+        "docs/zh/人物/女优/さ/す/鈴村あいり.md"
+      ],
+      "sha256": "4bdb5e1a9d16518ea93f6acb7d0fc42b08e0797002e95dab385f573e8f90ef3b"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Trend_Girls_Photo_Session_%28September_28%2C_2025%29_IMG_3931.jpg/500px-Trend_Girls_Photo_Session_%28September_28%2C_2025%29_IMG_3931.jpg": {
+      "asset": "53d726f805e5d646ba05.jpg",
+      "bytes": 82268,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/た/て/天馬ゆい.md",
+        "docs/ja/人物/女优/た/て/天馬ゆい.md",
+        "docs/zh/人物/女优/た/て/天馬ゆい.md"
+      ],
+      "sha256": "53d726f805e5d646ba051b76fd35a0ea3eeb8ac4b2d1d96ba447745bd694794f"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Kindai_Mahjong_Swimsuit_Festival_(September,_2023)IMG_1958.jpg/500px-Kindai_Mahjong_Swimsuit_Festival_(September,_2023)IMG_1958.jpg": {
+      "asset": "aeffa499efbbbb39dc4e.jpg",
+      "bytes": 60147,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/あ/あ/あきばもも.md",
+        "docs/ja/人物/女优/あ/あ/あきばもも.md",
+        "docs/zh/人物/女优/あ/あ/あきばもも.md"
+      ],
+      "sha256": "aeffa499efbbbb39dc4e4d7daa80ddaa527b18482732bae0557c12298f561f33"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Trend_Girls_Photo_Session_%28May_4%2C_2025%29IMG_2668.jpg/500px-Trend_Girls_Photo_Session_%28May_4%2C_2025%29IMG_2668.jpg": {
+      "asset": "b3bbef0d6b0df8c2a110.jpg",
+      "bytes": 81997,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/や/ゆ/由良かな.md",
+        "docs/ja/人物/女优/や/ゆ/由良かな.md",
+        "docs/zh/人物/女优/や/ゆ/由良かな.md"
+      ],
+      "sha256": "b3bbef0d6b0df8c2a110a4ea70db26823486fcc64a119acffb2c574c9aea95a6"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Kindai_Mahjong_Swimsuit_Festival_%28April%2C_2023%29IMG_9717.jpg/500px-Kindai_Mahjong_Swimsuit_Festival_%28April%2C_2023%29IMG_9717.jpg": {
+      "asset": "908930bc03632284d755.jpg",
+      "bytes": 64477,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/か/か/河合明日菜.md",
+        "docs/ja/人物/女优/か/か/河合明日菜.md",
+        "docs/zh/人物/女优/か/か/河合明日菜.md"
+      ],
+      "sha256": "908930bc03632284d7558cc94d1c46e03afb59e9b1810f4257ad22ec0a83eb9b"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/IchikaMatsumoto24HourLiveStream_~I_can%27t_go_home_unless_I_sell_1000_bottles~_Akihabara_LamTarra_Apikari_IMG_6237ichka.jpg/500px-IchikaMatsumoto24HourLiveStream_~I_can%27t_go_home_unless_I_sell_1000_bottles~_Akihabara_LamTarra_Apikari_IMG_6237ichka.jpg": {
+      "asset": "f4b0e14b5cc194cac6f3.jpg",
+      "bytes": 93778,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/ま/ま/松本一香.md",
+        "docs/ja/人物/女优/ま/ま/松本一香.md",
+        "docs/zh/人物/女优/ま/ま/松本一香.md"
+      ],
+      "sha256": "f4b0e14b5cc194cac6f378756cd92fd77c373a890e7da24d7d94cdceb2943ef9"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/January_24%2C_2026_%22Modern_Mahjong_Academy%22_in_Kawachi_Town%2C_Ibaraki_Prefecture_IMG_1952.jpg/500px-January_24%2C_2026_%22Modern_Mahjong_Academy%22_in_Kawachi_Town%2C_Ibaraki_Prefecture_IMG_1952.jpg": {
+      "asset": "295bb8eb091c3b94c6f9.jpg",
+      "bytes": 82359,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/や/や/八木奈奈.md",
+        "docs/ja/人物/女优/や/や/八木奈奈.md",
+        "docs/zh/人物/女优/や/や/八木奈奈.md"
+      ],
+      "sha256": "295bb8eb091c3b94c6f953eba717a080b22cdd3badb1fff17c68b9ae3fae06b6"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/%EC%95%84%EC%8A%A4%EC%B9%B4_%ED%82%A4%EB%9D%BC%EB%9D%BC%28Kirara_Asuka%29_%ED%8C%AC%EB%AF%B8%ED%8C%85_%289%29.jpg/500px-%EC%95%84%EC%8A%A4%EC%B9%B4_%ED%82%A4%EB%9D%BC%EB%9D%BC%28Kirara_Asuka%29_%ED%8C%AC%EB%AF%B8%ED%8C%85_%289%29.jpg": {
+      "asset": "8a6e62a6234070565a39.jpg",
+      "bytes": 57891,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/あ/あ/明日花绮罗.md",
+        "docs/ja/人物/女优/あ/あ/明日花绮罗.md",
+        "docs/zh/人物/女优/あ/あ/明日花绮罗.md"
+      ],
+      "sha256": "8a6e62a6234070565a390bc7881bcaa35fb45067f50e57a3d5a09abc6d5a1a28"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Anri_Okita_at_AVN_Adult_Entertainment_Expo_2016_%2825545790092%29.jpg/500px-Anri_Okita_at_AVN_Adult_Entertainment_Expo_2016_%2825545790092%29.jpg": {
+      "asset": "582fe72a1f18e49d478d.jpg",
+      "bytes": 60066,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/あ/お/冲田杏梨.md",
+        "docs/ja/人物/女优/あ/お/冲田杏梨.md",
+        "docs/zh/人物/女优/あ/お/冲田杏梨.md"
+      ],
+      "sha256": "582fe72a1f18e49d478d800d27c63887a2487cd99a4bac330c26c6f6a71f0306"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Yu_Tano,_2025_(cropped).jpg/500px-Yu_Tano,_2025_(cropped).jpg": {
+      "asset": "598ef3bc4faa1a635950.jpg",
+      "bytes": 103869,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/た/た/田野忧.md",
+        "docs/ja/人物/女优/た/た/田野忧.md",
+        "docs/zh/人物/女优/た/た/田野忧.md"
+      ],
+      "sha256": "598ef3bc4faa1a6359507920a184011febbe72b1edb5f811bcef8c5a3be7bd03"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Trend_Girls_Photo_Session_%28September_15%2C_2024%29IMG_9344.jpg/500px-Trend_Girls_Photo_Session_%28September_15%2C_2024%29IMG_9344.jpg": {
+      "asset": "6304476e2367ceb3132c.jpg",
+      "bytes": 73523,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/か/き/君岛美绪.md",
+        "docs/ja/人物/女优/か/き/君岛美绪.md",
+        "docs/zh/人物/女优/か/き/君岛美绪.md"
+      ],
+      "sha256": "6304476e2367ceb3132c8887e7f4a4420b97d52c455b9d36716bf5d7d7eac350"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Yuna_Ogura_2025_promotion_photo.jpg/500px-Yuna_Ogura_2025_promotion_photo.jpg": {
+      "asset": "eaa2f62822b612f4e21b.jpg",
+      "bytes": 61793,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/あ/お/小仓由菜.md",
+        "docs/ja/人物/女优/あ/お/小仓由菜.md",
+        "docs/zh/人物/女优/あ/お/小仓由菜.md"
+      ],
+      "sha256": "eaa2f62822b612f4e21b65622808496b1d50fb6d3a39740e68e16eb570066ba0"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/%E4%B8%83%E6%B5%B7%E3%81%B2%E3%81%AA20203.jpg/500px-%E4%B8%83%E6%B5%B7%E3%81%B2%E3%81%AA20203.jpg": {
+      "asset": "abfee64965854fe558f7.jpg",
+      "bytes": 55509,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/な/な/七海ひな.md",
+        "docs/ja/人物/女优/な/な/七海ひな.md",
+        "docs/zh/人物/女优/な/な/七海ひな.md"
+      ],
+      "sha256": "abfee64965854fe558f7d0255ca9df139a75f080f7823698705bbaad7fb630f7"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Trend_Girls_Photo_Session_%28September_27%2C_2025%29IMG_3103.jpg/500px-Trend_Girls_Photo_Session_%28September_27%2C_2025%29IMG_3103.jpg": {
+      "asset": "6177ee0742ad15b1696b.jpg",
+      "bytes": 77926,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/ま/み/宮島めい.md",
+        "docs/ja/人物/女优/ま/み/宮島めい.md",
+        "docs/zh/人物/女优/ま/み/宮島めい.md"
+      ],
+      "sha256": "6177ee0742ad15b1696bc95fdba1a073acba4228ae681732339b6b868e1efff8"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Trend_Girls_Photo_Session_%28May_3%2C_2025%29IMG_5867.jpg/500px-Trend_Girls_Photo_Session_%28May_3%2C_2025%29IMG_5867.jpg": {
+      "asset": "942349e8de4405d624ed.jpg",
+      "bytes": 76371,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/た/と/东条夏.md",
+        "docs/ja/人物/女优/た/と/东条夏.md",
+        "docs/zh/人物/女优/た/と/东条夏.md"
+      ],
+      "sha256": "942349e8de4405d624ed48b647e17c95d08c8a3e98c3354a85a3b65e98c4ba17"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Trend_Girls_Photo_Session_%28September_27%2C_2025%29IMG_0797.jpg/500px-Trend_Girls_Photo_Session_%28September_27%2C_2025%29IMG_0797.jpg": {
+      "asset": "bcc834f72a1f6f4b690f.jpg",
+      "bytes": 82442,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/ま/も/百永さりな.md",
+        "docs/ja/人物/女优/ま/も/百永さりな.md",
+        "docs/zh/人物/女优/ま/も/百永さりな.md"
+      ],
+      "sha256": "bcc834f72a1f6f4b690f86cc3af75c6ec228f95fb1ed6051f47b4119d9d924d1"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/170805_%EC%9A%94%EC%8B%9C%EC%9E%90%EC%99%80_%EC%95%84%ED%82%A4%ED%98%B8_%ED%8C%AC%EB%AF%B8%ED%8C%85_%28%EC%B2%AD%EB%8B%B4_%EC%97%90%EB%B9%84%EB%89%B4%29_%283%29.jpg/500px-170805_%EC%9A%94%EC%8B%9C%EC%9E%90%EC%99%80_%EC%95%84%ED%82%A4%ED%98%B8_%ED%8C%AC%EB%AF%B8%ED%8C%85_%28%EC%B2%AD%EB%8B%B4_%EC%97%90%EB%B9%84%EB%89%B4%29_%283%29.jpg": {
+      "asset": "4d9999beff2cd1899e53.jpg",
+      "bytes": 58232,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/や/よ/吉泽明步.md",
+        "docs/ja/人物/女优/や/よ/吉泽明步.md",
+        "docs/zh/人物/女优/や/よ/吉泽明步.md"
+      ],
+      "sha256": "4d9999beff2cd1899e53002c6cef2796db249550c7dd9e86393f6cc51ec2abca"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Kaho_Shibuya%2C_2016_%28cropped%29.jpg/500px-Kaho_Shibuya%2C_2016_%28cropped%29.jpg": {
+      "asset": "5b1e139275270707360d.jpg",
+      "bytes": 69879,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/さ/し/澁谷果歩.md",
+        "docs/ja/人物/女优/さ/し/澁谷果歩.md",
+        "docs/zh/人物/女优/さ/し/澁谷果歩.md"
+      ],
+      "sha256": "5b1e139275270707360d2c03fed62e4c6c699cdecffd49db5e593802d1853431"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Kindai_Mahjong_Swimsuit_Festival_%28May_2%2C_2026%29_IMG_9903.jpg/500px-Kindai_Mahjong_Swimsuit_Festival_%28May_2%2C_2026%29_IMG_9903.jpg": {
+      "asset": "7c99f0dbedf4255c0d2d.jpg",
+      "bytes": 72175,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/あ/い/伊藤舞雪.md",
+        "docs/ja/人物/女优/あ/い/伊藤舞雪.md",
+        "docs/zh/人物/女优/あ/い/伊藤舞雪.md"
+      ],
+      "sha256": "7c99f0dbedf4255c0d2d7f93faf62ed424a8f079a45bbdaec6e8fad16a466263"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Komukai_Minako_%40_ASIA_ADULT_EXPO_2010_01.JPG/500px-Komukai_Minako_%40_ASIA_ADULT_EXPO_2010_01.JPG": {
+      "asset": "00b1dfa98a9ebcb48f76.jpg",
+      "bytes": 68666,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/か/こ/小向美奈子.md",
+        "docs/ja/人物/女优/か/こ/小向美奈子.md",
+        "docs/zh/人物/女优/か/こ/小向美奈子.md"
+      ],
+      "sha256": "00b1dfa98a9ebcb48f76fb832127500eff8ffe4ae1da26e6fb5c0e3cf50967a8"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Fresh_Festival_2023_in_Shirakobato_Water_Park_IMG_3414.jpg/500px-Fresh_Festival_2023_in_Shirakobato_Water_Park_IMG_3414.jpg": {
+      "asset": "00ccc9bd850d621d408f.jpg",
+      "bytes": 71103,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/あ/お/大槻响.md",
+        "docs/ja/人物/女优/あ/お/大槻响.md",
+        "docs/zh/人物/女优/あ/お/大槻响.md"
+      ],
+      "sha256": "00ccc9bd850d621d408ff29232f5590c16094b8d13fdcc4ce418afd3c90568ef"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Fresh_Summer_Fes%21%21_Gold_Division_IMG_9166.jpg/500px-Fresh_Summer_Fes%21%21_Gold_Division_IMG_9166.jpg": {
+      "asset": "ef6726971f399ccb8f0d.jpg",
+      "bytes": 73112,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/た/て/天使萌.md",
+        "docs/ja/人物/女优/た/て/天使萌.md",
+        "docs/zh/人物/女优/た/て/天使萌.md"
+      ],
+      "sha256": "ef6726971f399ccb8f0dce7e45f174570586a421ba20f1e4e2636cf08365e8c0"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/%E5%8D%97%E6%A2%A8%E6%9D%8F%E5%A4%AE_%2852220462205%29.jpg/500px-%E5%8D%97%E6%A2%A8%E6%9D%8F%E5%A4%AE_%2852220462205%29.jpg": {
+      "asset": "5570890b9dd08518bd4f.jpg",
+      "bytes": 37264,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/ま/み/南梨央奈.md",
+        "docs/ja/人物/女优/ま/み/南梨央奈.md",
+        "docs/zh/人物/女优/ま/み/南梨央奈.md"
+      ],
+      "sha256": "5570890b9dd08518bd4f118ca58a01758cfea3706e124798b3ab10d3867772bb"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/%EC%9A%94%EC%8B%9C%EC%B9%B4%EC%99%80_%EC%95%84%EC%9D%B4%EB%AF%B8%28Aimi_Yoshikawa%29%2C_%EB%82%98%EA%B3%A0%EB%AF%B8%28Nagomi%29%2C_%EC%82%AC%ED%86%A0%EC%9A%B0_%EB%A7%88%EC%9C%A0%28Mayu_Satou%29_%ED%8C%AC%EB%AF%B8%ED%8C%85_%282%29.jpg/500px-%EC%9A%94%EC%8B%9C%EC%B9%B4%EC%99%80_%EC%95%84%EC%9D%B4%EB%AF%B8%28Aimi_Yoshikawa%29%2C_%EB%82%98%EA%B3%A0%EB%AF%B8%28Nagomi%29%2C_%EC%82%AC%ED%86%A0%EC%9A%B0_%EB%A7%88%EC%9C%A0%28Mayu_Satou%29_%ED%8C%AC%EB%AF%B8%ED%8C%85_%282%29.jpg": {
+      "asset": "289c642e61643b5e0ef2.jpg",
+      "bytes": 54368,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/や/よ/吉川爱美.md",
+        "docs/ja/人物/女优/や/よ/吉川爱美.md",
+        "docs/zh/人物/女优/や/よ/吉川爱美.md"
+      ],
+      "sha256": "289c642e61643b5e0ef250f280fda0c4f8865bddbba942be5187490eb6bc3d9d"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Yasuyuki_Totsuka_studio_photo_session_IMG_3822.jpg/500px-Yasuyuki_Totsuka_studio_photo_session_IMG_3822.jpg": {
+      "asset": "1294a04d98265e608fc3.jpg",
+      "bytes": 56121,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/は/は/羽咲美晴.md",
+        "docs/ja/人物/女优/は/は/羽咲美晴.md",
+        "docs/zh/人物/女优/は/は/羽咲美晴.md"
+      ],
+      "sha256": "1294a04d98265e608fc31cd814d66678d99d5e1da1891d186ca0201a46a808bf"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Aoi_Sora_%22Lazy_Hazy_Crazy%22_at_Opening_Ceremony_of_the_28th_Tokyo_International_Film_Festival_%2822241441840%29_%28cropped%29.jpg/500px-Aoi_Sora_%22Lazy_Hazy_Crazy%22_at_Opening_Ceremony_of_the_28th_Tokyo_International_Film_Festival_%2822241441840%29_%28cropped%29.jpg": {
+      "asset": "8358317d342a18e0cc25.jpg",
+      "bytes": 102744,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/あ/あ/苍井空.md",
+        "docs/ja/人物/女优/あ/あ/苍井空.md",
+        "docs/zh/人物/女优/あ/あ/苍井空.md"
+      ],
+      "sha256": "8358317d342a18e0cc251d3384056ee0283696a876c4dbfd02f8506baeef9a79"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/%E9%AB%98%E6%A9%8B%E3%81%97%E3%82%87%E3%81%86%E5%AD%902018%E5%B9%B4.jpg/500px-%E9%AB%98%E6%A9%8B%E3%81%97%E3%82%87%E3%81%86%E5%AD%902018%E5%B9%B4.jpg": {
+      "asset": "4140a60eb377362970aa.jpg",
+      "bytes": 139286,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/た/た/高桥圣子.md",
+        "docs/ja/人物/女优/た/た/高桥圣子.md",
+        "docs/zh/人物/女优/た/た/高桥圣子.md"
+      ],
+      "sha256": "4140a60eb377362970aa59040c06b28edfccd61159fbaf13e00ba0947805d609"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Trend_Girls_Photo_Session_%28September_27%2C_2025%29IMG_2521.jpg/500px-Trend_Girls_Photo_Session_%28September_27%2C_2025%29IMG_2521.jpg": {
+      "asset": "c2d6fff4817af38bec3e.jpg",
+      "bytes": 89393,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/さ/さ/樱空桃.md",
+        "docs/ja/人物/女优/さ/さ/樱空桃.md",
+        "docs/zh/人物/女优/さ/さ/樱空桃.md"
+      ],
+      "sha256": "c2d6fff4817af38bec3e81f520cc2cedfcb12d7bb40bba42f00973ada000be96"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Hayakawa_Serina%2C_Japanese_porn_actress.jpg/500px-Hayakawa_Serina%2C_Japanese_porn_actress.jpg": {
+      "asset": "0b9ffd55fb6e98154c7a.jpg",
+      "bytes": 92858,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/は/は/早川瀬里奈.md",
+        "docs/ja/人物/女优/は/は/早川瀬里奈.md",
+        "docs/zh/人物/女优/は/は/早川瀬里奈.md"
+      ],
+      "sha256": "0b9ffd55fb6e98154c7a2588fd8d49df8546037928407b86b596631048979049"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Midsummer_Swimsuit_Festival_%28July_2%2C_2025%29IMG_2563.jpg/500px-Midsummer_Swimsuit_Festival_%28July_2%2C_2025%29IMG_2563.jpg": {
+      "asset": "d03fd6973cfd69844602.jpg",
+      "bytes": 55022,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/な/な/七泽美亚.md",
+        "docs/ja/人物/女优/な/な/七泽美亚.md",
+        "docs/zh/人物/女优/な/な/七泽美亚.md"
+      ],
+      "sha256": "d03fd6973cfd69844602410bc11aceb8ec67949741b51484c4f117b7fd741853"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/%EC%95%84%EC%98%A4%EC%9D%B4%EC%B8%A0%EC%B9%B4%EC%82%AC%28Aoi_Tsukasa%29_%EA%B5%AD%EB%82%B4_%ED%8C%AC%EB%AF%B8%ED%8C%85_5.jpg/500px-%EC%95%84%EC%98%A4%EC%9D%B4%EC%B8%A0%EC%B9%B4%EC%82%AC%28Aoi_Tsukasa%29_%EA%B5%AD%EB%82%B4_%ED%8C%AC%EB%AF%B8%ED%8C%85_5.jpg": {
+      "asset": "abbaf69a03c5e355da66.jpg",
+      "bytes": 70967,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/あ/あ/葵司.md",
+        "docs/ja/人物/女优/あ/あ/葵司.md",
+        "docs/zh/人物/女优/あ/あ/葵司.md"
+      ],
+      "sha256": "abbaf69a03c5e355da664be0f2702ad021eef13c9897bc1bb9e78de329d35cef"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/%ED%95%98%ED%83%80%EB%85%B8%EC%9C%A0%EC%9D%B4%28Yui_Hatano%29_%EC%9A%A9%EA%B3%BC%EA%B0%99%EC%9D%B4_%EA%B7%B9_%EA%B8%B0%EB%85%90%ED%96%89%EC%82%AC_4.jpg/500px-%ED%95%98%ED%83%80%EB%85%B8%EC%9C%A0%EC%9D%B4%28Yui_Hatano%29_%EC%9A%A9%EA%B3%BC%EA%B0%99%EC%9D%B4_%EA%B7%B9_%EA%B8%B0%EB%85%90%ED%96%89%EC%82%AC_4.jpg": {
+      "asset": "de9bad983bf915e24229.jpg",
+      "bytes": 64504,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/は/は/波多野结衣.md",
+        "docs/ja/人物/女优/は/は/波多野结衣.md",
+        "docs/zh/人物/女优/は/は/波多野结衣.md"
+      ],
+      "sha256": "de9bad983bf915e24229ef3ddbc42f8484d3647fc0fbbf80558e9f17f94ac30c"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/UENO_CIMG6107.jpg/500px-UENO_CIMG6107.jpg": {
+      "asset": "20c46a62616422ae2d6e.jpg",
+      "bytes": 47611,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/ま/ま/真木今日子.md",
+        "docs/ja/人物/女优/ま/ま/真木今日子.md",
+        "docs/zh/人物/女优/ま/ま/真木今日子.md"
+      ],
+      "sha256": "20c46a62616422ae2d6e97e326857e612e511efea676f7b0780b3bd3c7797750"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Trend_Girls_Photo_Session_(September_15,_2024)IMG_6448.jpg/500px-Trend_Girls_Photo_Session_(September_15,_2024)IMG_6448.jpg": {
+      "asset": "2d1a0290951ed6fefa9f.jpg",
+      "bytes": 100327,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/ま/め/惠理.md",
+        "docs/ja/人物/女优/ま/め/惠理.md",
+        "docs/zh/人物/女优/ま/め/惠理.md"
+      ],
+      "sha256": "2d1a0290951ed6fefa9f7d7a3740bffe5f050bd1fc9b1684b47042057c4407f2"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Tomoda_Ayaka_(%E5%8F%8B%E7%94%B0%E5%BD%A9%E4%B9%9F%E9%A6%99)_at_Tokyo_Game_Show_2014.jpg/500px-Tomoda_Ayaka_(%E5%8F%8B%E7%94%B0%E5%BD%A9%E4%B9%9F%E9%A6%99)_at_Tokyo_Game_Show_2014.jpg": {
+      "asset": "98233955ca2702fe8a95.jpg",
+      "bytes": 126900,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/た/と/友田彩也香.md",
+        "docs/ja/人物/女优/た/と/友田彩也香.md",
+        "docs/zh/人物/女优/た/と/友田彩也香.md"
+      ],
+      "sha256": "98233955ca2702fe8a95183f03a7c0f7b67621b06e5ec5a5d9214e66bf1ae8cd"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/January_24%2C_2026_%22Modern_Mahjong_Academy%22_in_Kawachi_Town%2C_Ibaraki_Prefecture_IMG_2439.jpg/500px-January_24%2C_2026_%22Modern_Mahjong_Academy%22_in_Kawachi_Town%2C_Ibaraki_Prefecture_IMG_2439.jpg": {
+      "asset": "957ba82d3508431fd406.jpg",
+      "bytes": 95920,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/か/か/香水纯.md",
+        "docs/ja/人物/女优/か/か/香水纯.md",
+        "docs/zh/人物/女优/か/か/香水纯.md"
+      ],
+      "sha256": "957ba82d3508431fd4064be1c6679fea3bc9724d10668e2d238261d16bd5238a"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Kindai_Mahjong_Swimsuit_Festival_%28April%2C_2023%29IMG_9841.jpg/500px-Kindai_Mahjong_Swimsuit_Festival_%28April%2C_2023%29IMG_9841.jpg": {
+      "asset": "f92963cc4753858df5f7.jpg",
+      "bytes": 65638,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/な/の/野々浦暖.md",
+        "docs/ja/人物/女优/な/の/野々浦暖.md",
+        "docs/zh/人物/女优/な/の/野々浦暖.md"
+      ],
+      "sha256": "f92963cc4753858df5f7ac99fa3b63b83ca9349855979f2e5894c3a1f4cefcd3"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Videoframe_506052CUTOUT.png/500px-Videoframe_506052CUTOUT.png": {
+      "asset": "2be1863c4e95e681db39.png",
+      "bytes": 351567,
+      "content_type": "image/png",
+      "pages": [
+        "docs/en/人物/女优/ま/み/未步奈奈.md",
+        "docs/ja/人物/女优/ま/み/未步奈奈.md",
+        "docs/zh/人物/女优/ま/み/未步奈奈.md"
+      ],
+      "sha256": "2be1863c4e95e681db395234a60034a42d697dfb58ac5c1c55f48db59d69108a"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/180727_%E9%BE%8D%E3%81%8C%E5%A6%82%E3%81%8F3_%E3%83%95%E3%82%A1%E3%83%B3%E4%BC%9A%E8%AD%B02_%2820%29.jpg/500px-180727_%E9%BE%8D%E3%81%8C%E5%A6%82%E3%81%8F3_%E3%83%95%E3%82%A1%E3%83%B3%E4%BC%9A%E8%AD%B02_%2820%29.jpg": {
+      "asset": "ae431af4fd69e4bccce2.jpg",
+      "bytes": 41497,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/ま/も/桃乃木香奈.md",
+        "docs/ja/人物/女优/ま/も/桃乃木香奈.md",
+        "docs/zh/人物/女优/ま/も/桃乃木香奈.md"
+      ],
+      "sha256": "ae431af4fd69e4bccce24a18adf1e611f95b94d00f4a3569c1ab048e4454c7fe"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Rei_Mizuna_standing_on_the_stage_20230514a.jpg/500px-Rei_Mizuna_standing_on_the_stage_20230514a.jpg": {
+      "asset": "ca65796c42a741a220bf.jpg",
+      "bytes": 111654,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/ま/み/水菜丽.md",
+        "docs/ja/人物/女优/ま/み/水菜丽.md",
+        "docs/zh/人物/女优/ま/み/水菜丽.md"
+      ],
+      "sha256": "ca65796c42a741a220bf9b1b3e73b0ec04da5f0ade359515b4d83ca204fb8dc9"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Kindai_Mahjong_Swimsuit_Festival_20220910_IMG_2127.jpg/500px-Kindai_Mahjong_Swimsuit_Festival_20220910_IMG_2127.jpg": {
+      "asset": "bdca9928173244de06bd.jpg",
+      "bytes": 60843,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/あ/う/上原亚衣.md",
+        "docs/ja/人物/女优/あ/う/上原亚衣.md",
+        "docs/zh/人物/女优/あ/う/上原亚衣.md"
+      ],
+      "sha256": "bdca9928173244de06bd547c753fb64d58940e89bd36b730dce5e010c94b1692"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/2017%E5%B9%B4%E4%B8%8A%E6%B5%B7%E6%88%90%E4%BA%BA%E5%B1%95_AV%E5%A5%B3%E5%84%AA%E5%BD%A9%E7%BE%8E%E6%97%AC%E6%9E%9C%E7%B0%A1%E4%BB%8B_46s.jpg/500px-2017%E5%B9%B4%E4%B8%8A%E6%B5%B7%E6%88%90%E4%BA%BA%E5%B1%95_AV%E5%A5%B3%E5%84%AA%E5%BD%A9%E7%BE%8E%E6%97%AC%E6%9E%9C%E7%B0%A1%E4%BB%8B_46s.jpg": {
+      "asset": "d709ed962baaf50a21bf.jpg",
+      "bytes": 72098,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/あ/あ/彩美旬果.md",
+        "docs/ja/人物/女优/あ/あ/彩美旬果.md",
+        "docs/zh/人物/女优/あ/あ/彩美旬果.md"
+      ],
+      "sha256": "d709ed962baaf50a21bfc5dad000c3e3a37f5dd9c7861f2bc72b1e770d22c315"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Dasdas_Special_AV_Event_by_LonelyBob_%28Maria_Ozawa_crop%29.jpg/500px-Dasdas_Special_AV_Event_by_LonelyBob_%28Maria_Ozawa_crop%29.jpg": {
+      "asset": "20927e1821da9c51c44f.jpg",
+      "bytes": 48842,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/あ/お/小泽玛利亚.md",
+        "docs/ja/人物/女优/あ/お/小泽玛利亚.md",
+        "docs/zh/人物/女优/あ/お/小泽玛利亚.md"
+      ],
+      "sha256": "20927e1821da9c51c44f90e3c7e1a0ba094e577aa5c67a32d5d5bd8e60481184"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/January_24%2C_2026_%22Modern_Mahjong_Academy%22_in_Kawachi_Town%2C_Ibaraki_Prefecture_IMG_3037.jpg/500px-January_24%2C_2026_%22Modern_Mahjong_Academy%22_in_Kawachi_Town%2C_Ibaraki_Prefecture_IMG_3037.jpg": {
+      "asset": "0dfadc574c94be1ab8be.jpg",
+      "bytes": 88176,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/あ/い/石川澪.md",
+        "docs/ja/人物/女优/あ/い/石川澪.md",
+        "docs/zh/人物/女优/あ/い/石川澪.md"
+      ],
+      "sha256": "0dfadc574c94be1ab8be03e24f14c234d5109542df94edc08e675ffd56de67a2"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Kindai_Mahjong_Swimsuit_Festival_(September_22,_2024)IMG_7667.jpg/500px-Kindai_Mahjong_Swimsuit_Festival_(September_22,_2024)IMG_7667.jpg": {
+      "asset": "36a86d0d7c4f69eda455.jpg",
+      "bytes": 65091,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/さ/し/东云美玲.md",
+        "docs/ja/人物/女优/さ/し/东云美玲.md",
+        "docs/zh/人物/女优/さ/し/东云美玲.md"
+      ],
+      "sha256": "36a86d0d7c4f69eda455876c4b575a59ba48526ac262131b976798f8a1dccd49"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Pinkyweb_20180629.png/500px-Pinkyweb_20180629.png": {
+      "asset": "6e637e5a1b74cc9db9eb.png",
+      "bytes": 295880,
+      "content_type": "image/png",
+      "pages": [
+        "docs/en/人物/女优/た/つ/蕾.md",
+        "docs/ja/人物/女优/た/つ/蕾.md",
+        "docs/zh/人物/女优/た/つ/蕾.md"
+      ],
+      "sha256": "6e637e5a1b74cc9db9eb3bcfd74c6c7a5e7496878247b539244aa733842a9fb9"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Trend_Girls_Photo_Session_%28September_28%2C_2025%29_IMG_3232.jpg/500px-Trend_Girls_Photo_Session_%28September_28%2C_2025%29_IMG_3232.jpg": {
+      "asset": "4c4b2fe582d9da24777d.jpg",
+      "bytes": 66261,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/か/か/河北彩花.md",
+        "docs/ja/人物/女优/か/か/河北彩花.md",
+        "docs/zh/人物/女优/か/か/河北彩花.md"
+      ],
+      "sha256": "4c4b2fe582d9da24777ddf6da9872e2a91866294fb575a016e4d092fc937722d"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Gravure_idol_photographed_on_May_9%2C_2026IMG_1234.jpg/500px-Gravure_idol_photographed_on_May_9%2C_2026IMG_1234.jpg": {
+      "asset": "f1470197962562995469.jpg",
+      "bytes": 85720,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/さ/さ/笹倉杏.md",
+        "docs/ja/人物/女优/さ/さ/笹倉杏.md",
+        "docs/zh/人物/女优/さ/さ/笹倉杏.md"
+      ],
+      "sha256": "f1470197962562995469a023a5861823d8038d75f7a700e09284921141474ce9"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Kindai_Mahjong_Swimsuit_Festival_%28July_2%2C_2026%29IMG_2553.jpg/500px-Kindai_Mahjong_Swimsuit_Festival_%28July_2%2C_2026%29IMG_2553.jpg": {
+      "asset": "034968fff3cbc56108b6.jpg",
+      "bytes": 63717,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/あ/い/石原希望.md",
+        "docs/ja/人物/女优/あ/い/石原希望.md",
+        "docs/zh/人物/女优/あ/い/石原希望.md"
+      ],
+      "sha256": "034968fff3cbc56108b6ebfcb9e47ab4d67ca3cc9e0edd0acee437c3238b051f"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Movie_%E2%80%9CBlue_Porno%E2%80%9D_Stage_Greetings_Ikebukuro_Cinema_Rosa_IMG_9655-1.jpg/500px-Movie_%E2%80%9CBlue_Porno%E2%80%9D_Stage_Greetings_Ikebukuro_Cinema_Rosa_IMG_9655-1.jpg": {
+      "asset": "b2fddf3e8222eafcdabc.jpg",
+      "bytes": 88816,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/ま/も/森泽佳奈.md",
+        "docs/ja/人物/女优/ま/も/森泽佳奈.md",
+        "docs/zh/人物/女优/ま/も/森泽佳奈.md"
+      ],
+      "sha256": "b2fddf3e8222eafcdabce569f349f1641ab9172f966c72aeb22b03f15314eeb0"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Nekomanma%21%21_from_Otsuki-chan_no_Uta_1st_single_mini_live_Tower_Records_Ikebukuro_store_IMG_4523.jpg/500px-Nekomanma%21%21_from_Otsuki-chan_no_Uta_1st_single_mini_live_Tower_Records_Ikebukuro_store_IMG_4523.jpg": {
+      "asset": "e679c70c384bf77138ff.jpg",
+      "bytes": 68855,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/あ/お/小野六花.md",
+        "docs/ja/人物/女优/あ/お/小野六花.md",
+        "docs/zh/人物/女优/あ/お/小野六花.md"
+      ],
+      "sha256": "e679c70c384bf77138ff2f703c58c247439d2c24174628a83a92f62fd5a1e5b1"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Fresh_Summer_Fes!!_Gold_Division_IMG_9094.jpg/500px-Fresh_Summer_Fes!!_Gold_Division_IMG_9094.jpg": {
+      "asset": "19037c308b1d367c688e.jpg",
+      "bytes": 73816,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/あ/あ/朝美穗香.md",
+        "docs/ja/人物/女优/あ/あ/朝美穗香.md",
+        "docs/zh/人物/女优/あ/あ/朝美穗香.md"
+      ],
+      "sha256": "19037c308b1d367c688e135460308647afb8667aae849e487991f46814894747"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Kindai_Mahjong_Swimsuit_Festival_%28April_28%2C_2024%29051899.jpg/500px-Kindai_Mahjong_Swimsuit_Festival_%28April_28%2C_2024%29051899.jpg": {
+      "asset": "c53d8f33ead37da0a5f2.jpg",
+      "bytes": 66430,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/は/ふ/深田咏美.md",
+        "docs/ja/人物/女优/は/ふ/深田咏美.md",
+        "docs/zh/人物/女优/は/ふ/深田咏美.md"
+      ],
+      "sha256": "c53d8f33ead37da0a5f2b6c5bd36506429e8d891322cca23257a6f80034e063e"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Kindai_Mahjong_Swimsuit_Festival_%28April_29%2C_2024%29051951.jpg/500px-Kindai_Mahjong_Swimsuit_Festival_%28April_29%2C_2024%29051951.jpg": {
+      "asset": "71332fa77fb1dc62d30f.jpg",
+      "bytes": 69256,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/あ/あ/安位薰.md",
+        "docs/ja/人物/女优/あ/あ/安位薰.md",
+        "docs/zh/人物/女优/あ/あ/安位薰.md"
+      ],
+      "sha256": "71332fa77fb1dc62d30fb3190a5f180e1dc1cff062209fb15e4fd5e36b444501"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Trend_Girls_Photo_Session_%28September_28%2C_2025%29_IMG_3444.jpg/500px-Trend_Girls_Photo_Session_%28September_28%2C_2025%29_IMG_3444.jpg": {
+      "asset": "31f145e1b5c58ce9cc53.jpg",
+      "bytes": 103380,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/あ/あ/有冈美羽.md",
+        "docs/ja/人物/女优/あ/あ/有冈美羽.md",
+        "docs/zh/人物/女优/あ/あ/有冈美羽.md"
+      ],
+      "sha256": "31f145e1b5c58ce9cc53c97f36bd834a62dcdc430e2836f75d99e78fc863da03"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Hana_Himesaki_ReadjustmentIMG_1902.jpg/500px-Hana_Himesaki_ReadjustmentIMG_1902.jpg": {
+      "asset": "8694369033a00449d0e5.jpg",
+      "bytes": 70871,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/は/ひ/姫咲はな.md",
+        "docs/ja/人物/女优/は/ひ/姫咲はな.md",
+        "docs/zh/人物/女优/は/ひ/姫咲はな.md"
+      ],
+      "sha256": "8694369033a00449d0e5c56174448925e5c1e5320f0b2c2eada33e922461b882"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Hatsumi_Saki_%28%E5%88%9D%E7%BE%8E%E6%B2%99%E5%B8%8C%29_at_Tokyo_Game_Show_2014.jpg/500px-Hatsumi_Saki_%28%E5%88%9D%E7%BE%8E%E6%B2%99%E5%B8%8C%29_at_Tokyo_Game_Show_2014.jpg": {
+      "asset": "9372cff76fabd524ca0e.jpg",
+      "bytes": 116950,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/は/は/初美沙希.md",
+        "docs/ja/人物/女优/は/は/初美沙希.md",
+        "docs/zh/人物/女优/は/は/初美沙希.md"
+      ],
+      "sha256": "9372cff76fabd524ca0e1e4214a8172d2cde3a359ae2bafdb651bae2d83652b8"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/December_11%2C_2022_%E2%80%9CAkiba_ni_Ai_ni_Koi%21_Akihabara_Jack_Event%E2%80%9DIMG_3632-2.jpg/500px-December_11%2C_2022_%E2%80%9CAkiba_ni_Ai_ni_Koi%21_Akihabara_Jack_Event%E2%80%9DIMG_3632-2.jpg": {
+      "asset": "80b482b8c9f6e37959dc.jpg",
+      "bytes": 80566,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/か/こ/恋渕桃奈.md",
+        "docs/ja/人物/女优/か/こ/恋渕桃奈.md",
+        "docs/zh/人物/女优/か/こ/恋渕桃奈.md"
+      ],
+      "sha256": "80b482b8c9f6e37959dc1546f7345bb3eeefa86da9bf88aadc9ee344dbc9f68d"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/%E5%90%89%E9%AB%98%E5%AF%A7%E3%80%852018%E5%B9%B4.jpg/500px-%E5%90%89%E9%AB%98%E5%AF%A7%E3%80%852018%E5%B9%B4.jpg": {
+      "asset": "e8c7a0ab050155c64f16.jpg",
+      "bytes": 112639,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/や/よ/吉高宁宁.md",
+        "docs/ja/人物/女优/や/よ/吉高宁宁.md",
+        "docs/zh/人物/女优/や/よ/吉高宁宁.md"
+      ],
+      "sha256": "e8c7a0ab050155c64f16e2d5e1cbc06ec5777d3e9fd744a4bc070fc9b10a6702"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Akari_Mitani_IMG_5811-2.jpg/500px-Akari_Mitani_IMG_5811-2.jpg": {
+      "asset": "abdcb278932bc813a39c.jpg",
+      "bytes": 103417,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/ま/み/美谷朱音.md",
+        "docs/ja/人物/女优/ま/み/美谷朱音.md",
+        "docs/zh/人物/女优/ま/み/美谷朱音.md"
+      ],
+      "sha256": "abdcb278932bc813a39c4cdbc1e36b7e5ea2cc52bfb02ae6d41fed757743d9e9"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Trend_Girls_Photo_Session_%28September_27%2C_2025%29IMG_1170.jpg/500px-Trend_Girls_Photo_Session_%28September_27%2C_2025%29IMG_1170.jpg": {
+      "asset": "486199156d7ff7814f48.jpg",
+      "bytes": 72622,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/ま/み/美園和花.md",
+        "docs/ja/人物/女优/ま/み/美園和花.md",
+        "docs/zh/人物/女优/ま/み/美園和花.md"
+      ],
+      "sha256": "486199156d7ff7814f488015136ede10b83a79255a5bdc183449d8f50a10ff70"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Hitomi_Tanaka_2017.jpg/500px-Hitomi_Tanaka_2017.jpg": {
+      "asset": "6fa4a8111abe1708e707.jpg",
+      "bytes": 85212,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/は/ひ/Hitomi.md",
+        "docs/ja/人物/女优/は/ひ/Hitomi.md",
+        "docs/zh/人物/女优/は/ひ/Hitomi.md"
+      ],
+      "sha256": "6fa4a8111abe1708e707eb56bbb4b4e2f06dd406ac4c00b9315a71dc3937850e"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/December_11,_2022_%E2%80%9CAkiba_ni_Ai_ni_Koi!_Akihabara_Jack_Event%E2%80%9DIMG_3666-1.jpg/500px-December_11,_2022_%E2%80%9CAkiba_ni_Ai_ni_Koi!_Akihabara_Jack_Event%E2%80%9DIMG_3666-1.jpg": {
+      "asset": "1b013d4c363704f5d68c.jpg",
+      "bytes": 85057,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/は/ほ/本庄铃.md",
+        "docs/ja/人物/女优/は/ほ/本庄铃.md",
+        "docs/zh/人物/女优/は/ほ/本庄铃.md"
+      ],
+      "sha256": "1b013d4c363704f5d68c50ffba188bd0334199f939fca1f26e17a2136ff20c18"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Trend_Girls_Photo_Session_%28May_3%2C_2025%29IMG_5507.jpg/500px-Trend_Girls_Photo_Session_%28May_3%2C_2025%29IMG_5507.jpg": {
+      "asset": "3196803d7b00dbba0359.jpg",
+      "bytes": 71364,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/や/ゆ/楪可怜.md",
+        "docs/ja/人物/女优/や/ゆ/楪可怜.md",
+        "docs/zh/人物/女优/や/ゆ/楪可怜.md"
+      ],
+      "sha256": "3196803d7b00dbba035977d2d27df06a5cb39f6e72374d909d5a46bc182ebaae"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Kurea_Hasumi%2C_2016_%28cropped%29.jpg/500px-Kurea_Hasumi%2C_2016_%28cropped%29.jpg": {
+      "asset": "00d079ca2f9160e5cc9f.jpg",
+      "bytes": 85139,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/は/は/莲实克蕾儿.md",
+        "docs/ja/人物/女优/は/は/莲实克蕾儿.md",
+        "docs/zh/人物/女优/は/は/莲实克蕾儿.md"
+      ],
+      "sha256": "00d079ca2f9160e5cc9f35b898597d0e457af453e95434de31efdb69faa03cd1"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Shibuya_Cross_FM_%E2%80%9CSorry_from_SOD%E2%80%99s_Saturday_noon%E2%80%9D_Broadcast_on_February_7%2C_2026_Performers_IMG_6192.jpg/500px-Shibuya_Cross_FM_%E2%80%9CSorry_from_SOD%E2%80%99s_Saturday_noon%E2%80%9D_Broadcast_on_February_7%2C_2026_Performers_IMG_6192.jpg": {
+      "asset": "d8ecbcc88e6387432f86.jpg",
+      "bytes": 65145,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/か/こ/小凑四叶.md",
+        "docs/ja/人物/女优/か/こ/小凑四叶.md",
+        "docs/zh/人物/女优/か/こ/小凑四叶.md"
+      ],
+      "sha256": "d8ecbcc88e6387432f86cfd487a3560e0ec4a3b24b2b4c316673ccfe1606ed5e"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Saij%C5%8D_Ruri%2C_Japanese_porn_actress.jpg/500px-Saij%C5%8D_Ruri%2C_Japanese_porn_actress.jpg": {
+      "asset": "c52b63d643c8e638c960.jpg",
+      "bytes": 123879,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/さ/さ/西条琉璃.md",
+        "docs/ja/人物/女优/さ/さ/西条琉璃.md",
+        "docs/zh/人物/女优/さ/さ/西条琉璃.md"
+      ],
+      "sha256": "c52b63d643c8e638c960708c380aa8eaca57e35d715313409259cc106816787e"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/KIJIMA_AIRI_CIMG5173.jpg/500px-KIJIMA_AIRI_CIMG5173.jpg": {
+      "asset": "c87215e678d2f558e2ee.jpg",
+      "bytes": 220635,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/か/き/希岛爱理.md",
+        "docs/ja/人物/女优/か/き/希岛爱理.md",
+        "docs/zh/人物/女优/か/き/希岛爱理.md"
+      ],
+      "sha256": "c87215e678d2f558e2ee55656662230b479310fa1acbb2dee5782bd19a91fa0a"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Nana_Matsuzaki_%28%E6%9D%BE%E5%92%B2%E9%82%A3%E5%A5%88%29.jpg/500px-Nana_Matsuzaki_%28%E6%9D%BE%E5%92%B2%E9%82%A3%E5%A5%88%29.jpg": {
+      "asset": "0bb66189d723f49b5c35.jpg",
+      "bytes": 53253,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/あ/お/折原ほのか.md",
+        "docs/ja/人物/女优/あ/お/折原ほのか.md",
+        "docs/zh/人物/女优/あ/お/折原ほのか.md"
+      ],
+      "sha256": "0bb66189d723f49b5c35d1943a5ea157636b5224930335572dd4095d1499884a"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Kamisaki_Shiori%2C_Japanese_porn_actress.jpg/500px-Kamisaki_Shiori%2C_Japanese_porn_actress.jpg": {
+      "asset": "603deed40752bed0cf90.jpg",
+      "bytes": 87047,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/か/か/神咲诗织.md",
+        "docs/ja/人物/女优/か/か/神咲诗织.md",
+        "docs/zh/人物/女优/か/か/神咲诗织.md"
+      ],
+      "sha256": "603deed40752bed0cf90446c0591cca8daef048453470ca2a578de2df9d60278"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Trend_Girls_Photo_Session_(September_14,_2024)IMG_4164.jpg/500px-Trend_Girls_Photo_Session_(September_14,_2024)IMG_4164.jpg": {
+      "asset": "507f2c300b9b0212776d.jpg",
+      "bytes": 81726,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/あ/あ/AIKA.md",
+        "docs/ja/人物/女优/あ/あ/AIKA.md",
+        "docs/zh/人物/女优/あ/あ/AIKA.md"
+      ],
+      "sha256": "507f2c300b9b0212776d191d586b9129018b176fae4ac9fa787ed71249dedc33"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Movie_%E2%80%9CBlue_Porno%E2%80%9D_Stage_Greetings_Ikebukuro_Cinema_Rosa_IMG_9644sakurai.jpg/500px-Movie_%E2%80%9CBlue_Porno%E2%80%9D_Stage_Greetings_Ikebukuro_Cinema_Rosa_IMG_9644sakurai.jpg": {
+      "asset": "798f6c64feee07889f34.jpg",
+      "bytes": 88229,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/さ/さ/樱井步.md",
+        "docs/ja/人物/女优/さ/さ/樱井步.md",
+        "docs/zh/人物/女优/さ/さ/樱井步.md"
+      ],
+      "sha256": "798f6c64feee07889f347a696bf3259472508bdb5933764e9ae0118db20ff32d"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Shiraishi_Marina_from_%22I_am_a_pervert%22_at_Opening_Ceremony_of_the_Tokyo_International_Film_Festival_2016_%2832800542854%29.jpg/500px-Shiraishi_Marina_from_%22I_am_a_pervert%22_at_Opening_Ceremony_of_the_Tokyo_International_Film_Festival_2016_%2832800542854%29.jpg": {
+      "asset": "370a5a47c936a5bc8808.jpg",
+      "bytes": 67001,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/さ/し/白石茉莉奈.md",
+        "docs/ja/人物/女优/さ/し/白石茉莉奈.md",
+        "docs/zh/人物/女优/さ/し/白石茉莉奈.md"
+      ],
+      "sha256": "370a5a47c936a5bc8808a9c45320a44c8c806f5b143117ed6bd211434bb9a387"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/AV%E5%A5%B3%E5%84%AA%E3%83%BB%E7%9B%B8%E6%B2%A2%E3%81%BF%E3%81%AA%E3%81%BF.png/500px-AV%E5%A5%B3%E5%84%AA%E3%83%BB%E7%9B%B8%E6%B2%A2%E3%81%BF%E3%81%AA%E3%81%BF.png": {
+      "asset": "71481fbb53bbeb38419d.png",
+      "bytes": 390575,
+      "content_type": "image/png",
+      "pages": [
+        "docs/en/人物/女优/あ/あ/相泽南.md",
+        "docs/ja/人物/女优/あ/あ/相泽南.md",
+        "docs/zh/人物/女优/あ/あ/相泽南.md"
+      ],
+      "sha256": "71481fbb53bbeb38419d6bebc674da345b00d0b040d12e61c2b11448ab308020"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Fresh_Festival_2023_in_Shirakobato_Water_Park_IMG_1295.jpg/500px-Fresh_Festival_2023_in_Shirakobato_Water_Park_IMG_1295.jpg": {
+      "asset": "a31e3cf079677169a266.jpg",
+      "bytes": 73143,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/あ/お/小栗操.md",
+        "docs/ja/人物/女优/あ/お/小栗操.md",
+        "docs/zh/人物/女优/あ/お/小栗操.md"
+      ],
+      "sha256": "a31e3cf079677169a26694e25d28b297c6a7df2534bda53dcffe1fd931a8c908"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Japanese_pool_photo_session_model_IMG_4934.jpg/500px-Japanese_pool_photo_session_model_IMG_4934.jpg": {
+      "asset": "91a787fff980ca1354c6.jpg",
+      "bytes": 87945,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/た/と/冬愛ことね.md",
+        "docs/ja/人物/女优/た/と/冬愛ことね.md",
+        "docs/zh/人物/女优/た/と/冬愛ことね.md"
+      ],
+      "sha256": "91a787fff980ca1354c6e85f1b551844956a007b29ba2dfe2553da011ede544b"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Trend_Girls_Photo_Session_%28September_27%2C_2025%29IMG_2435.jpg/500px-Trend_Girls_Photo_Session_%28September_27%2C_2025%29IMG_2435.jpg": {
+      "asset": "a199617bb42c75caa5d8.jpg",
+      "bytes": 77550,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/か/こ/五条恋.md",
+        "docs/ja/人物/女优/か/こ/五条恋.md",
+        "docs/zh/人物/女优/か/こ/五条恋.md"
+      ],
+      "sha256": "a199617bb42c75caa5d866d133a39c2e7e722b36704141cb91df44073490540a"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Aika_Yumeno_%E5%A4%A2%E4%B9%83_%E3%81%82%E3%81%84%E3%81%8B.jpg/500px-Aika_Yumeno_%E5%A4%A2%E4%B9%83_%E3%81%82%E3%81%84%E3%81%8B.jpg": {
+      "asset": "15338c92e81495fe630b.jpg",
+      "bytes": 79365,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/や/ゆ/夢乃あいか.md",
+        "docs/ja/人物/女优/や/ゆ/夢乃あいか.md",
+        "docs/zh/人物/女优/や/ゆ/夢乃あいか.md"
+      ],
+      "sha256": "15338c92e81495fe630bfbedbbdbf265ebc11fdd4bb0d50fc23d5e8b792d14f5"
+    },
+    "https://www.castwiki.org/data/attachment/profile/ShinodaYu.jpg": {
+      "asset": "915f536ad4932d823294.jpg",
+      "bytes": 68745,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/さ/し/篠田优.md",
+        "docs/ja/人物/女优/さ/し/篠田优.md",
+        "docs/zh/人物/女优/さ/し/篠田优.md"
+      ],
+      "sha256": "915f536ad4932d823294633f6f5243c637936d2dde88ed50727c000d156649e2"
+    },
+    "https://www.japaneseactresses.com/wp-content/uploads/2024/03/20211201215537779953.jpg": {
+      "asset": "8a728bba4b9f8a8707b2.jpg",
+      "bytes": 149365,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/ま/み/三浦芽依.md",
+        "docs/ja/人物/女优/ま/み/三浦芽依.md",
+        "docs/zh/人物/女优/ま/み/三浦芽依.md"
+      ],
+      "sha256": "8a728bba4b9f8a8707b20d4ea8124fb19a3dfa3931ebfa1bf974bf60f5753970"
+    },
+    "https://www.javdatabase.com/idolimages/full/akari-minase.webp": {
+      "asset": "78cbcb5a280327e77529.webp",
+      "bytes": 33314,
+      "content_type": "image/webp",
+      "pages": [
+        "docs/en/人物/女优/ま/み/皆瀬あかり.md",
+        "docs/ja/人物/女优/ま/み/皆瀬あかり.md",
+        "docs/zh/人物/女优/ま/み/皆瀬あかり.md"
+      ],
+      "sha256": "78cbcb5a280327e77529b22c077b71153aec100a0911e9f522007395d5f8932c"
+    },
+    "https://www.javdatabase.com/idolimages/full/ena-satsuki.webp": {
+      "asset": "cfb3d765d4ff402b1580.webp",
+      "bytes": 29144,
+      "content_type": "image/webp",
+      "pages": [
+        "docs/en/人物/女优/さ/さ/沙月恵奈.md",
+        "docs/ja/人物/女优/さ/さ/沙月恵奈.md",
+        "docs/zh/人物/女优/さ/さ/沙月恵奈.md"
+      ],
+      "sha256": "cfb3d765d4ff402b1580afc26d0e96f9c33203908e7a62f5e1a4f4b0fbeec861"
+    },
+    "https://www.javdatabase.com/idolimages/full/haruka-riri.webp": {
+      "asset": "fa34a00c5c2eb38d7c88.webp",
+      "bytes": 19860,
+      "content_type": "image/webp",
+      "pages": [
+        "docs/en/人物/女优/ら/り/莉々はるか.md",
+        "docs/ja/人物/女优/ら/り/莉々はるか.md",
+        "docs/zh/人物/女优/ら/り/莉々はるか.md"
+      ],
+      "sha256": "fa34a00c5c2eb38d7c88b1cf4a0a31e73fbc279d5c866b6f17f75faec4b1571e"
+    },
+    "https://www.javdatabase.com/idolimages/full/hotaru-mori.webp": {
+      "asset": "1fae7d0f72418d722937.webp",
+      "bytes": 18742,
+      "content_type": "image/webp",
+      "pages": [
+        "docs/en/人物/女优/ま/も/森ほたる.md",
+        "docs/ja/人物/女优/ま/も/森ほたる.md",
+        "docs/zh/人物/女优/ま/も/森ほたる.md"
+      ],
+      "sha256": "1fae7d0f72418d722937cd46addab6be6c099edbbc51d7a05084ee9c2f52622d"
+    },
+    "https://www.javdatabase.com/idolimages/full/iroha-hakata.webp": {
+      "asset": "cd4fc44184c3c117914a.webp",
+      "bytes": 34888,
+      "content_type": "image/webp",
+      "pages": [
+        "docs/en/人物/女优/は/は/博多彩葉.md",
+        "docs/ja/人物/女优/は/は/博多彩葉.md",
+        "docs/zh/人物/女优/は/は/博多彩葉.md"
+      ],
+      "sha256": "cd4fc44184c3c117914a8ddee607d277b43473c86d5dc5f6d8678ad1aee80413"
+    },
+    "https://www.javdatabase.com/idolimages/full/iyo-shinohara.webp": {
+      "asset": "47ff74a2e40e1aac2336.webp",
+      "bytes": 19056,
+      "content_type": "image/webp",
+      "pages": [
+        "docs/en/人物/女优/さ/し/篠原いよ.md",
+        "docs/ja/人物/女优/さ/し/篠原いよ.md",
+        "docs/zh/人物/女优/さ/し/篠原いよ.md"
+      ],
+      "sha256": "47ff74a2e40e1aac2336fb64f619a90555acb88ea1cde9e1bd602082c9e064c2"
+    },
+    "https://www.javdatabase.com/idolimages/full/kiho-kanematsu.webp": {
+      "asset": "ca2f3ad6d5a215c75f76.webp",
+      "bytes": 16750,
+      "content_type": "image/webp",
+      "pages": [
+        "docs/en/人物/女优/か/か/金松季歩.md",
+        "docs/ja/人物/女优/か/か/金松季歩.md",
+        "docs/zh/人物/女优/か/か/金松季歩.md"
+      ],
+      "sha256": "ca2f3ad6d5a215c75f76c3f4c6f1b13d19ce6c59ec330ca4041d4ac27905c2f1"
+    },
+    "https://www.javdatabase.com/idolimages/full/maria-hoshi.webp": {
+      "asset": "b2492dae89fea9f0e50d.webp",
+      "bytes": 41726,
+      "content_type": "image/webp",
+      "pages": [
+        "docs/en/人物/女优/は/ほ/星まりあ.md",
+        "docs/ja/人物/女优/は/ほ/星まりあ.md",
+        "docs/zh/人物/女优/は/ほ/星まりあ.md"
+      ],
+      "sha256": "b2492dae89fea9f0e50d88661babbac6a8787bbae3c9d2f0fa5ef49cd4883b54"
+    },
+    "https://www.javdatabase.com/idolimages/full/minamo.webp": {
+      "asset": "33e7d9870ddbb2519848.webp",
+      "bytes": 26660,
+      "content_type": "image/webp",
+      "pages": [
+        "docs/en/人物/女优/ま/み/MINAMO.md",
+        "docs/ja/人物/女优/ま/み/MINAMO.md",
+        "docs/zh/人物/女优/ま/み/MINAMO.md"
+      ],
+      "sha256": "33e7d9870ddbb25198483623146fcf3a5d06b589521d06a4113a04a13bb5d251"
+    },
+    "https://www.javdatabase.com/idolimages/full/mirei-shirakawa.webp": {
+      "asset": "107ddb90b91b16d8e866.webp",
+      "bytes": 30024,
+      "content_type": "image/webp",
+      "pages": [
+        "docs/en/人物/女优/さ/し/白川美玲.md",
+        "docs/ja/人物/女优/さ/し/白川美玲.md",
+        "docs/zh/人物/女优/さ/し/白川美玲.md"
+      ],
+      "sha256": "107ddb90b91b16d8e866717a6c4d7d861fc417f024e65c7c87d965a756c3953c"
+    },
+    "https://www.javdatabase.com/idolimages/full/mizuki-amane.webp": {
+      "asset": "27ddacbfe26b452b329e.webp",
+      "bytes": 32630,
+      "content_type": "image/webp",
+      "pages": [
+        "docs/en/人物/女优/あ/あ/天然美月.md",
+        "docs/ja/人物/女优/あ/あ/天然美月.md",
+        "docs/zh/人物/女优/あ/あ/天然美月.md"
+      ],
+      "sha256": "27ddacbfe26b452b329e278305efa18872f340fada427ea6d36e3fbaebdcfa7a"
+    },
+    "https://www.javdatabase.com/idolimages/full/nanami-kodama.webp": {
+      "asset": "0cc535052ced8f0bb3ed.webp",
+      "bytes": 40266,
+      "content_type": "image/webp",
+      "pages": [
+        "docs/en/人物/女优/か/こ/兒玉七海.md",
+        "docs/ja/人物/女优/か/こ/兒玉七海.md",
+        "docs/zh/人物/女优/か/こ/兒玉七海.md"
+      ],
+      "sha256": "0cc535052ced8f0bb3ed7f12d3a1ab45beda7bb631bbe76f420667eaa385b917"
+    },
+    "https://www.javdatabase.com/idolimages/full/non-ohana.webp": {
+      "asset": "457388797d87b82b7ee3.webp",
+      "bytes": 13732,
+      "content_type": "image/webp",
+      "pages": [
+        "docs/en/人物/女优/あ/お/小花のん.md",
+        "docs/ja/人物/女优/あ/お/小花のん.md",
+        "docs/zh/人物/女优/あ/お/小花のん.md"
+      ],
+      "sha256": "457388797d87b82b7ee3f7666da225c267b043afb274f78c14356f8489410b18"
+    },
+    "https://www.javdatabase.com/idolimages/full/ria-aise.webp": {
+      "asset": "00ea263bbd3932114eeb.webp",
+      "bytes": 41932,
+      "content_type": "image/webp",
+      "pages": [
+        "docs/en/人物/女优/あ/あ/愛才りあ.md",
+        "docs/ja/人物/女优/あ/あ/愛才りあ.md",
+        "docs/zh/人物/女优/あ/あ/愛才りあ.md"
+      ],
+      "sha256": "00ea263bbd3932114eeba427a0b825b95e61043e4c594b70e3ce03eedb36c4d2"
+    },
+    "https://www.javdatabase.com/idolimages/full/rima-arai.webp": {
+      "asset": "57d5614935a5b29d652e.webp",
+      "bytes": 26272,
+      "content_type": "image/webp",
+      "pages": [
+        "docs/en/人物/女优/あ/あ/新井リマ.md",
+        "docs/ja/人物/女优/あ/あ/新井リマ.md",
+        "docs/zh/人物/女优/あ/あ/新井リマ.md"
+      ],
+      "sha256": "57d5614935a5b29d652e4ebc99daa61676e98a0763a2e29c703a60b22b372807"
+    },
+    "https://www.javdatabase.com/idolimages/full/rin-sakuragi.webp": {
+      "asset": "b72c01b094a2b15f1522.webp",
+      "bytes": 10484,
+      "content_type": "image/webp",
+      "pages": [
+        "docs/en/人物/女优/さ/さ/樱木凛.md",
+        "docs/ja/人物/女优/さ/さ/樱木凛.md",
+        "docs/zh/人物/女优/さ/さ/樱木凛.md"
+      ],
+      "sha256": "b72c01b094a2b15f1522da5c743e3c523676e5e174d231e7327364c5747e621b"
+    },
+    "https://www.javdatabase.com/idolimages/full/rino-kirishima.webp": {
+      "asset": "29234b3860cb56825d3b.webp",
+      "bytes": 34060,
+      "content_type": "image/webp",
+      "pages": [
+        "docs/en/人物/女优/か/き/桐嶋りの.md",
+        "docs/ja/人物/女优/か/き/桐嶋りの.md",
+        "docs/zh/人物/女优/か/き/桐嶋りの.md"
+      ],
+      "sha256": "29234b3860cb56825d3b4adcb033b27a03d9b79d2d98ffd296747b5ab947db13"
+    },
+    "https://www.javdatabase.com/idolimages/full/riri-nanatsumori.webp": {
+      "asset": "a4d8ba99070c477229af.webp",
+      "bytes": 39174,
+      "content_type": "image/webp",
+      "pages": [
+        "docs/en/人物/女优/な/な/七ツ森りり.md",
+        "docs/ja/人物/女优/な/な/七ツ森りり.md",
+        "docs/zh/人物/女优/な/な/七ツ森りり.md"
+      ],
+      "sha256": "a4d8ba99070c477229af09019b49b140172256f6549e56fc6768152cd788242f"
+    },
+    "https://www.javdatabase.com/idolimages/full/risa-tsukino.webp": {
+      "asset": "34c007232eb309de9d28.webp",
+      "bytes": 30666,
+      "content_type": "image/webp",
+      "pages": [
+        "docs/en/人物/女优/た/つ/月野りさ.md",
+        "docs/ja/人物/女优/た/つ/月野りさ.md",
+        "docs/zh/人物/女优/た/つ/月野りさ.md"
+      ],
+      "sha256": "34c007232eb309de9d28f8da086b7dc62e1fa27dab6a90755dbae132ca4c43ba"
+    },
+    "https://www.javdatabase.com/idolimages/full/ruka-itoi.webp": {
+      "asset": "353f889a8c716ec05300.webp",
+      "bytes": 30108,
+      "content_type": "image/webp",
+      "pages": [
+        "docs/en/人物/女优/あ/い/糸井瑠花.md",
+        "docs/ja/人物/女优/あ/い/糸井瑠花.md",
+        "docs/zh/人物/女优/あ/い/糸井瑠花.md"
+      ],
+      "sha256": "353f889a8c716ec053001bb4b32172bb7702678d215a7e4f3874e2f82a7a1b96"
+    },
+    "https://www.javdatabase.com/idolimages/full/ryo-ayumi.webp": {
+      "asset": "0f449f402e7f31ffe82d.webp",
+      "bytes": 30610,
+      "content_type": "image/webp",
+      "pages": [
+        "docs/en/人物/女优/あ/あ/愛弓りょう.md",
+        "docs/ja/人物/女优/あ/あ/愛弓りょう.md",
+        "docs/zh/人物/女优/あ/あ/愛弓りょう.md"
+      ],
+      "sha256": "0f449f402e7f31ffe82d7124372640b4f93474336fe306fca2712284a085a91a"
+    },
+    "https://www.javdatabase.com/idolimages/full/sakura-kiryu.webp": {
+      "asset": "61ec3cc2e9ad5aa1b2cd.webp",
+      "bytes": 23688,
+      "content_type": "image/webp",
+      "pages": [
+        "docs/en/人物/女优/か/き/桐生さくら.md",
+        "docs/ja/人物/女优/か/き/桐生さくら.md",
+        "docs/zh/人物/女优/か/き/桐生さくら.md"
+      ],
+      "sha256": "61ec3cc2e9ad5aa1b2cd451f9d6cb153702cf24401041c6a442a0a59cb2c3572"
+    },
+    "https://www.javdatabase.com/idolimages/full/sumire-kuramoto.webp": {
+      "asset": "5df9beff88ef523f28d8.webp",
+      "bytes": 20734,
+      "content_type": "image/webp",
+      "pages": [
+        "docs/en/人物/女优/か/く/倉本すみれ.md",
+        "docs/ja/人物/女优/か/く/倉本すみれ.md",
+        "docs/zh/人物/女优/か/く/倉本すみれ.md"
+      ],
+      "sha256": "5df9beff88ef523f28d86af72fd7d8b937202294cf4c3427b25edb1995104d1e"
+    },
+    "https://www.javdatabase.com/idolimages/full/sumire-kurokawa.webp": {
+      "asset": "174099e919253d351cc9.webp",
+      "bytes": 26462,
+      "content_type": "image/webp",
+      "pages": [
+        "docs/en/人物/女优/か/く/黒川すみれ.md",
+        "docs/ja/人物/女优/か/く/黒川すみれ.md",
+        "docs/zh/人物/女优/か/く/黒川すみれ.md"
+      ],
+      "sha256": "174099e919253d351cc94c82ed530a6a814a3740bf63ac1db46dd6bdd8c3aa5b"
+    },
+    "https://www.javdatabase.com/idolimages/full/sumire-mizukawa.webp": {
+      "asset": "471fdb775d3570bd50e6.webp",
+      "bytes": 27558,
+      "content_type": "image/webp",
+      "pages": [
+        "docs/en/人物/女优/ま/み/水川スミレ.md",
+        "docs/ja/人物/女优/ま/み/水川スミレ.md",
+        "docs/zh/人物/女优/ま/み/水川スミレ.md"
+      ],
+      "sha256": "471fdb775d3570bd50e6497f5a008ca457bac98547e501fb5b84efae3178e158"
+    },
+    "https://www.javdatabase.com/idolimages/full/yua-fukuda.webp": {
+      "asset": "eba89753aaa9c73777b5.webp",
+      "bytes": 31868,
+      "content_type": "image/webp",
+      "pages": [
+        "docs/en/人物/女优/は/ふ/福田ゆあ.md",
+        "docs/ja/人物/女优/は/ふ/福田ゆあ.md",
+        "docs/zh/人物/女优/は/ふ/福田ゆあ.md"
+      ],
+      "sha256": "eba89753aaa9c73777b574462cb2aa2f094af2dbcc5c975ee89e696f49459bbb"
+    },
+    "https://www.javdatabase.com/idolimages/full/yuika-onosaka.webp": {
+      "asset": "d56b908da42e5093a6c6.webp",
+      "bytes": 24528,
+      "content_type": "image/webp",
+      "pages": [
+        "docs/en/人物/女优/あ/お/小野坂ゆいか.md",
+        "docs/ja/人物/女优/あ/お/小野坂ゆいか.md",
+        "docs/zh/人物/女优/あ/お/小野坂ゆいか.md"
+      ],
+      "sha256": "d56b908da42e5093a6c69309a058b1ab1c3964c45066ccaa5e87e3c469474c22"
+    },
+    "https://www.javdatabase.com/idolimages/full/yuri-honma.webp": {
+      "asset": "004f27230c6aca551db4.webp",
+      "bytes": 21044,
+      "content_type": "image/webp",
+      "pages": [
+        "docs/en/人物/女优/は/ほ/本真ゆり.md",
+        "docs/ja/人物/女优/は/ほ/本真ゆり.md",
+        "docs/zh/人物/女优/は/ほ/本真ゆり.md"
+      ],
+      "sha256": "004f27230c6aca551db44cb5440a9ec7a609ef9462e2c2ee18ae4d66f194ea34"
+    },
+    "https://www.newton.com.tw/img/7/beb/cGcq5SYiJGZkZzYzUWZ5UzN5UmMyI2NkRTM5E2YlBTYmhTM5MDM3YGMkNjNv0WZ0l2LjlGcvU2apFmYv02bj5SdklWYi5yYyN3Ztl2LvoDc0RHa.jpg": {
+      "asset": "b0e01e334b3421623f09.jpg",
+      "bytes": 41870,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/た/ち/千乃あずみ.md",
+        "docs/ja/人物/女优/た/ち/千乃あずみ.md",
+        "docs/zh/人物/女优/た/ち/千乃あずみ.md"
+      ],
+      "sha256": "b0e01e334b3421623f09673afc2240651e8f9866a28ebea92efb718129893018"
+    },
+    "https://www.t-powers.co.jp/wp2021/wp-content/uploads/2013/05/002.jpg": {
+      "asset": "7d0c80c7c41e37369c4d.jpg",
+      "bytes": 833197,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/な/な/成濑心美.md",
+        "docs/ja/人物/女优/な/な/成濑心美.md",
+        "docs/zh/人物/女优/な/な/成濑心美.md"
+      ],
+      "sha256": "7d0c80c7c41e37369c4d5b841045dc8338cef785d99a71c9155f0526fcfa4d14"
+    },
+    "https://www.t-powers.co.jp/wp2021/wp-content/uploads/2014/07/0F7A0696_.jpg": {
+      "asset": "25a768a0e6107c779ac4.jpg",
+      "bytes": 1210126,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/さ/さ/佐山爱.md",
+        "docs/ja/人物/女优/さ/さ/佐山爱.md",
+        "docs/zh/人物/女优/さ/さ/佐山爱.md"
+      ],
+      "sha256": "25a768a0e6107c779ac46fd6e55d6e82d9faf0492c7562e880b5cad6a6659959"
+    },
+    "https://www.t-powers.co.jp/wp2021/wp-content/uploads/2016/03/DSC2032res.jpg": {
+      "asset": "ee393458b5d807891519.jpg",
+      "bytes": 625805,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/あ/い/市川雅美.md",
+        "docs/ja/人物/女优/あ/い/市川雅美.md",
+        "docs/zh/人物/女优/あ/い/市川雅美.md"
+      ],
+      "sha256": "ee393458b5d8078915199642bde783ac187e9a2387738065a2e5bb4edc3b1f2d"
+    },
+    "https://www.t-powers.co.jp/wp2021/wp-content/uploads/2018/04/TH_TA_0024_.jpg": {
+      "asset": "5d0559e07fc093329551.jpg",
+      "bytes": 841768,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/あ/あ/天海翼.md",
+        "docs/ja/人物/女优/あ/あ/天海翼.md",
+        "docs/zh/人物/女优/あ/あ/天海翼.md"
+      ],
+      "sha256": "5d0559e07fc093329551fded812483c90e3bc32de965f2911c9b7ec972c8fd96"
+    },
+    "https://www.t-powers.co.jp/wp2021/wp-content/uploads/2023/02/11.jpg": {
+      "asset": "7e4d2f731a44ef2857b6.jpg",
+      "bytes": 857382,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/か/き/菊乃らん.md",
+        "docs/ja/人物/女优/か/き/菊乃らん.md",
+        "docs/zh/人物/女优/か/き/菊乃らん.md"
+      ],
+      "sha256": "7e4d2f731a44ef2857b6d9b42b87a73586bd1da4506059b5e3565961c37b463c"
+    },
+    "https://www.t-powers.co.jp/wp2021/wp-content/uploads/2024/10/22.jpg": {
+      "asset": "d7a4f359ca2973baf25a.jpg",
+      "bytes": 769828,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/か/こ/小日向みゆう.md",
+        "docs/ja/人物/女优/か/こ/小日向みゆう.md",
+        "docs/zh/人物/女优/か/こ/小日向みゆう.md"
+      ],
+      "sha256": "d7a4f359ca2973baf25ac1f29ae1eddfb437df5b943478c5b77e21fc2c4a153f"
+    }
+  },
+  "release": {
+    "base_url": "https://github.com/javwiki/javwiki.github.io/releases/download/images/",
+    "repo": "javwiki/javwiki.github.io",
+    "tag": "images"
+  },
+  "version": 1
+}

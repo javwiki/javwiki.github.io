@@ -1,10 +1,10 @@
 ---
 tags: [F杯, T-POWERS, S1, MOODYZ]
-thumbnail: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Trend_Girls_Photo_Session_(September_14,_2024)IMG_4164.jpg/500px-Trend_Girls_Photo_Session_(September_14,_2024)IMG_4164.jpg
+thumbnail: https://github.com/javwiki/javwiki.github.io/releases/download/images/507f2c300b9b0212776d.jpg
 ---
 # AIKA
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Trend_Girls_Photo_Session_(September_14,_2024)IMG_4164.jpg/500px-Trend_Girls_Photo_Session_(September_14,_2024)IMG_4164.jpg" alt="AIKA" class="actress-photo" style="float: right; max-width: 280px; margin-left: 20px; border-radius: 8px;" />
+<img src="https://github.com/javwiki/javwiki.github.io/releases/download/images/507f2c300b9b0212776d.jpg" alt="AIKA" class="actress-photo" style="float: right; max-width: 280px; margin-left: 20px; border-radius: 8px;" />
 
 
 ## Basic information

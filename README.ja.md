@@ -16,6 +16,18 @@
 uv run --locked --no-dev python scripts/content/generate_indexes.py
 ```
 
+## 画像の保存
+
+コンテンツ画像は Git リポジトリに含めません。女優の肖像、作品カバーなどは GitHub Release `images` のアセットとして保存し、各ページの `thumbnail:` と本文の `<img>` は `https://github.com/javwiki/javwiki.github.io/releases/download/images/<hash>.<ext>` を参照します。元の URL、SHA-256、バイト数、参照ページは `maintenance/image-assets.json` に記録します。
+
+外部画像を追加する場合は、先に[女優画像の追加](.reasonix/skills/add-actress-images/SKILL.md)に従って人物・出典・許諾を確認し、次を実行します。
+
+```bash
+uv run --locked --no-dev python scripts/content/mirror_images.py --publish
+```
+
+スクリプトは画像をダウンロードして種類を検証し、release へアップロードし、3言語のページを書き換えてマニフェストを更新します。取得できない出典がある場合は失敗項目を表示し、その URL は書き換えません。オフライン確認は `--check`、release アセットの存在確認は Images workflow の `--check --verify` が行います。詳細は[画像の保存と CI](maintenance/image-hosting.md)を参照してください。
+
 ## ローカルプレビュー
 
 日本の出口IPを持つプロキシが必要なローカルツールやスクレイピング処理には、[Docker の日本向けプロキシ設定](docker/japan-vpn/README.md)を利用できます。日本ノードのサブスクリプションは各自で用意してください。
@@ -47,11 +59,11 @@ uv run --locked --no-dev zensical serve --config-file zensical.ja.toml
 
 CI は [Zensical 公式の GitHub Pages 手順](https://zensical.org/docs/publish-your-site/)を採用し、[.github/workflows/zensical.yml](.github/workflows/zensical.yml) に定義している。Pages の設定、リポジトリの取得、Python と依存関係のインストール、3言語の順次ビルド、`site/` 全体のアップロード、デプロイを行う。`master` または `main` への push で公開する。リポジトリの Pages の公開元は **GitHub Actions** に設定する。
 
-最初に日本語を `site/` にビルドし、その後、中国語を `site/zh/`、英語を `site/en/` にビルドする。CI は保守スクリプトを呼び出さず、索引確認、3言語の検証、HTML リンク検証、pytest、Ruff、依存関係の監査を実行しない。`--strict` とビルドキャッシュも使用しない。これらの確認は保守担当者が手動で行う。CI は `ubuntu-latest`、Python `3.x`、Actions のメジャーバージョンタグを使用し、`pip install zensical` を直接実行する。`uv.lock`、厳密なバージョン固定、手動トリガー、追加のブランチ判定は使用しない。公式例との違いは、単一のビルドを3言語のビルドに展開した点のみである。
+最初に日本語を `site/` にビルドし、その後、中国語を `site/zh/`、英語を `site/en/` にビルドする。CI は他の保守スクリプトを呼び出さず、索引確認、3言語の検証、HTML リンク検証、pytest、Ruff、依存関係の監査を実行しない。`--strict` とビルドキャッシュも使用せず、これらの確認は保守担当者が手動で行う。デプロイ前に `mirror_images.py --check` を実行して外部画像リンクを拒否し、独立した [Images workflow](.github/workflows/images.yml) が `--check --verify` で release アセットの存在を確認する。CI は `ubuntu-latest`、Python `3.x`、Actions のメジャーバージョンタグを使用し、`pip install zensical pyyaml` を直接実行する。`uv.lock`、厳密なバージョン固定、手動トリガー、追加のブランチ判定は使用しない。
 
 ## Push 前の検証
 
-`git push` の前に変更を完了させる。ページの追加・移動や分類メタデータの変更がある場合は、先に索引とナビゲーションを生成し、リポジトリのルートで次の検証を順に実行する。すべて成功した後に作業ツリーを確認し、今回の変更ファイルだけをステージしてコミットし、push する。失敗した検証は修正後に再実行する。検証後に変更を加えた場合は、影響する検証を再実行する。push 後の CI はビルドと公開のみを行うため、push 前の検証の代わりにはならない。
+`git push` の前に変更を完了させる。ページの追加・移動や分類メタデータの変更がある場合は、先に索引とナビゲーションを生成し、リポジトリのルートで次の検証を順に実行する。すべて成功した後に作業ツリーを確認し、今回の変更ファイルだけをステージしてコミットし、push する。失敗した検証は修正後に再実行する。検証後に変更を加えた場合は、影響する検証を再実行する。push 後の CI はビルド、画像参照の確認、公開を行うため、push 前の検証の代わりにはならない。
 
 `./scripts/build_site.sh` は手動での一括検証用である。索引とナビゲーションの更新状況、3言語の内容を確認し、3言語を strict モードでビルドしてから、生成ページのリンク、アンカー、言語切り替え、サイズの上限を検証する。デプロイは行わず、CI からも呼び出さない。
 
