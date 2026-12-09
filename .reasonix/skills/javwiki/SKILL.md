@@ -9,22 +9,7 @@ description: 维护 javwiki.github.io 的 Zensical 内容与构建流程。用�
 
 ## 三语内容树
 
-内容分三份，中文是唯一源：[`docs/zh/`](../..) 为源，`docs/ja/` 与 `docs/en/` 是它的翻译。三者相对路径、文件名、目录名完全相同，因此**任何内容改动都要同步落到三个目录**。
-
-结构被 `scripts/check_i18n.py` 强制约束，`./scripts/build_site.sh` 与 CI 都会先跑它：
-
-- front matter 必须与中文源一致，唯一例外是 `title:`（页面与导航显示标题，按语言翻译）；
-- 标题层级序列、链接目标、图片 `src`、表格行列数、代码块数量必须与中文源一致；
-- 正文、标题文字、表格单元格、链接显示文字、`alt` 属性按语言翻译；
-- 代码块内容、文件名、目录名、链接目标不翻译。
-
-编辑顺序：先改 `docs/zh/`，再同步 `docs/ja/` 与 `docs/en/` 的同路径文件。
-
-- 日文页面的演员名以中文源条目的 `日文名` 字段为准（与 `scripts/ja_name_map.json` 合成的对照表一致），H1、`名前` 字段、链接显示文字、正文统一使用该写法。
-- 日文页面的 `### 中文翻译` 小节写作 `### 中国語訳`，正文仍为中文；`### 日文原文（missAV / FANZA）` 小节名与官方日文原文三语逐字相同，不在日文页面改名。
-- front matter 的 `tags` 保持中文源原值，不翻译。
-
-细节与质量限制见仓库根目录的 `TRANSLATION.md`。
+中文 `docs/zh/` 是源内容。每次改动都同步到 `docs/ja/` 和 `docs/en/` 的同名、同路径文件。三语结构、`title` 与 `tags` 的处理、日文艺名以及作品页受保护区见[翻译与维护约定](../../../maintenance/TRANSLATION.md)。公开目录、制作公司与厂牌元数据见[维护资料](../../../maintenance/README.md)。
 
 ## 内容原则
 
@@ -68,27 +53,27 @@ description: 维护 javwiki.github.io 的 Zensical 内容与构建流程。用�
 - **匿名问答与评论**（知惠袋、livedoor 评论）：不写入正文，仅作线索或参考链接；整形/丰胸/年龄造假类猜测一律不收录。
 - 同名异人必须排除（如 ameblo 上的同名普通博客）；社交账号换代（旧号/应援号）须验证后再写入。
 
-## Yahoo 检索与抓取（独立步骤）
+## Yahoo 补充检索
 
-当前 `web_search` 在本机常年不可用（DuckDuckGo 机器人墙、各浏览器 daemon 起不来），Yahoo.co.jp 直读是实际可用的搜集入口，单列一步，前 4 项走完仍缺关键事实（事务所档案、SNS 现号、引退/改名、FANZA 演员 ID）时执行。
+常用渠道仍缺关键事实时，可用 Yahoo.co.jp 补查事务所档案、当前 SNS 账号、引退或改名报道，以及 FANZA 演员 ID。
 
 ### 搜索
 
 - 入口：`https://search.yahoo.co.jp/search?p={quote(查询)}&ei=UTF-8`，翻页加 `&b=N`（11/21/31…）。
-- 结果页可用 `read` 直接读（canonical + 10 条摘要含真实目标 URL）。
+- 使用当前环境可用的网页工具读取结果页，跟进结果指向的原始页面。
 - 过滤站内导航链：`search.yahoo.co.jp`、`r.ms.yahoo`、`login.yahoo`。
 - 查询词至少覆盖：本名/艺名、改名后名字、`所属事务所名`、所属团体（如 OFA21）、`ブログ`、`知恵袋`、年份+片商（如 `2025 Madonna`）。
 - 每轮取前 10 条，只跟进与目标同名且可交叉的页（事务所/片商/本人 SNS/U-NEXT/FANZA/杂志访谈）；聚合站、2ch まとめ只记线索不直接采用。
 
 ### 抓取
 
-- 目标页优先用 `read` 直读：事务所官方档案（含 SIZE/生日/官方链接/RELEASE 新作）、本人博客（楽天/ameblo/livedoor）、FOD/U-NEXT/Filmarks 出演一览、FANZA 演员页（记 `actress=` ID）、Wayback 存档。
+- 用网页工具读取目标页：事务所官方档案（含 SIZE/生日/官方链接/RELEASE 新作）、本人博客（楽天/ameblo/livedoor）、FOD/U-NEXT/Filmarks 出演一览、FANZA 演员页（记 `actress=` ID）、Wayback 存档。
 - 浏览器 daemon 不可用时，用 Python Playwright（headless + ja-JP locale + 桌面 UA）：`domcontentloaded + 2~3s` 后取 `innerText` 前 4–6k 字。
 - 抓到即记可靠性分级（本人一手 / 权威二次 / 粉丝整理 / 匿名问答），分级决定能否入正文。
 
-### 知恵袋（固定子步骤）
+### 知恵袋线索
 
-Yahoo 搜索轮次中必须带一轮 `知恵袋` 查询（`女优名 + 知恵袋` / `改名前 + 引退` / `改名前 + 事务所`），不直接采信回答，只做两件事：
+需要排查旧艺名或来源分歧时，可以补一轮 `知恵袋` 查询（`女优名 + 知恵袋` / `改名前 + 引退` / `改名前 + 事务所`），不直接采信回答，只做两件事：
 
 - **找线索**：旧艺名/改名链、引退时期、事务所归属、作品品番提示——拿到后必须用一手或权威二次交叉，交叉不上只记“待证实”不入正文。
 - **辨分歧**：生日/身高/罩杯出现多口径时（如椎名空 1994-07-07 vs 1995-07-12），知惠袋问答可佐证“分歧存在”，但不能裁决，裁决只认事务所/片商/本人。
@@ -103,7 +88,7 @@ Yahoo 搜索轮次中必须带一轮 `知恵袋` 查询（`女优名 + 知恵袋
 
 ## 新增或编辑女优
 
-1. 读取 `docs/zh/_meta/五十音排序规则.md`，按艺名读音的首假名确定中文源位置 `docs/zh/{行}/{段}/{女优名}.md`。
+1. 读取 `maintenance/zh/五十音排序规则.md`，按艺名读音的首假名确定中文源位置 `docs/zh/人物/女优/{行}/{段}/{女优名}.md`。
 2. 查看同段 2–3 个条目，复用当前 frontmatter、标题与章节风格。
 3. 至少维护以下内容：
    - frontmatter：`tags`；只有图片已核验时才加 `thumbnail`。
@@ -113,9 +98,9 @@ Yahoo 搜索轮次中必须带一轮 `知恵袋` 查询（`女优名 + 知恵袋
    - `## 经历年表`
    - `## 参考资料`
 4. 仅在有可靠资料时增加人物、作品特征、获奖记录、社交媒体等章节。
-5. 新增条目时，把链接插入 `docs/zh/{行}/{段}/index.md` 的“条目”列表。行索引只维护段链接，通常无需加入单个女优。
-6. 同步到另外两棵树：在 `docs/ja/`、`docs/en/` 下建同名同路径文件，并按各自语言改写正文；日文的演员名按 `scripts/ja_name_map.json` 与中文源 `日文名` 字段确定。
-7. 三棵树都要维护列表：`docs/{lang}/_meta/list.md` 与 `docs/{lang}/_meta/list.yaml`（`list.yaml` 的 `items[]` 含 `name`/`row`/`col`/`completeness`）。
+5. 新增条目时，把链接插入三语 `docs/{lang}/人物/女优/{行}/{段}/index.md` 的条目列表。行索引只维护段链接，通常无需加入单个女优。
+6. 同步到另外两棵树：在 `docs/ja/`、`docs/en/` 下建同名同路径文件，并按各自语言改写正文；日文的演员名按 `maintenance/ja_name_map.json` 与中文源 `日文名` 字段确定。
+7. 三棵树都要维护列表：`maintenance/{lang}/list.md` 与 `maintenance/{lang}/list.yaml`（`list.yaml` 的 `items[]` 含 `name`/`row`/`col`/`completeness`）。
 8. 检查文件名、H1、姓名字段、图片 alt 文本和索引显示名是否一致。
 
 基本信息建议顺序：
@@ -144,41 +129,24 @@ Yahoo 搜索轮次中必须带一轮 `知恵袋` 查询（`女优名 + 知恵袋
 
 ## 其他条目
 
-以下均指中文源目录 `docs/zh/`，改完同步到 `docs/ja/`、`docs/en/` 的同路径文件：
+按[当前目录结构](../../../maintenance/README.md#当前内容目录)查找条目。单部作品位于 `docs/{lang}/作品/单部/`，补作品简介时使用 [work-intro](../work-intro/SKILL.md)。厂牌、制作公司与经纪公司位于 `docs/{lang}/产业/`，关系元数据以维护资料中的约定为准。FANZA 月榜按[采集说明](../../../scrapers/fanza/README.md)写入 `docs/{lang}/资料/排名/`，三语 YAML 保持逐字节一致。
 
-- 厂商（片商）：`docs/zh/厂商/{名称}.md`
-- 经纪公司：`docs/zh/经纪公司/{名称}.md`
-- 系列、组合、作品、导演、番号、法律、协会、奖项、活动、专题：同名目录下的对应页面
-- 元资料及来源：先检查 `docs/zh/_meta/`
-- FANZA 月榜采集：先读 `scrapers/fanza/README.md`，数据写入 `docs/zh/排名/`，并同步到另两棵树
-新增任何页面后确认其可由相应 `index.md` 索引到达。Zensical 根据 `docs/{lang}/` 目录结构生成导航，不要手工维护 `SUMMARY.md`、`book/` 或静态 `_tags/` 页面。需要标签时，在页面 frontmatter 使用 `tags`，并由 `zensical.toml` 的原生 Tags 插件处理。
-
-## 验证
-
-先检查改动范围：
+新增、移动页面，或修改标题与分类关系元数据后，生成分类索引和三份 Zensical 导航，并确认新页面可从相应索引到达。
 
 ```bash
-git diff --check
-git diff --stat
-git diff -- docs/
+uv run --locked --no-dev python scripts/content/generate_indexes.py
 ```
 
-三语文档改动后先跑结构校验，它会逐页比对日文、英文与中文源的 front matter、标题层级、链接目标、表格形状与代码块：
+标签由 Zensical 依据页面 front matter 的 `tags` 生成。
+
+## 验证与发布
+
+运行 `git diff --check` 并审查实际改动。内容改动后，运行三语结构校验。
 
 ```bash
-python3 scripts/check_i18n.py
+uv run --locked --no-dev python scripts/checks/check_i18n.py
 ```
 
-范围型编辑后重读改动区首尾：确认无吞行、无重复行，表格表头与章节标题完好。
+`./scripts/build_site.sh` 是本地完整校验入口，涵盖索引、三语结构、图片、严格构建及生成页面检查。推送前按[脚本文档](../../../scripts/README.md#维护脚本)完成全部本地校验。
 
-内容改动至少确认内部相对链接存在。工具齐全时执行与 CI 相同的流程：
-
-```bash
-./scripts/build_site.sh
-```
-
-该脚本先跑 `check_i18n.py`，再以 strict 模式依次构建三个语言版本。若缺少某个工具，运行可用的检查并明确报告未执行项；不要为一次内容编辑擅自全局安装工具。生成文件只在项目既有策略要求时提交。
-
-## 发布
-
-只有用户明确要求发布或推送时才提交并推送。本项目发布到 `main` 后由 `.github/workflows/zensical.yml` 执行 `./scripts/build_site.sh` 并部署到 GitHub Pages。
+只有用户明确要求发布或推送时才执行相应操作。[GitHub Pages 工作流](../../../.github/workflows/zensical.yml)在推送到 `master` 或 `main` 后检查图片引用、构建三语并部署。
