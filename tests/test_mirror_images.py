@@ -95,6 +95,26 @@ def test_detect_extension(data: bytes, content_type: str, extension: str) -> Non
     assert mirror.detect_extension(data, content_type) == extension
 
 
+def test_verify_notes_release_assets_missing_from_manifest(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch, capsys: pytest.CaptureFixture[str]
+) -> None:
+    url = mirror.release_base("owner/repo", "images") + "abc.jpg"
+    write_docs(tmp_path, url)
+    manifest = tmp_path / "maintenance" / "image-assets.json"
+    mirror.save_manifest(manifest, manifest_for("abc.jpg"))
+    monkeypatch.setattr(
+        mirror,
+        "release_assets",
+        lambda repo, tag: {"abc.jpg": 3, "retained-old.jpg": 10},
+    )
+
+    # Retained replaced assets are expected in the release: note, not error.
+    assert mirror.check(tmp_path, manifest, "owner/repo", "images", verify=True) == 0
+    out = capsys.readouterr().out
+    assert "not in the manifest" in out
+    assert "retained-old.jpg" in out
+
+
 def test_is_release_url_distinguishes_repository_and_tag() -> None:
     base = mirror.release_base("owner/repo", "images")
 

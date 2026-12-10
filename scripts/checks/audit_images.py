@@ -22,6 +22,35 @@ LANGUAGES = ("zh", "ja", "en")
 ROOT = Path(__file__).resolve().parents[2]
 
 
+def parse_srcset(value: str) -> list[str]:
+    """Split a srcset attribute into candidate URLs.
+
+    A candidate URL runs until whitespace (commas inside it, e.g. in data
+    URIs, are kept); descriptors follow until the next comma. A URL directly
+    terminated by a comma has no descriptors.
+    """
+    urls: list[str] = []
+    index = 0
+    length = len(value)
+    while index < length:
+        while index < length and value[index] in " \t\r\n\f,":
+            index += 1
+        if index >= length:
+            break
+        start = index
+        while index < length and value[index] not in " \t\r\n\f":
+            index += 1
+        token = value[start:index]
+        url = token.rstrip(",")
+        if url:
+            urls.append(url)
+        if token.endswith(","):
+            continue
+        while index < length and value[index] != ",":
+            index += 1
+    return urls
+
+
 class ImageParser(HTMLParser):
     def __init__(self) -> None:
         super().__init__()
@@ -33,11 +62,17 @@ class ImageParser(HTMLParser):
             self.images.append(
                 {"kind": "html", "url": values["src"], "alt": values.get("alt") or ""}
             )
-        if tag in {"img", "source"} and values.get("srcset"):
-            for item in values["srcset"].split(","):
-                url = item.strip().split()[0] if item.strip() else ""
-                if url:
-                    self.images.append({"kind": "srcset", "url": url, "alt": ""})
+        # An <img> srcset shares the element's alt text; a <picture> <source>
+        # has none of its own (the <img> fallback carries the alt), so its
+        # candidates are inventoried but exempt from the alt check.
+        if tag == "img" and values.get("srcset"):
+            for url in parse_srcset(values["srcset"]):
+                self.images.append(
+                    {"kind": "srcset", "url": url, "alt": values.get("alt") or ""}
+                )
+        if tag == "source" and values.get("srcset"):
+            for url in parse_srcset(values["srcset"]):
+                self.images.append({"kind": "picture_source", "url": url, "alt": ""})
 
 
 def image_references(content: str) -> list[dict[str, str]]:
@@ -105,7 +140,7 @@ def inventory(root: Path) -> dict:
             if any(
                 not r["alt"]
                 for r in refs
-                if r["kind"] in {"html", "markdown", "markdown_reference"}
+                if r["kind"] in {"html", "markdown", "markdown_reference", "srcset"}
             ):
                 issues.append("missing_alt")
             pages.append(
@@ -186,7 +221,12 @@ def main() -> int:
         bool(
             report["translation_drift"]
             or any(
-                issue in {"thumbnail_display_mismatch", "missing_alt"}
+                issue
+                in {
+                    "thumbnail_display_mismatch",
+                    "thumbnail_metadata_only",
+                    "missing_alt",
+                }
                 for page in report["pages"]
                 for issue in page["issues"]
             )

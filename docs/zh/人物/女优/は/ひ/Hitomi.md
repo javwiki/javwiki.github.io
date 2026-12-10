@@ -5,7 +5,7 @@ thumbnail: https://github.com/javwiki/javwiki.github.io/releases/download/images
 
 # Hitomi
 
-<img src="https://github.com/javwiki/javwiki.github.io/releases/download/images/6fa4a8111abe1708e707.jpg" alt="Hitomi" class="actress-photo" style="float: right; max-width: 280px; margin-left: 20px; border-radius: 8px;" />
+<img src="https://github.com/javwiki/javwiki.github.io/releases/download/images/6fa4a8111abe1708e707.jpg" width="500" height="750" alt="Hitomi" class="actress-photo" style="float: right; max-width: 280px; margin-left: 20px; border-radius: 8px;" />
 
 ## 基本信息
 

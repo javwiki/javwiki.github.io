@@ -4,7 +4,7 @@ thumbnail: https://github.com/javwiki/javwiki.github.io/releases/download/images
 ---
 # Miru
 
-<img src="https://github.com/javwiki/javwiki.github.io/releases/download/images/7ff4478727affdfbd017.jpg" alt="Miru" class="actress-photo" style="float: right; max-width: 280px; margin-left: 20px; border-radius: 8px;" />
+<img src="https://github.com/javwiki/javwiki.github.io/releases/download/images/7ff4478727affdfbd017.jpg" width="516" height="516" alt="Miru" class="actress-photo" style="float: right; max-width: 280px; margin-left: 20px; border-radius: 8px;" />
 
 
 ## Basic information

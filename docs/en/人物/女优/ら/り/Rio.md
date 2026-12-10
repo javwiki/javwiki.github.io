@@ -5,7 +5,7 @@ thumbnail: "https://github.com/javwiki/javwiki.github.io/releases/download/image
 
 # Rio
 
-<img src="https://github.com/javwiki/javwiki.github.io/releases/download/images/86a9e4c20e829cbf90dc.webp" alt="Rio" class="actress-photo" style="float: right; max-width: 280px; margin-left: 20px; border-radius: 8px;" />
+<img src="https://github.com/javwiki/javwiki.github.io/releases/download/images/86a9e4c20e829cbf90dc.webp" width="500" height="750" alt="Rio" class="actress-photo" style="float: right; max-width: 280px; margin-left: 20px; border-radius: 8px;" />
 
 ## Basic information
 

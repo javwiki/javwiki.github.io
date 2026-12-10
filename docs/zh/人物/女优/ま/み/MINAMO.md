@@ -6,7 +6,7 @@ thumbnail: "https://github.com/javwiki/javwiki.github.io/releases/download/image
 
 # MINAMO
 
-<img src="https://github.com/javwiki/javwiki.github.io/releases/download/images/33e7d9870ddbb2519848.webp" alt="MINAMO" class="actress-photo" style="float: right; max-width: 280px; margin-left: 20px; border-radius: 8px;" />
+<img src="https://github.com/javwiki/javwiki.github.io/releases/download/images/33e7d9870ddbb2519848.webp" width="400" height="500" alt="MINAMO" class="actress-photo" style="float: right; max-width: 280px; margin-left: 20px; border-radius: 8px;" />
 
 日本模特、AV女优、写真偶像。以下资料据日文维基百科与所列来源整理，排名不作为人物资料使用。
 

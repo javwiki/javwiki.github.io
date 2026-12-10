@@ -100,3 +100,7 @@ Release 镜像解决的是托管和链接稳定性，不替代图片审查。`sc
 迁移时移除的 `@popopom81` 头像（`pbs.twimg.com/profile_images/2108190242318798848/`）仍返回 404，未恢复。2026-12-06 改用同一人物另一 X 账号 `@hosh_kana` 的公开头像（400×400）补入三语条目，参考资料追加该账号；资源为 `305f96e15635b1df4633.jpg`。这是本人自述账号头像，不是事务所官方肖像，画面与分辨率仍需按图片审查流程补记。
 
 同日为 `作品/单部/EBOD-613.md` 三语正文补入既有 thumbnail 图片，消除 `thumbnail_metadata_only`；未新增资源。
+
+### Wikimedia 同文件升级（2026-12-10）
+
+35 张以 `thumb.wikimedia.org` 250px 缩略图镜像的女优照片，改为同一 Commons 文件的 500px 缩略图后重新发布：先逐张下载核对新版本宽度为 500px，再走 `mirror_images.py --publish` 上传并回写三语页面的 `thumbnail:` 与正文图。清单新条目的 `replaces` 记录旧 Release 地址，旧 250px 条目移除；旧资源按既有政策保留在 Release 中。处理明细（逐页映射）见 `image-audit-20261210.csv` 中归属为 `same_file_500px_upgrade_replaces_recorded` 的行。

@@ -1562,390 +1562,530 @@
       ],
       "sha256": "63b841854d8daf2e0bf8608f81e785e74d7281861309a2dd7b0ee01ebd857b2c"
     },
-    "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Trend_Girls_Photo_Session_%28September_27%2C_2025%29IMG_2740.jpg/250px-Trend_Girls_Photo_Session_%28September_27%2C_2025%29IMG_2740.jpg": {
-      "asset": "286515dd6b2b73dcba48.jpg",
-      "bytes": 26593,
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Trend_Girls_Photo_Session_%28September_27%2C_2025%29IMG_2740.jpg/500px-Trend_Girls_Photo_Session_%28September_27%2C_2025%29IMG_2740.jpg": {
+      "asset": "ed154567263e1a3d8336.jpg",
+      "bytes": 81420,
       "content_type": "image/jpeg",
+      "mirrored_at": "2026-12-10T10:14:39+00:00",
       "pages": [
         "docs/en/人物/女优/は/ふ/藤森里穂.md",
         "docs/ja/人物/女优/は/ふ/藤森里穂.md",
         "docs/zh/人物/女优/は/ふ/藤森里穂.md"
       ],
-      "sha256": "286515dd6b2b73dcba48f5274762f769ca2e6802854158acd78f8c403b8a5c04"
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/286515dd6b2b73dcba48.jpg"
+      ],
+      "sha256": "ed154567263e1a3d83363d3ca957bf0ba8a95ccc6dad4edc44defad5c0254662"
     },
-    "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Trend_Girls_Photo_Session_%28September_27%2C_2025%29IMG_1483.jpg/250px-Trend_Girls_Photo_Session_%28September_27%2C_2025%29IMG_1483.jpg": {
-      "asset": "a4ccf29fbe169197c162.jpg",
-      "bytes": 20936,
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Trend_Girls_Photo_Session_%28September_27%2C_2025%29IMG_1483.jpg/500px-Trend_Girls_Photo_Session_%28September_27%2C_2025%29IMG_1483.jpg": {
+      "asset": "422ce66771d6ca7b16fa.jpg",
+      "bytes": 64298,
       "content_type": "image/jpeg",
+      "mirrored_at": "2026-12-10T10:14:39+00:00",
       "pages": [
         "docs/en/人物/女优/ま/ま/松本菜奈実.md",
         "docs/ja/人物/女优/ま/ま/松本菜奈実.md",
         "docs/zh/人物/女优/ま/ま/松本菜奈実.md"
       ],
-      "sha256": "a4ccf29fbe169197c162285ba4c1e0b9ea0feca55c76f568fbe38edd00eedb73"
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/a4ccf29fbe169197c162.jpg"
+      ],
+      "sha256": "422ce66771d6ca7b16faa2d00c42f57316f9daae4520ce10ef7e4a627a58dc4c"
     },
-    "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Trend_Girls_Photo_Session_%28September_28%2C_2025%29_IMG_3591.jpg/250px-Trend_Girls_Photo_Session_%28September_28%2C_2025%29_IMG_3591.jpg": {
-      "asset": "6b5d298aac0ed068dda3.jpg",
-      "bytes": 24540,
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Trend_Girls_Photo_Session_%28September_28%2C_2025%29_IMG_3591.jpg/500px-Trend_Girls_Photo_Session_%28September_28%2C_2025%29_IMG_3591.jpg": {
+      "asset": "1f157109a9f178e2a672.jpg",
+      "bytes": 71207,
       "content_type": "image/jpeg",
+      "mirrored_at": "2026-12-10T10:14:39+00:00",
       "pages": [
         "docs/en/人物/女优/や/よ/依本しおり.md",
         "docs/ja/人物/女优/や/よ/依本しおり.md",
         "docs/zh/人物/女优/や/よ/依本しおり.md"
       ],
-      "sha256": "6b5d298aac0ed068dda301458a1815468d840adddc71840cd9f8d40a7ef0184b"
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/6b5d298aac0ed068dda3.jpg"
+      ],
+      "sha256": "1f157109a9f178e2a672a477cb3150201af85e6d8aa21a40dc5bc8715c2df357"
     },
-    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/%E6%96%B0%E6%9D%91%E3%81%82%E3%81%8B%E3%82%8A.jpg/250px-%E6%96%B0%E6%9D%91%E3%81%82%E3%81%8B%E3%82%8A.jpg": {
-      "asset": "41fc94f82811f0db248d.jpg",
-      "bytes": 25780,
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/%E6%96%B0%E6%9D%91%E3%81%82%E3%81%8B%E3%82%8A.jpg/500px-%E6%96%B0%E6%9D%91%E3%81%82%E3%81%8B%E3%82%8A.jpg": {
+      "asset": "dbe4bdedbc42713bc577.jpg",
+      "bytes": 56853,
       "content_type": "image/jpeg",
+      "mirrored_at": "2026-12-10T10:14:39+00:00",
       "pages": [
         "docs/en/人物/女优/な/に/新村あかり.md",
         "docs/ja/人物/女优/な/に/新村あかり.md",
         "docs/zh/人物/女优/な/に/新村あかり.md"
       ],
-      "sha256": "41fc94f82811f0db248d431927defbcecd59c0a5bec00706af7b451d9ee66220"
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/41fc94f82811f0db248d.jpg"
+      ],
+      "sha256": "dbe4bdedbc42713bc5776e4ab289cbcec06a4baa13dc783c6dda476167ce831a"
     },
-    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/August_15%2C_2024%2C_%E2%80%9CModern_Mahjong_Academy%E2%80%9D%2C_Konosu_City%2C_Saitama_Prefecture_IMG_6918.jpg/250px-August_15%2C_2024%2C_%E2%80%9CModern_Mahjong_Academy%E2%80%9D%2C_Konosu_City%2C_Saitama_Prefecture_IMG_6918.jpg": {
-      "asset": "a7f38c7e452fe1355888.jpg",
-      "bytes": 36505,
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/August_15%2C_2024%2C_%E2%80%9CModern_Mahjong_Academy%E2%80%9D%2C_Konosu_City%2C_Saitama_Prefecture_IMG_6918.jpg/500px-August_15%2C_2024%2C_%E2%80%9CModern_Mahjong_Academy%E2%80%9D%2C_Konosu_City%2C_Saitama_Prefecture_IMG_6918.jpg": {
+      "asset": "958a4a143c0971e4f28a.jpg",
+      "bytes": 112649,
       "content_type": "image/jpeg",
+      "mirrored_at": "2026-12-10T10:14:39+00:00",
       "pages": [
         "docs/en/人物/女优/な/な/渚あいか.md",
         "docs/ja/人物/女优/な/な/渚あいか.md",
         "docs/zh/人物/女优/な/な/渚あいか.md"
       ],
-      "sha256": "a7f38c7e452fe1355888c110c910e66eb2ed29e5608c4b1120b82af9a1824ffd"
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/a7f38c7e452fe1355888.jpg"
+      ],
+      "sha256": "958a4a143c0971e4f28a712f857776d4b817121385564c1df344b2e03097da4f"
     },
-    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Mana_Sakura%2C_2017_%28cropped%29.jpg/250px-Mana_Sakura%2C_2017_%28cropped%29.jpg": {
-      "asset": "e682b25cff297aaca3c1.jpg",
-      "bytes": 29272,
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Mana_Sakura%2C_2017_%28cropped%29.jpg/500px-Mana_Sakura%2C_2017_%28cropped%29.jpg": {
+      "asset": "ae4ace00f4e0c61a7899.jpg",
+      "bytes": 106047,
       "content_type": "image/jpeg",
+      "mirrored_at": "2026-12-10T10:14:39+00:00",
       "pages": [
         "docs/en/人物/女优/さ/さ/紗倉まな.md",
         "docs/ja/人物/女优/さ/さ/紗倉まな.md",
         "docs/zh/人物/女优/さ/さ/紗倉まな.md"
       ],
-      "sha256": "e682b25cff297aaca3c1791ca9d94bd3a7e2a9873c68ce50d15618d0a204d69a"
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/e682b25cff297aaca3c1.jpg"
+      ],
+      "sha256": "ae4ace00f4e0c61a789933bdfc00396fdefe3735c95418fd81101d6986a87e3b"
     },
-    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Natsu_hinata_20250504.jpg/250px-Natsu_hinata_20250504.jpg": {
-      "asset": "8d90fd77df8a924a7cb5.jpg",
-      "bytes": 23560,
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Natsu_hinata_20250504.jpg/500px-Natsu_hinata_20250504.jpg": {
+      "asset": "065c673d942ae973006a.jpg",
+      "bytes": 62089,
       "content_type": "image/jpeg",
+      "mirrored_at": "2026-12-10T10:14:39+00:00",
       "pages": [
         "docs/en/人物/女优/は/ひ/ひなたなつ.md",
         "docs/ja/人物/女优/は/ひ/ひなたなつ.md",
         "docs/zh/人物/女优/は/ひ/ひなたなつ.md"
       ],
-      "sha256": "8d90fd77df8a924a7cb5fcb81018507dd38090a35a04bdaa59295f60f76ca4c1"
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/8d90fd77df8a924a7cb5.jpg"
+      ],
+      "sha256": "065c673d942ae973006ae4c2972b4fde26dcc50c3813b2bb4ada126f02998dad"
     },
-    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Kindai_Mahjong_Swimsuit_Festival_%28July_1%2C_2026%29IMG_8740.jpg/250px-Kindai_Mahjong_Swimsuit_Festival_%28July_1%2C_2026%29IMG_8740.jpg": {
-      "asset": "41e283ea0578ab15bf7f.jpg",
-      "bytes": 28602,
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Kindai_Mahjong_Swimsuit_Festival_%28July_1%2C_2026%29IMG_8740.jpg/500px-Kindai_Mahjong_Swimsuit_Festival_%28July_1%2C_2026%29IMG_8740.jpg": {
+      "asset": "24cc134e41f767bee91e.jpg",
+      "bytes": 79398,
       "content_type": "image/jpeg",
+      "mirrored_at": "2026-12-10T10:14:39+00:00",
       "pages": [
         "docs/en/人物/女优/さ/さ/斎藤あみり.md",
         "docs/ja/人物/女优/さ/さ/斎藤あみり.md",
         "docs/zh/人物/女优/さ/さ/斎藤あみり.md"
       ],
-      "sha256": "41e283ea0578ab15bf7f540e71a75f4db34248e0f4bf881388f1cca2d7a3770b"
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/41e283ea0578ab15bf7f.jpg"
+      ],
+      "sha256": "24cc134e41f767bee91e78e2eaf5aaee1bd2cc9533baef2bdab5d7041cae2a35"
     },
-    "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Trend_Girls_Photo_Session_%28May_3%2C_2025%29Image_processing_IMG_1891.jpg/250px-Trend_Girls_Photo_Session_%28May_3%2C_2025%29Image_processing_IMG_1891.jpg": {
-      "asset": "29c0437eff3f0dab8fbb.jpg",
-      "bytes": 18994,
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Trend_Girls_Photo_Session_%28May_3%2C_2025%29Image_processing_IMG_1891.jpg/500px-Trend_Girls_Photo_Session_%28May_3%2C_2025%29Image_processing_IMG_1891.jpg": {
+      "asset": "958efc847805d4151a9e.jpg",
+      "bytes": 57106,
       "content_type": "image/jpeg",
+      "mirrored_at": "2026-12-10T10:14:39+00:00",
       "pages": [
         "docs/en/人物/女优/た/と/通野未帆.md",
         "docs/ja/人物/女优/た/と/通野未帆.md",
         "docs/zh/人物/女优/た/と/通野未帆.md"
       ],
-      "sha256": "29c0437eff3f0dab8fbbf83a3fff73d73a076001b6342ed828c5789c87459f31"
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/29c0437eff3f0dab8fbb.jpg"
+      ],
+      "sha256": "958efc847805d4151a9e1193471a876d87b667edefdfcdbba7bf713dabba7de8"
     },
-    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Mary_Tachibana.jpg/250px-Mary_Tachibana.jpg": {
-      "asset": "71602ddc8e3381e8b741.jpg",
-      "bytes": 20290,
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Mary_Tachibana.jpg/500px-Mary_Tachibana.jpg": {
+      "asset": "b23ac58bbf52d77e58af.jpg",
+      "bytes": 70698,
       "content_type": "image/jpeg",
+      "mirrored_at": "2026-12-10T10:14:39+00:00",
       "pages": [
         "docs/en/人物/女优/た/た/橘メアリー.md",
         "docs/ja/人物/女优/た/た/橘メアリー.md",
         "docs/zh/人物/女优/た/た/橘メアリー.md"
       ],
-      "sha256": "71602ddc8e3381e8b74191a238cf2b7f1b0c31749c8688c136a0529040f85854"
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/71602ddc8e3381e8b741.jpg"
+      ],
+      "sha256": "b23ac58bbf52d77e58af4cf31d209a035dae851133a24e780dcec618bd8d8107"
     },
-    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Trend_Girls_Photo_Session_%28May_4%2C_2025%29IMG_1501.jpg/250px-Trend_Girls_Photo_Session_%28May_4%2C_2025%29IMG_1501.jpg": {
-      "asset": "f10ad7a912fe9f82eb82.jpg",
-      "bytes": 28380,
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Trend_Girls_Photo_Session_%28May_4%2C_2025%29IMG_1501.jpg/500px-Trend_Girls_Photo_Session_%28May_4%2C_2025%29IMG_1501.jpg": {
+      "asset": "4b7a914e08c0b62b217f.jpg",
+      "bytes": 85627,
       "content_type": "image/jpeg",
+      "mirrored_at": "2026-12-10T10:14:39+00:00",
       "pages": [
         "docs/en/人物/女优/た/つ/辻井ほのか.md",
         "docs/ja/人物/女优/た/つ/辻井ほのか.md",
         "docs/zh/人物/女优/た/つ/辻井ほのか.md"
       ],
-      "sha256": "f10ad7a912fe9f82eb8271e4ae5413ebf0538c5ee84c151a3253541799bf3873"
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/f10ad7a912fe9f82eb82.jpg"
+      ],
+      "sha256": "4b7a914e08c0b62b217fa71ffed5737fc45d30d9a1c16a02c0c1f4053b6b4339"
     },
-    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Fresh_Festival_2023_in_Shirakobato_Water_Park_IMG_3023.jpg/250px-Fresh_Festival_2023_in_Shirakobato_Water_Park_IMG_3023.jpg": {
-      "asset": "b1424a8fa10cd9699374.jpg",
-      "bytes": 24355,
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Fresh_Festival_2023_in_Shirakobato_Water_Park_IMG_3023.jpg/500px-Fresh_Festival_2023_in_Shirakobato_Water_Park_IMG_3023.jpg": {
+      "asset": "d41f69ac02e91f63374d.jpg",
+      "bytes": 73996,
       "content_type": "image/jpeg",
+      "mirrored_at": "2026-12-10T10:14:39+00:00",
       "pages": [
         "docs/en/人物/女优/あ/う/うんぱい.md",
         "docs/ja/人物/女优/あ/う/うんぱい.md",
         "docs/zh/人物/女优/あ/う/うんぱい.md"
       ],
-      "sha256": "b1424a8fa10cd9699374685d8a8d3fdfe15677dfb79cf7fc0811f951e27a84e2"
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/b1424a8fa10cd9699374.jpg"
+      ],
+      "sha256": "d41f69ac02e91f63374d62399b48f8e854be5b57ece9c297a0c92284da92c358"
     },
-    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Yura_Kano%27s_stage_greeting_IMG_4608.jpg/250px-Yura_Kano%27s_stage_greeting_IMG_4608.jpg": {
-      "asset": "46ba5ce43e0559e26d87.jpg",
-      "bytes": 16026,
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Yura_Kano%27s_stage_greeting_IMG_4608.jpg/500px-Yura_Kano%27s_stage_greeting_IMG_4608.jpg": {
+      "asset": "fa0838d66fa0566268bc.jpg",
+      "bytes": 50970,
       "content_type": "image/jpeg",
+      "mirrored_at": "2026-12-10T10:14:39+00:00",
       "pages": [
         "docs/en/人物/女优/か/か/架乃ゆら.md",
         "docs/ja/人物/女优/か/か/架乃ゆら.md",
         "docs/zh/人物/女优/か/か/架乃ゆら.md"
       ],
-      "sha256": "46ba5ce43e0559e26d87da1547c9ba8a4b89daf24ba758baa1af39ebb098aa96"
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/46ba5ce43e0559e26d87.jpg"
+      ],
+      "sha256": "fa0838d66fa0566268bcee8f61f86ae47c2e8dbf7afc9a3979b4e66a1a9ffd79"
     },
-    "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Gravure_idol_photographed_on_May_10%2C_2026IMG_5867.jpg/250px-Gravure_idol_photographed_on_May_10%2C_2026IMG_5867.jpg": {
-      "asset": "397089760d634642f1e4.jpg",
-      "bytes": 25566,
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Gravure_idol_photographed_on_May_10%2C_2026IMG_5867.jpg/500px-Gravure_idol_photographed_on_May_10%2C_2026IMG_5867.jpg": {
+      "asset": "0d8b15788db849ddbe93.jpg",
+      "bytes": 77123,
       "content_type": "image/jpeg",
+      "mirrored_at": "2026-12-10T10:14:39+00:00",
       "pages": [
         "docs/en/人物/女优/か/く/日下部加奈.md",
         "docs/ja/人物/女优/か/く/日下部加奈.md",
         "docs/zh/人物/女优/か/く/日下部加奈.md"
       ],
-      "sha256": "397089760d634642f1e44e5055982d2da01b32ca3e9306e1f603afd42f08396c"
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/397089760d634642f1e4.jpg"
+      ],
+      "sha256": "0d8b15788db849ddbe932b1f3413f13b0adae986b6199ec5bba27c2b69716bbc"
     },
-    "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Gravure_idol_photographed_on_May_10%2C_2026IMG_2264.jpg/250px-Gravure_idol_photographed_on_May_10%2C_2026IMG_2264.jpg": {
-      "asset": "a9aac1c96845ac426ad1.webp",
-      "bytes": 16164,
-      "content_type": "image/webp",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Gravure_idol_photographed_on_May_10%2C_2026IMG_2264.jpg/500px-Gravure_idol_photographed_on_May_10%2C_2026IMG_2264.jpg": {
+      "asset": "1522c884848ed8b9f9d3.jpg",
+      "bytes": 63788,
+      "content_type": "image/jpeg",
+      "mirrored_at": "2026-12-10T10:14:39+00:00",
       "pages": [
         "docs/en/人物/女优/あ/あ/明里つむぎ.md",
         "docs/ja/人物/女优/あ/あ/明里つむぎ.md",
         "docs/zh/人物/女优/あ/あ/明里つむぎ.md"
       ],
-      "sha256": "a9aac1c96845ac426ad184fa56b596e818a974a7be1cbab938e33887a79714d1"
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/a9aac1c96845ac426ad1.webp"
+      ],
+      "sha256": "1522c884848ed8b9f9d31f360f4e45b4279af4455cb2fc6dfb5709f2e7143bed"
     },
-    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Stage_greeting_for_the_movie_%22Love_in_the_Diary_Box%22IMG_0312.jpg/250px-Stage_greeting_for_the_movie_%22Love_in_the_Diary_Box%22IMG_0312.jpg": {
-      "asset": "f86ab6dfc726b3b2feba.jpg",
-      "bytes": 17250,
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Stage_greeting_for_the_movie_%22Love_in_the_Diary_Box%22IMG_0312.jpg/500px-Stage_greeting_for_the_movie_%22Love_in_the_Diary_Box%22IMG_0312.jpg": {
+      "asset": "e225dd76e0cd9f3b6b53.jpg",
+      "bytes": 54264,
       "content_type": "image/jpeg",
+      "mirrored_at": "2026-12-10T10:14:39+00:00",
       "pages": [
         "docs/en/人物/女优/か/き/木下凛々子.md",
         "docs/ja/人物/女优/か/き/木下凛々子.md",
         "docs/zh/人物/女优/か/き/木下凛々子.md"
       ],
-      "sha256": "f86ab6dfc726b3b2feba312a28a7c4548677faec27ec7d34c320d01cf2800aa7"
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/f86ab6dfc726b3b2feba.jpg"
+      ],
+      "sha256": "e225dd76e0cd9f3b6b53c223ba89779412e0ba0e05eea397906b7b23c9dc190e"
     },
-    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Trend_Girls_Photo_Session_%28September_27%2C_2025%29IMG_1788.jpg/250px-Trend_Girls_Photo_Session_%28September_27%2C_2025%29IMG_1788.jpg": {
-      "asset": "19f77ce87f1ce834ebab.jpg",
-      "bytes": 23477,
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Trend_Girls_Photo_Session_%28September_27%2C_2025%29IMG_1788.jpg/500px-Trend_Girls_Photo_Session_%28September_27%2C_2025%29IMG_1788.jpg": {
+      "asset": "fd35c3ae4f9cea27be3c.jpg",
+      "bytes": 72197,
       "content_type": "image/jpeg",
+      "mirrored_at": "2026-12-10T10:14:39+00:00",
       "pages": [
         "docs/en/人物/女优/な/に/虹村ゆみ.md",
         "docs/ja/人物/女优/な/に/虹村ゆみ.md",
         "docs/zh/人物/女优/な/に/虹村ゆみ.md"
       ],
-      "sha256": "19f77ce87f1ce834ebabcf8554c5bffa080f52de4a5dd88fb62f879176db9d58"
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/19f77ce87f1ce834ebab.jpg"
+      ],
+      "sha256": "fd35c3ae4f9cea27be3c24f8968894a4b5598e1f727a544c7616395df206394b"
     },
-    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Nekomanma%21%21_from_Otsuki-chan_no_Uta_1st_single_mini_live_Tower_Records_Ikebukuro_store_IMG_4565.jpg/250px-Nekomanma%21%21_from_Otsuki-chan_no_Uta_1st_single_mini_live_Tower_Records_Ikebukuro_store_IMG_4565.jpg": {
-      "asset": "6c23d5e79115c8a5c6b6.jpg",
-      "bytes": 27943,
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Nekomanma%21%21_from_Otsuki-chan_no_Uta_1st_single_mini_live_Tower_Records_Ikebukuro_store_IMG_4565.jpg/500px-Nekomanma%21%21_from_Otsuki-chan_no_Uta_1st_single_mini_live_Tower_Records_Ikebukuro_store_IMG_4565.jpg": {
+      "asset": "069ad5c026928641bcda.jpg",
+      "bytes": 81009,
       "content_type": "image/jpeg",
+      "mirrored_at": "2026-12-10T10:14:39+00:00",
       "pages": [
         "docs/en/人物/女优/さ/さ/佐々木さき.md",
         "docs/ja/人物/女优/さ/さ/佐々木さき.md",
         "docs/zh/人物/女优/さ/さ/佐々木さき.md"
       ],
-      "sha256": "6c23d5e79115c8a5c6b67b5cdb710699f3d2fc0f1b7c8889724c1b1499978cd5"
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/6c23d5e79115c8a5c6b6.jpg"
+      ],
+      "sha256": "069ad5c026928641bcdaede26132a29906927db1f5bdb424593192e7e0a5bb39"
     },
-    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/FALENO_presents_Liberation%21_No-Bra-dio_August_22%2C_2026IMG_4455.jpg/250px-FALENO_presents_Liberation%21_No-Bra-dio_August_22%2C_2026IMG_4455.jpg": {
-      "asset": "2eacba0f8e7484a45c89.jpg",
-      "bytes": 18910,
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/FALENO_presents_Liberation%21_No-Bra-dio_August_22%2C_2026IMG_4455.jpg/500px-FALENO_presents_Liberation%21_No-Bra-dio_August_22%2C_2026IMG_4455.jpg": {
+      "asset": "a1c4b8611c9944d60a55.jpg",
+      "bytes": 64085,
       "content_type": "image/jpeg",
+      "mirrored_at": "2026-12-10T10:14:39+00:00",
       "pages": [
         "docs/en/人物/女优/ま/み/美咲かんな.md",
         "docs/ja/人物/女优/ま/み/美咲かんな.md",
         "docs/zh/人物/女优/ま/み/美咲かんな.md"
       ],
-      "sha256": "2eacba0f8e7484a45c89522787bcf8f72008ea83d87b8d9a4d0a0e4c651ebca4"
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/2eacba0f8e7484a45c89.jpg"
+      ],
+      "sha256": "a1c4b8611c9944d60a551acf34c0f28d43f80ae3cc73b76e5e91156fe9bc9b56"
     },
-    "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Trend_Girls_Photo_Session_%28September_28%2C_2025%29_IMG_3983.jpg/250px-Trend_Girls_Photo_Session_%28September_28%2C_2025%29_IMG_3983.jpg": {
-      "asset": "dc85e0107fbdc639bf0d.jpg",
-      "bytes": 23984,
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Trend_Girls_Photo_Session_%28September_28%2C_2025%29_IMG_3983.jpg/500px-Trend_Girls_Photo_Session_%28September_28%2C_2025%29_IMG_3983.jpg": {
+      "asset": "a7b9775cb0e59cea5b6d.jpg",
+      "bytes": 70449,
       "content_type": "image/jpeg",
+      "mirrored_at": "2026-12-10T10:14:39+00:00",
       "pages": [
         "docs/en/人物/女优/た/つ/月野江すい.md",
         "docs/ja/人物/女优/た/つ/月野江すい.md",
         "docs/zh/人物/女优/た/つ/月野江すい.md"
       ],
-      "sha256": "dc85e0107fbdc639bf0d1b4dac39d72f1bbabcfe04c35a280628cbc0302b8234"
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/dc85e0107fbdc639bf0d.jpg"
+      ],
+      "sha256": "a7b9775cb0e59cea5b6dfb00a8042c1abbdf81cd61a1fcdcb70b2131a85049aa"
     },
-    "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Kindai_Mahjong_Swimsuit_Festival_%28October_1_%2C_2026%29IMG_1304.jpg/250px-Kindai_Mahjong_Swimsuit_Festival_%28October_1_%2C_2026%29IMG_1304.jpg": {
-      "asset": "78d1f657874b5888cc75.jpg",
-      "bytes": 27159,
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Kindai_Mahjong_Swimsuit_Festival_%28October_1_%2C_2026%29IMG_1304.jpg/500px-Kindai_Mahjong_Swimsuit_Festival_%28October_1_%2C_2026%29IMG_1304.jpg": {
+      "asset": "7784b4b6a5bac103fb6e.jpg",
+      "bytes": 80145,
       "content_type": "image/jpeg",
+      "mirrored_at": "2026-12-10T10:14:39+00:00",
       "pages": [
         "docs/en/人物/女优/ま/み/三田真鈴.md",
         "docs/ja/人物/女优/ま/み/三田真鈴.md",
         "docs/zh/人物/女优/ま/み/三田真鈴.md"
       ],
-      "sha256": "78d1f657874b5888cc759d9702d866ad048c7ef7361bab0717e057138976bb8a"
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/78d1f657874b5888cc75.jpg"
+      ],
+      "sha256": "7784b4b6a5bac103fb6e9a8a3d9dd1ab14be0a266b535b9e592f7bbcbde3d106"
     },
-    "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Trend_Girls_Photo_Session_%28May_4%2C_2025%29IMG_3946.jpg/250px-Trend_Girls_Photo_Session_%28May_4%2C_2025%29IMG_3946.jpg": {
-      "asset": "810d85a39a1bed743160.webp",
-      "bytes": 21396,
-      "content_type": "image/webp",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Trend_Girls_Photo_Session_%28May_4%2C_2025%29IMG_3946.jpg/500px-Trend_Girls_Photo_Session_%28May_4%2C_2025%29IMG_3946.jpg": {
+      "asset": "d86d8ca900e3380e92b1.jpg",
+      "bytes": 74265,
+      "content_type": "image/jpeg",
+      "mirrored_at": "2026-12-10T10:14:39+00:00",
       "pages": [
         "docs/en/人物/女优/あ/あ/青空ひかり.md",
         "docs/ja/人物/女优/あ/あ/青空ひかり.md",
         "docs/zh/人物/女优/あ/あ/青空ひかり.md"
       ],
-      "sha256": "810d85a39a1bed743160dfd09ce214abc7820b7963be76ae1427ac5f99d1da67"
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/810d85a39a1bed743160.webp"
+      ],
+      "sha256": "d86d8ca900e3380e92b1283d91a0aa544c8332febd32af2d33c2b7c54e9f0268"
     },
-    "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/RamutaraMEDIA_WORLD_AKIBA_IMG_1947-01.jpg/250px-RamutaraMEDIA_WORLD_AKIBA_IMG_1947-01.jpg": {
-      "asset": "82256f58cf6073fcb7f9.jpg",
-      "bytes": 19568,
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/RamutaraMEDIA_WORLD_AKIBA_IMG_1947-01.jpg/500px-RamutaraMEDIA_WORLD_AKIBA_IMG_1947-01.jpg": {
+      "asset": "f550b9f03b961b07667b.jpg",
+      "bytes": 57683,
       "content_type": "image/jpeg",
+      "mirrored_at": "2026-12-10T10:14:39+00:00",
       "pages": [
         "docs/en/人物/女优/か/か/加美杏奈.md",
         "docs/ja/人物/女优/か/か/加美杏奈.md",
         "docs/zh/人物/女优/か/か/加美杏奈.md"
       ],
-      "sha256": "82256f58cf6073fcb7f9b2017a6c6871448e41f68be52b7fbce141cce68fe3f7"
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/82256f58cf6073fcb7f9.jpg"
+      ],
+      "sha256": "f550b9f03b961b07667b0759a721986424ae1a2df3d4c4810d1f6cef6b6c0ddc"
     },
-    "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Kindai_Mahjong_Swimsuit_Festival_%28October_1_%2C_2026%29IMG_2271.jpg/250px-Kindai_Mahjong_Swimsuit_Festival_%28October_1_%2C_2026%29IMG_2271.jpg": {
-      "asset": "d708329873f6a76a8f17.jpg",
-      "bytes": 31780,
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Kindai_Mahjong_Swimsuit_Festival_%28October_1_%2C_2026%29IMG_2271.jpg/500px-Kindai_Mahjong_Swimsuit_Festival_%28October_1_%2C_2026%29IMG_2271.jpg": {
+      "asset": "3c1780d457f847137e3c.jpg",
+      "bytes": 89580,
       "content_type": "image/jpeg",
+      "mirrored_at": "2026-12-10T10:14:39+00:00",
       "pages": [
         "docs/en/人物/女优/あ/あ/明日葉みつは.md",
         "docs/ja/人物/女优/あ/あ/明日葉みつは.md",
         "docs/zh/人物/女优/あ/あ/明日葉みつは.md"
       ],
-      "sha256": "d708329873f6a76a8f1734d20dac9bfed3be0f51c74dd4a9bf9e8b83ca8ebb2d"
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/d708329873f6a76a8f17.jpg"
+      ],
+      "sha256": "3c1780d457f847137e3cc26eb4acada5aff4f58605d4ed7166198b7431c85877"
     },
-    "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Tregal_Academy_Cultural_Festival_2026IMG_5485.jpg/250px-Tregal_Academy_Cultural_Festival_2026IMG_5485.jpg": {
-      "asset": "b87701cdc40d67bd2d87.webp",
-      "bytes": 17280,
-      "content_type": "image/webp",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Tregal_Academy_Cultural_Festival_2026IMG_5485.jpg/500px-Tregal_Academy_Cultural_Festival_2026IMG_5485.jpg": {
+      "asset": "55ebd343da49ccadb085.jpg",
+      "bytes": 56188,
+      "content_type": "image/jpeg",
+      "mirrored_at": "2026-12-10T10:14:39+00:00",
       "pages": [
         "docs/en/人物/女优/あ/あ/新木希空.md",
         "docs/ja/人物/女优/あ/あ/新木希空.md",
         "docs/zh/人物/女优/あ/あ/新木希空.md"
       ],
-      "sha256": "b87701cdc40d67bd2d878c32ba9f49c3704b979f05a6ea0e1391c46343074933"
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/b87701cdc40d67bd2d87.webp"
+      ],
+      "sha256": "55ebd343da49ccadb08554e4b6ca08e8d9477636e8f90ebcede0b5349b5f3d4a"
     },
-    "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Stage_greeting_for_the_film_%22Love_is_Augmented_Reality%22IMG_0273cu.jpg/250px-Stage_greeting_for_the_film_%22Love_is_Augmented_Reality%22IMG_0273cu.jpg": {
-      "asset": "976fea52d30efadc7c00.jpg",
-      "bytes": 15583,
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Stage_greeting_for_the_film_%22Love_is_Augmented_Reality%22IMG_0273cu.jpg/500px-Stage_greeting_for_the_film_%22Love_is_Augmented_Reality%22IMG_0273cu.jpg": {
+      "asset": "1e7c9181c2373eea0bfd.jpg",
+      "bytes": 46596,
       "content_type": "image/jpeg",
+      "mirrored_at": "2026-12-10T10:14:39+00:00",
       "pages": [
         "docs/en/人物/女优/さ/す/鈴木真夕.md",
         "docs/ja/人物/女优/さ/す/鈴木真夕.md",
         "docs/zh/人物/女优/さ/す/鈴木真夕.md"
       ],
-      "sha256": "976fea52d30efadc7c006570a00c96b3f4957c0d0bb185d8edeed4eccfb3ef8e"
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/976fea52d30efadc7c00.jpg"
+      ],
+      "sha256": "1e7c9181c2373eea0bfddb100eb3835f1fe670c2a667662ac7b9658fcf6c24fa"
     },
-    "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Trend_Girls_Photo_Session_%28September_15%2C_2024%29IMG_9350.jpg/250px-Trend_Girls_Photo_Session_%28September_15%2C_2024%29IMG_9350.jpg": {
-      "asset": "c429a43c3f605fbfffd1.jpg",
-      "bytes": 13844,
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Trend_Girls_Photo_Session_%28September_15%2C_2024%29IMG_9350.jpg/500px-Trend_Girls_Photo_Session_%28September_15%2C_2024%29IMG_9350.jpg": {
+      "asset": "1b2ba4a09b19cc6837ab.jpg",
+      "bytes": 40747,
       "content_type": "image/jpeg",
+      "mirrored_at": "2026-12-10T10:14:39+00:00",
       "pages": [
         "docs/en/人物/女优/な/な/七瀬アリス.md",
         "docs/ja/人物/女优/な/な/七瀬アリス.md",
         "docs/zh/人物/女优/な/な/七瀬アリス.md"
       ],
-      "sha256": "c429a43c3f605fbfffd17dfd074ba83742e5fd7695d7a11fb0e73d7c92cb3365"
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/c429a43c3f605fbfffd1.jpg"
+      ],
+      "sha256": "1b2ba4a09b19cc6837abe542e9a1789ff5df1758d5d7411284135d3e48fd4ecb"
     },
-    "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Niko-Kawagoe-Chef---2025-12-24_048.jpg/250px-Niko-Kawagoe-Chef---2025-12-24_048.jpg": {
-      "asset": "b5de73bf878ce97701ec.jpg",
-      "bytes": 20514,
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Niko-Kawagoe-Chef---2025-12-24_048.jpg/500px-Niko-Kawagoe-Chef---2025-12-24_048.jpg": {
+      "asset": "4afb1d0f9962c587febd.jpg",
+      "bytes": 61520,
       "content_type": "image/jpeg",
+      "mirrored_at": "2026-12-10T10:14:39+00:00",
       "pages": [
         "docs/en/人物/女优/か/か/川越にこ.md",
         "docs/ja/人物/女优/か/か/川越にこ.md",
         "docs/zh/人物/女优/か/か/川越にこ.md"
       ],
-      "sha256": "b5de73bf878ce97701ec76841ba43f0226f755720ec16cdb9cd661368ce5a177"
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/b5de73bf878ce97701ec.jpg"
+      ],
+      "sha256": "4afb1d0f9962c587febddfaf047d52cada16cb7eeba42f4cffa5a05fb36b502f"
     },
-    "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Trend_Girls_Photo_Session_%28September_28%2C_2025%29_IMG_3583.jpg/250px-Trend_Girls_Photo_Session_%28September_28%2C_2025%29_IMG_3583.jpg": {
-      "asset": "3212c6c31165b11da71b.jpg",
-      "bytes": 30350,
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Trend_Girls_Photo_Session_%28September_28%2C_2025%29_IMG_3583.jpg/500px-Trend_Girls_Photo_Session_%28September_28%2C_2025%29_IMG_3583.jpg": {
+      "asset": "8ba6fcaebf9bc05c8c1c.jpg",
+      "bytes": 97302,
       "content_type": "image/jpeg",
+      "mirrored_at": "2026-12-10T10:14:39+00:00",
       "pages": [
         "docs/en/人物/女优/か/き/清宮仁愛.md",
         "docs/ja/人物/女优/か/き/清宮仁愛.md",
         "docs/zh/人物/女优/か/き/清宮仁愛.md"
       ],
-      "sha256": "3212c6c31165b11da71b2e61aabd0c751ad94e4cfe50e1b429d8f4d16d061b09"
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/3212c6c31165b11da71b.jpg"
+      ],
+      "sha256": "8ba6fcaebf9bc05c8c1c009d32aac99d0e066f509fc964ab532b875d931edefe"
     },
-    "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Trend_Girls_Photo_Session_%28September_28%2C_2025%29_IMG_3640.jpg/250px-Trend_Girls_Photo_Session_%28September_28%2C_2025%29_IMG_3640.jpg": {
-      "asset": "42f1f7b7e86e56d64258.jpg",
-      "bytes": 24611,
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Trend_Girls_Photo_Session_%28September_28%2C_2025%29_IMG_3640.jpg/500px-Trend_Girls_Photo_Session_%28September_28%2C_2025%29_IMG_3640.jpg": {
+      "asset": "b4c1a28b9a968cbc60e2.jpg",
+      "bytes": 75619,
       "content_type": "image/jpeg",
+      "mirrored_at": "2026-12-10T10:14:39+00:00",
       "pages": [
         "docs/en/人物/女优/ま/む/村上悠華.md",
         "docs/ja/人物/女优/ま/む/村上悠華.md",
         "docs/zh/人物/女优/ま/む/村上悠華.md"
       ],
-      "sha256": "42f1f7b7e86e56d642585bbee66b81049e2839fdc68bbfe1bcd691f40a5beaa8"
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/42f1f7b7e86e56d64258.jpg"
+      ],
+      "sha256": "b4c1a28b9a968cbc60e2fce7a320c674e3c07a2c059d7a3934273ac124a93c1b"
     },
-    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Smiling_Ai_Hongo_%282024%2902.jpg/250px-Smiling_Ai_Hongo_%282024%2902.jpg": {
-      "asset": "5bd6157e538635af2684.jpg",
-      "bytes": 20105,
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Smiling_Ai_Hongo_%282024%2902.jpg/500px-Smiling_Ai_Hongo_%282024%2902.jpg": {
+      "asset": "f9d15f3862bb30a7316b.jpg",
+      "bytes": 59906,
       "content_type": "image/jpeg",
+      "mirrored_at": "2026-12-10T10:14:39+00:00",
       "pages": [
         "docs/en/人物/女优/は/ほ/本郷愛.md",
         "docs/ja/人物/女优/は/ほ/本郷愛.md",
         "docs/zh/人物/女优/は/ほ/本郷愛.md"
       ],
-      "sha256": "5bd6157e538635af2684f62e9e260fd64e04c2f67bddc69a103df8b422d948a6"
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/5bd6157e538635af2684.jpg"
+      ],
+      "sha256": "f9d15f3862bb30a7316ba264aa78d39b4cfe410a8cbe94179fa28fd8369a2de3"
     },
-    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Kindai_Mahjong_Swimsuit_Festival_%28September_30%2C_2026%29IMG_8883.jpg/250px-Kindai_Mahjong_Swimsuit_Festival_%28September_30%2C_2026%29IMG_8883.jpg": {
-      "asset": "e8462d1c32291dbe03e9.jpg",
-      "bytes": 31768,
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Kindai_Mahjong_Swimsuit_Festival_%28September_30%2C_2026%29IMG_8883.jpg/500px-Kindai_Mahjong_Swimsuit_Festival_%28September_30%2C_2026%29IMG_8883.jpg": {
+      "asset": "1774a2a069a0309a4744.jpg",
+      "bytes": 95339,
       "content_type": "image/jpeg",
+      "mirrored_at": "2026-12-10T10:14:39+00:00",
       "pages": [
         "docs/en/人物/女优/あ/あ/安達夕莉.md",
         "docs/ja/人物/女优/あ/あ/安達夕莉.md",
         "docs/zh/人物/女优/あ/あ/安達夕莉.md"
       ],
-      "sha256": "e8462d1c32291dbe03e9b6b3e539dc9cb6f849b319e649e6846281d82d41e94e"
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/e8462d1c32291dbe03e9.jpg"
+      ],
+      "sha256": "1774a2a069a0309a47448cb5571ae916650f18e00c161c3643f058ff9e9baaee"
     },
-    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Fresh_Summer_Fes%21%21_Gold_Division_IMG_0074.jpg/250px-Fresh_Summer_Fes%21%21_Gold_Division_IMG_0074.jpg": {
-      "asset": "fd1a554c2bc7ad1eff48.jpg",
-      "bytes": 21418,
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Fresh_Summer_Fes%21%21_Gold_Division_IMG_0074.jpg/500px-Fresh_Summer_Fes%21%21_Gold_Division_IMG_0074.jpg": {
+      "asset": "f27c84efe1b8787fac08.jpg",
+      "bytes": 55519,
       "content_type": "image/jpeg",
+      "mirrored_at": "2026-12-10T10:14:39+00:00",
       "pages": [
         "docs/en/人物/女优/か/く/枢木あおい.md",
         "docs/ja/人物/女优/か/く/枢木あおい.md",
         "docs/zh/人物/女优/か/く/枢木あおい.md"
       ],
-      "sha256": "fd1a554c2bc7ad1eff48418dc58ac90325c3f3cd43fd13121e0a095af6389e15"
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/fd1a554c2bc7ad1eff48.jpg"
+      ],
+      "sha256": "f27c84efe1b8787fac0808efc2938ef3143e28c0dc9d4492130e9f68c3380d59"
     },
-    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Trend_Girls_Photo_Session_%28September_14%2C_2024%29IMG_4222.jpg/250px-Trend_Girls_Photo_Session_%28September_14%2C_2024%29IMG_4222.jpg": {
-      "asset": "5b589d8b7b0b73467bc6.jpg",
-      "bytes": 23714,
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Trend_Girls_Photo_Session_%28September_14%2C_2024%29IMG_4222.jpg/500px-Trend_Girls_Photo_Session_%28September_14%2C_2024%29IMG_4222.jpg": {
+      "asset": "997ed3134460389c1280.jpg",
+      "bytes": 69377,
       "content_type": "image/jpeg",
+      "mirrored_at": "2026-12-10T10:14:39+00:00",
       "pages": [
         "docs/en/人物/女优/あ/お/推川ゆうり.md",
         "docs/ja/人物/女优/あ/お/推川ゆうり.md",
         "docs/zh/人物/女优/あ/お/推川ゆうり.md"
       ],
-      "sha256": "5b589d8b7b0b73467bc6d961f0b73f1e9918c71e7023514957d7b57dce0619ba"
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/5b589d8b7b0b73467bc6.jpg"
+      ],
+      "sha256": "997ed3134460389c128080934856d3018f6a79a43e006e6ae6a563deab2816bb"
     },
-    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Woman_walking_the_runway_in_a_striped_swimsuit.png/250px-Woman_walking_the_runway_in_a_striped_swimsuit.png": {
-      "asset": "331c4ce27dacbaa0ccc3.png",
-      "bytes": 136506,
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Woman_walking_the_runway_in_a_striped_swimsuit.png/500px-Woman_walking_the_runway_in_a_striped_swimsuit.png": {
+      "asset": "a3aa70a027621e0be4fb.png",
+      "bytes": 485547,
       "content_type": "image/png",
+      "mirrored_at": "2026-12-10T10:14:39+00:00",
       "pages": [
         "docs/en/人物/女优/あ/あ/蒼井すず.md",
         "docs/ja/人物/女优/あ/あ/蒼井すず.md",
         "docs/zh/人物/女优/あ/あ/蒼井すず.md"
       ],
-      "sha256": "331c4ce27dacbaa0ccc313826ea7d93e55fb765538ea4c9099f73704da2d0f33"
+      "replaces": [
+        "https://github.com/javwiki/javwiki.github.io/releases/download/images/331c4ce27dacbaa0ccc3.png"
+      ],
+      "sha256": "a3aa70a027621e0be4fb6e99b7ccf49fa038c355b34e5579e306f7c4cd96bb3b"
     },
     "https://upload.wikimedia.org/wikipedia/commons/1/19/Hime_Tsukino_4.jpg": {
       "asset": "2a788c519394a5a445e9.jpg",

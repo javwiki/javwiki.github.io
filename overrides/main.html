@@ -17,6 +17,14 @@
   {% if page.canonical_url %}
     <link rel="canonical" href="{{ page.canonical_url }}">
   {% endif %}
+  {% if page.meta and page.meta.thumbnail %}
+    <meta property="og:image" content="{{ page.meta.thumbnail | e }}">
+    {% if page.title %}
+    <meta property="og:image:alt" content="{{ page.title | e }}">
+    {% endif %}
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:image" content="{{ page.meta.thumbnail | e }}">
+  {% endif %}
   {% if config.plugins.llmstxt and config.plugins.llmstxt.config.enabled %}
     <link rel="describedby" href="{{ 'llms.txt' | url }}">
     {% if page.markdown_url %}
@@ -41,7 +49,11 @@
     {% endfor %}
   {% endif %}
   {% set href = config.theme.favicon | d("assets/images/favicon.png") %}
+  {% if ".svg" in href %}
+  <link rel="icon" type="image/svg+xml" href="{{ href | url }}">
+  {% else %}
   <link rel="icon" href="{{ href | url }}">
+  {% endif %}
   {% if ".svg" in href %}
   <link rel="icon" type="image/png" sizes="192x192" href="{{ 'assets/images/favicon-192.png' | url }}">
   {% endif %}

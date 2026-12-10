@@ -5,7 +5,7 @@ thumbnail: https://github.com/javwiki/javwiki.github.io/releases/download/images
 
 # JULIA
 
-<img src="https://github.com/javwiki/javwiki.github.io/releases/download/images/9466083b5a3434384c2a.jpg" alt="JULIA" class="actress-photo" style="float: right; max-width: 280px; margin-left: 20px; border-radius: 8px;" />
+<img src="https://github.com/javwiki/javwiki.github.io/releases/download/images/9466083b5a3434384c2a.jpg" width="500" height="804" alt="JULIA" class="actress-photo" style="float: right; max-width: 280px; margin-left: 20px; border-radius: 8px;" />
 
 ## 基本情報
 

@@ -10,7 +10,7 @@ thumbnail: https://github.com/javwiki/javwiki.github.io/releases/download/images
 
 # EBOD-613
 
-<img src="https://github.com/javwiki/javwiki.github.io/releases/download/images/bb7d126f0c3dc781c8ba.jpg" alt="EBOD-613" class="work-cover" style="float: right; max-width: 280px; margin-left: 20px; border-radius: 8px;" />
+<img src="https://github.com/javwiki/javwiki.github.io/releases/download/images/bb7d126f0c3dc781c8ba.jpg" width="800" height="450" alt="EBOD-613" class="work-cover" style="float: right; max-width: 280px; margin-left: 20px; border-radius: 8px;" />
 
 ## 基本信息
 

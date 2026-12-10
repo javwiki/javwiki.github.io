@@ -490,6 +490,17 @@ def check(root: Path, manifest_path: Path, repo: str, tag: str, verify: bool) ->
                         f"Asset size mismatch: {asset} "
                         f"(manifest {entry.get('bytes')}, release {assets[asset]})"
                     )
+            # Replaced assets are deliberately retained in the release for
+            # historical pages, so release-only names are reported, not
+            # failed; they should still be visible when auditing drift.
+            release_only = sorted(set(assets) - known_assets)
+            if release_only:
+                listed = ", ".join(release_only[:10])
+                suffix = ", ..." if len(release_only) > 10 else ""
+                print(
+                    f"Note: {len(release_only)} release asset(s) are not in the "
+                    f"manifest (retained replaced assets): {listed}{suffix}"
+                )
 
     used_assets = {
         url[len(base) :] for url in references if is_release_url(url, repo, tag)
