@@ -1122,6 +1122,17 @@
       ],
       "sha256": "6c59081b82fdf3be9419d015c71ac6c8b0eef141e94015f7b96ac738e9ee3935"
     },
+    "https://main.av-somurie.xyz/wp-content/uploads/2026/10/kisakiruka_rank20261027111-300x300.jpg": {
+      "asset": "ed262f4613baa25d16a4.jpg",
+      "bytes": 18484,
+      "content_type": "image/jpeg",
+      "pages": [
+        "docs/en/人物/女优/は/ひ/平手志帆梨.md",
+        "docs/ja/人物/女优/は/ひ/平手志帆梨.md",
+        "docs/zh/人物/女优/は/ひ/平手志帆梨.md"
+      ],
+      "sha256": "ed262f4613baa25d16a4bf5be48dbeebcd6f76cf65da5192f5f08e406c212f77"
+    },
     "https://mines-pro.jp/talent_images/PartsImageResize%20(5)_10890_1.jpg": {
       "asset": "54bf4f26872af9ab4c11.jpg",
       "bytes": 155152,

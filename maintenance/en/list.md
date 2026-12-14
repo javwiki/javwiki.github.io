@@ -306,6 +306,7 @@ The following entries are ordered by gojūon. See [Gojūon sorting rules](五十
 - Yuuna Himekawa
 - Yuna Hinata
 - Natsu Hinata
+- Shihori Hirate
 
 ### Fu column (ふ段)
 

@@ -9,3 +9,4 @@ This column lists actresses whose stage name begins with ひ (row は, column �
 - [Yuuna Himekawa](姫川ゆうな.md)
 - [Yuna Hinata](日向由奈.md)
 - [Natsu Hinata](ひなたなつ.md)
+- [Shihori Hirate](平手志帆梨.md)
