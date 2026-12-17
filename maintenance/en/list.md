@@ -174,6 +174,7 @@ The following entries are ordered by gojūon. See [Gojūon sorting rules](五十
 ### Shi column (し段)
 
 - Julia
+- Momose Jogasaki
 - Mirei Shinonome
 - Seri Kizuki
 - Sora Shiina
