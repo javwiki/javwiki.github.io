@@ -117,7 +117,5 @@ def test_metadata_only_thumbnail_fails_main(
         page = tmp_path / "docs" / language / "work.md"
         page.parent.mkdir(parents=True)
         page.write_text("---\nthumbnail: cover.jpg\n---\n# Work\n")
-    monkeypatch.setattr(
-        "sys.argv", ["audit_images.py", "--root", str(tmp_path)]
-    )
+    monkeypatch.setattr("sys.argv", ["audit_images.py", "--root", str(tmp_path)])
     assert main() == 1
