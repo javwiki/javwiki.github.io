@@ -26,6 +26,7 @@
 | [みんなの AV](https://www.minnano-av.com) | 日本語のAVデータベース | 女優情報、作品一覧 |
 | [Xslist](https://www.xslist.org) | 多言語対応のAVデータベース | 女優情報、作品一覧、プロダクション情報 |
 | [DMM](https://www.dmm.co.jp) | 日本のAV配信プラットフォーム | 公式の作品情報、販売数データ |
+| [老师图鉴 laoshi.ink](https://laoshi.ink/) | 中国語の公開人物図鑑（女優図鑑・「引退之後」などの欄、女優アーカイブ actor-001～326） | 職業・活動状況、引退後の公開活動、公開活動索引および各ページに記載された検証出典への手がかり。基本情報と受賞歴はウィキペディア・本人・メーカー公式情報と照合し、単独の根拠にしない |
 
 ## メーカー公式サイト
 
@@ -95,4 +96,5 @@ Wikidata:
 ```
 - <https://www.iafd.com/女優名.rme>
 - <https://javdb.com/女優名>
+- <https://laoshi.ink/actresses/actor-001>
 ```

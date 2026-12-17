@@ -26,6 +26,7 @@ The main information sources consulted when writing encyclopedia entries.
 | [みんなの AV](https://www.minnano-av.com) | Japanese AV database | Actress information, release lists |
 | [Xslist](https://www.xslist.org) | Multilingual AV database | Actress information, release lists, agency information |
 | [DMM](https://www.dmm.co.jp) | Japanese AV distribution platform | Official release information, sales data |
+| [老师图鉴 laoshi.ink](https://laoshi.ink/) | Chinese-language public-person archive (actress directory and post-retirement features; actress files actor-001–326) | Career/activity status, post-retirement public activities, the public-activity index and the verification-source leads listed on each page; cross-check basic profiles and awards against Wikipedia and official performer/studio sources, never use it as the sole basis |
 
 ## Studio official sites
 
@@ -95,4 +96,5 @@ Databases:
 ```
 - <https://www.iafd.com/女優名.rme>
 - <https://javdb.com/女優名>
+- <https://laoshi.ink/actresses/actor-001>
 ```
