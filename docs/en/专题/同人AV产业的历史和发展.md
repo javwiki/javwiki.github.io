@@ -58,6 +58,53 @@ Existing recognition can provide an initial connection with fans but does not gu
 
 Commercialization of doujin production is not a contradiction. A hobby or side business can become an ongoing enterprise and draw in established talent or capital. The central change is a reorganization of production and distribution relationships; work counts alone cannot establish that traditional studios have been replaced.
 
+## Appendix: performers who have joined doujin AV (as of 22 December 2026)
+
+Inclusion rules are as follows:
+
+1. “Joining doujin AV” is counted in four separate groups: leaving the studio system and making doujin or personal-platform work the main activity (A); joining or working in parallel while remaining with studios, including reverse movement (B); guest appearances on doujin creators' channels while still active (C); and insufficiently verified cases (D).
+2. Cases where only a fan-club page's existence is confirmed, without reciprocal verification against the performer's own official account, or where a post names no stage name and relies solely on an identification by a third party, are placed in group D and excluded from the confirmed counts.
+3. Creators who did not originate as AV performers (for example, MyFans creator Ruruton, who came from the sex-work industry) and platform founders (for example, Ai Uehara, who founded Handsome) are excluded.
+
+### A: Studio exit and doujin/platform work as the main activity (5)
+
+| No. | Performer | Date | Destination and basis | Evidence |
+| --- | --- | --- | --- | --- |
+| 1 | Ranran (formerly Seiran Igarashi) | Announced AV retirement in December 2023, then moved to MyFans | Has published on MyFans since her retirement; her page was still being updated in November 2026 | B |
+| 2 | Nanami Matsumoto (Nanamin) | Announced her “graduation” from certified AV on 12 January 2026; joined MyFans on 7 May | Active under the name Nanamin in collaboration with director Samoari | A |
+| 3 | Maria Nagai | Year of the move not stated in reporting; completed by July 2026 reporting | Founded her own company covering production management, filming, and editing, and produces other performers | A |
+| 4 | Rio Rukawa (Rukario) | Announced retirement on 5 November 2026; first MyFans work released on the 16th | Stated she would henceforth work through MyFans and social media; first work is a collaboration with Kuro | B |
+| 5 | Yuuki Hiiragi | April 2026 | Announced on social media that a doujin AV work would be her last AV activity; subsequent release records do not fully match that “final work” claim, so her current status requires her latest announcement | B |
+
+### B: Joining or parallel work without leaving studios, including reverse movement (4)
+
+| No. | Performer | Date | Destination and basis | Evidence |
+| --- | --- | --- | --- | --- |
+| 6 | Kyou Hibiki | Doujin debut in 2021; entered certified AV about three years later | The direction is reversed: she debuted in doujin first and now works in both fields, describing doujin as her main axis and certified AV as side work | A |
+| 7 | Serina Tachibana (Serinyan) | 22 January 2025 | Opened an adult fan club on MyFans; no announcement of leaving studio work has been seen | B |
+| 8 | Ayaka Muto | Announced a hiatus in November 2025; streaming on MyFans from December | Updated videos on her own MyFans account during her hiatus | B |
+| 9 | Ai Kanou | Joined after her November 2024 hiatus announcement; returned to studios in September 2026 | During her hiatus she ran a Fantia fan club, linked MyFans posts from her own X account, and reportedly co-appeared with popular creator BGC_mug; she is now a DAHLIA exclusive | B (co-appearance detail C) |
+
+### C: Active performers guesting on doujin creator channels (1)
+
+| No. | Performer | Date | Destination and basis | Evidence |
+| --- | --- | --- | --- | --- |
+| 10 | Sakura Kurumi | December 2026 | Guest co-appearance on creator Retsu's MyFans channel (the post headline explicitly says “active popular performer”); studio releases continued in the same month, so this is not a transfer | A |
+
+### D: Unverified — excluded from confirmed counts (7)
+
+| No. | Performer | Verification status |
+| --- | --- | --- |
+| 11 | Yumi Kazama | MyFans page existence confirmed (checked November 2026); reciprocal link to her own social media not verified |
+| 12 | Mion Hazuki | Same; her page describes her as a J-cup AV performer |
+| 13 | Maron Natsuki | Same; her page describes her as a sexy performer |
+| 14 | Ema Futaba | Same; her page is the “Ema Futaba official fan club” |
+| 15 | Sawa Nonoka | Same; her page describes her as a former CA AV performer |
+| 16 | Marina Ikeda | Same; her page describes her as a newhalf AV performer and model |
+| 17 | Momose Jogasaki | The figure in a 14 December 2026 MyFans post by creator Netorishi-tachi was identified by a data provider as her; the post gives no stage name, its promotional measurements conflict with Madonna's official profile, and there is no official corroboration |
+
+**Totals**: 10 confirmed entrants (A5 + B4 + C1) and 7 unverified cases (D). This table covers cases verifiable from public reporting and account checks; it is not an exhaustive census. The many renamed and guest performers on MyFans have not been individually verified, so the table cannot be used to estimate the number of performers who have transferred. Evidence grades: A = major reporting or the original announcement/post; B = an encyclopedia entry quoting the performer's own announcement, the performer's own account, or a page-existence check; C = a forum report or a one-sided identification. [Retsu's MyFans post: Sakura Kurumi](https://myfans.jp/posts/25820570-fac7-45db-a8a7-a01f14e94e77), [Netorishi-tachi's MyFans post: the Jogasaki identification](https://myfans.jp/posts/a0756694-c84f-4859-bc9c-c1982cdafaa8), [Madonna official performer page: Momose Jogasaki](https://madonna-av.com/actress/detail/856362), [Ai Kanou's Japanese Wikipedia entry](https://ja.wikipedia.org/wiki/%E5%8F%B6%E6%84%9B), [Ai Kanou's Fantia fan club](https://fantia.jp/fanclubs/492809), [MyFans performer list aggregation (updated 27 November 2026)](https://wp496014.wpx.jp/myfans-av-actress-official-creators-list)
+
 ## Since 2022: law and platform rules shape development
 
 Japan's AV performer protection law took effect in 2022, and the Cabinet Office notes that individual productions can fall within its scope. “Doujin” is not an automatic exemption: covered works must meet contracting, filming, and publication rules. See [Effects of Japan's AV performer protection law](AV新法的影响.md) for detail. [Cabinet Office: individual production and performer protection](https://www.gender.go.jp/policy/no_violence/avjk/index.html)
@@ -72,7 +119,7 @@ Law, industry self-regulation, platform terms, and payment-provider conditions a
 
 Comparing doujin and commercial performance income requires separating individual appearance fees, account sales, platform settlements, team allocations, and profit after production costs. A larger share for one performer does not establish higher average earnings for everyone. Total platform membership is likewise not the number of paying doujin AV customers.
 
-As of the source review on **10 November 2026**, the sources document physical and digital distribution coexisting, subscription businesses, social-media connections, and participation by commercial talent. They do not provide consistent statistics for calculating the entire market's size. Development is not simply disintermediation: as some traditional distribution functions diminish, platforms, payments, promotion, and operating teams deserve greater attention.
+As of the source review on **22 December 2026**, the sources document physical and digital distribution coexisting, subscription businesses, social-media connections, and participation by commercial talent. They do not provide consistent statistics for calculating the entire market's size. Development is not simply disintermediation: as some traditional distribution functions diminish, platforms, payments, promotion, and operating teams deserve greater attention.
 
 Further observation can ask whether creators sustain paying audiences, whether performers control permissions and earnings, and how platform and payment changes affect continuing distribution. These questions explain the business more effectively than unverified claims that everyone earns highly or that it has surpassed all commercial AV.
 
