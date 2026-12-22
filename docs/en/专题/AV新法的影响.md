@@ -74,5 +74,6 @@ As of the source review on **10 November 2026**, the cited material establishes 
 - [Actress income](女优收入.md)
 - [AV actresses and overseas “work”](AV女优海外打工.md)
 - [Life after retiring from AV](退役女优的生活.md)
+- [Actresses' right to withdraw works after retirement](女优退役下架作品权.md)
 - [Talent agencies](../产业/经纪公司/index.md)
 - [History and development of the doujin AV industry](同人AV产业的历史和发展.md)
