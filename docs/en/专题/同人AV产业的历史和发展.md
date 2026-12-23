@@ -62,7 +62,7 @@ Commercialization of doujin production is not a contradiction. A hobby or side b
 
 Inclusion rules are as follows:
 
-1. “Joining doujin AV” is counted in four separate groups: leaving the studio system and making doujin or personal-platform work the main activity (A); joining or working in parallel while remaining with studios, including reverse movement (B); guest appearances on doujin creators' channels while still active (C); and insufficiently verified cases (D).
+1. “Joining doujin AV” is counted in four separate groups: leaving the studio system and making doujin or personal-platform work the main activity (A); joining or working in parallel while remaining with studios, including reverse movement (B); guest appearances under a public stage name on doujin creators' channels without transferring (C); and insufficiently verified cases (D).
 2. Cases where only a fan-club page's existence is confirmed, without reciprocal verification against the performer's own official account, or where a post names no stage name and relies solely on an identification by a third party, are placed in group D and excluded from the confirmed counts.
 3. Creators who did not originate as AV performers (for example, MyFans creator Ruruton, who came from the sex-work industry) and platform founders (for example, Ai Uehara, who founded Handsome) are excluded.
 
@@ -70,7 +70,7 @@ Inclusion rules are as follows:
 
 | No. | Performer | Date | Destination and basis | Evidence |
 | --- | --- | --- | --- | --- |
-| 1 | Ranran (formerly Seiran Igarashi) | Announced AV retirement in December 2023, then moved to MyFans | Has published on MyFans since her retirement; her page was still being updated in November 2026 | B |
+| 1 | Ranran (formerly Seiran Igarashi) | Posting on MyFans from February 2022; continued the channel after announcing her AV retirement in December 2023 | Her own MyFans channel @ranrannoran (linked directly from her Instagram link page); as of 23 December 2026 it held 1,078 posts (626 videos, 451 images), at about 19 posts a month, with the latest post on 18 December 2026 | A |
 | 2 | Nanami Matsumoto (Nanamin) | Announced her “graduation” from certified AV on 12 January 2026; joined MyFans on 7 May | Active under the name Nanamin in collaboration with director Samoari | A |
 | 3 | Maria Nagai | Year of the move not stated in reporting; completed by July 2026 reporting | Founded her own company covering production management, filming, and editing, and produces other performers | A |
 | 4 | Rio Rukawa (Rukario) | Announced retirement on 5 November 2026; first MyFans work released on the 16th | Stated she would henceforth work through MyFans and social media; first work is a collaboration with Kuro | B |
@@ -85,25 +85,46 @@ Inclusion rules are as follows:
 | 8 | Ayaka Muto | Announced a hiatus in November 2025; streaming on MyFans from December | Updated videos on her own MyFans account during her hiatus | B |
 | 9 | Ai Kanou | Joined after her November 2024 hiatus announcement; returned to studios in September 2026 | During her hiatus she ran a Fantia fan club, linked MyFans posts from her own X account, and reportedly co-appeared with popular creator BGC_mug; she is now a DAHLIA exclusive | B (co-appearance detail C) |
 
-### C: Active performers guesting on doujin creator channels (1)
+### C: Performers guesting under public stage names on doujin creator channels, without transferring (20)
+
+Many of these come from the MyFans channel of creator Retsu (Retsu_dao, X @retsu_dao8). Since 2025 Retsu has run an “actresses, up close” series with a separate performer plan (50 posts when checked on 2 December 2026, with about four added monthly); each collaboration below was published on Retsu's official channel with the performer's public stage name in the post headline.[Tokyo Yabai: Retsu performer-collaboration column](https://tokyoyabai.com/column/retsu-actress-list/) Collaborations with amateurs or influencers appearing without a public stage name, and cases whose exact stage name cannot be confirmed, are excluded from this group.
 
 | No. | Performer | Date | Destination and basis | Evidence |
 | --- | --- | --- | --- | --- |
-| 10 | Sakura Kurumi | December 2026 | Guest co-appearance on creator Retsu's MyFans channel (the post headline explicitly says “active popular performer”); studio releases continued in the same month, so this is not a transfer | A |
+| 10 | Yuri Kirika (桐香ゆうり) | September 2025 | Included in Retsu's performer plan; the official post headline gives her stage name | A |
+| 11 | Mayu Hazuki (葉月まゆ) | October 2025 | Included in Retsu's performer plan; the official post headline gives her stage name | A |
+| 12 | Kyoka Tachibana (橘京花) | October 2025 | Included in Retsu's performer plan (the official post headline cites her TikTok video reaching five million views); the stage name is a public one | A |
+| 13 | Momo Shiraishi (白石もも) | November 2025 | Included in Retsu's performer plan; the official post headline gives her stage name | A |
+| 14 | Sui Usami (宇佐美すい) | November 2025 | Included in Retsu's performer plan; the official post headline gives her stage name | A |
+| 15 | Noa Hazuki (羽月乃蒼) | December 2025 | Included in Retsu's performer plan; the official post headline gives her stage name | A |
+| 16 | Rika Aimi (逢見リカ) | December 2025 | Included in Retsu's performer plan; the official post headline identifies her as a “star of the strip-show world and AV performer” | A |
+| 17 | Ichika Mogami (最上一花) | January 2026 | Included in Retsu's performer plan; the official post headline gives her stage name. Her identity is independently corroborated by another creator's real-name collaboration post | A |
+| 18 | [Nozomi Arimura](../人物/女优/あ/あ/有村のぞみ.md) | June 2026 | Included in Retsu's performer plan (the official post headline calls her a “popular performer”), including a sample post and the full post | A |
+| 19 | [Shiori Yorimoto](../人物/女优/や/よ/依本しおり.md) | June 2026 | Retsu's official posts headline her stage name (some posts write a variant kanji, apparently a typo) | A |
+| 20 | [Sui Tsukinoe](../人物/女优/た/つ/月野江すい.md) | July 2026 | Included in Retsu's performer plan; the official post headline gives her stage name | A |
+| 21 | [Karin Kitaoka](../人物/女优/か/き/北岡果林.md) | July 2026 | Included in Retsu's performer plan; the official post headline gives her stage name | A |
+| 22 | [Kanna Misaki](../人物/女优/ま/み/美咲かんな.md) | August 2026 | Included in Retsu's performer plan; the official post headline calls her a “legendary performer” | A |
+| 23 | [Misao Oguri](../人物/女优/あ/お/小栗操.md) | August 2026 | Retsu's official post headlines her stage name | A |
+| 24 | Rinne Mochizuki (望月りんね) | August 2026 | Retsu's official post headlines her stage name | A |
+| 25 | Serina Arata (新セリナ, formerly Momo Aoki) | August 2026 | Retsu's official post headlines her stage name; that name is confirmed as an AV performer's stage name (she debuted at SODstar as Momo Aoki), and the post describes her former synchronized-swimming career | A |
+| 26 | [AIKA](../人物/女优/あ/あ/AIKA.md) | 24 October 2026 | Included in Retsu's performer plan (the official post headline calls her a “legendary gyaru”); confirmed present in the plan's catalogue | A |
+| 27 | [Shiori Kuraki](../人物/女优/か/く/倉木しおり.md) | November 2026 | Included in Retsu's performer plan; the official post headline gives her stage name | A |
+| 28 | [Kaho Hanamori](../人物/女优/は/は/花守夏歩.md) | December 2026 | Included in Retsu's performer plan; the official post headline gives her stage name and notes the collaboration came about at fans' request | A |
+| 29 | [Sakura Kurumi](../人物/女优/か/く/胡桃さくら.md) | December 2026 | Guest co-appearance on creator Retsu's MyFans channel (the post headline explicitly says “active popular performer”); studio releases continued in the same month, so this is not a transfer | A |
 
 ### D: Unverified — excluded from confirmed counts (7)
 
 | No. | Performer | Verification status |
 | --- | --- | --- |
-| 11 | Yumi Kazama | MyFans page existence confirmed (checked November 2026); reciprocal link to her own social media not verified |
-| 12 | Mion Hazuki | Same; her page describes her as a J-cup AV performer |
-| 13 | Maron Natsuki | Same; her page describes her as a sexy performer |
-| 14 | Ema Futaba | Same; her page is the “Ema Futaba official fan club” |
-| 15 | Sawa Nonoka | Same; her page describes her as a former CA AV performer |
-| 16 | Marina Ikeda | Same; her page describes her as a newhalf AV performer and model |
-| 17 | Momose Jogasaki | The figure in a 14 December 2026 MyFans post by creator Netorishi-tachi was identified by a data provider as her; the post gives no stage name, its promotional measurements conflict with Madonna's official profile, and there is no official corroboration |
+| 30 | Yumi Kazama | MyFans page existence confirmed (checked November 2026); reciprocal link to her own social media not verified |
+| 31 | Mion Hazuki | Same; her page describes her as a J-cup AV performer |
+| 32 | Maron Natsuki | Same; her page describes her as a sexy performer |
+| 33 | Ema Futaba | Same; her page is the “Ema Futaba official fan club” |
+| 34 | Sawa Nonoka | Same; her page describes her as a former CA AV performer |
+| 35 | Marina Ikeda | Same; her page describes her as a newhalf AV performer and model |
+| 36 | Momose Jogasaki | The figure in a 14 December 2026 MyFans post by creator Netorishi-tachi was identified by a data provider as her; the post gives no stage name, its promotional measurements conflict with Madonna's official profile, and there is no official corroboration |
 
-**Totals**: 10 confirmed entrants (A5 + B4 + C1) and 7 unverified cases (D). This table covers cases verifiable from public reporting and account checks; it is not an exhaustive census. The many renamed and guest performers on MyFans have not been individually verified, so the table cannot be used to estimate the number of performers who have transferred. Evidence grades: A = major reporting or the original announcement/post; B = an encyclopedia entry quoting the performer's own announcement, the performer's own account, or a page-existence check; C = a forum report or a one-sided identification. [Retsu's MyFans post: Sakura Kurumi](https://myfans.jp/posts/25820570-fac7-45db-a8a7-a01f14e94e77), [Netorishi-tachi's MyFans post: the Jogasaki identification](https://myfans.jp/posts/a0756694-c84f-4859-bc9c-c1982cdafaa8), [Madonna official performer page: Momose Jogasaki](https://madonna-av.com/actress/detail/856362), [Ai Kanou's Japanese Wikipedia entry](https://ja.wikipedia.org/wiki/%E5%8F%B6%E6%84%9B), [Ai Kanou's Fantia fan club](https://fantia.jp/fanclubs/492809), [MyFans performer list aggregation (updated 27 November 2026)](https://wp496014.wpx.jp/myfans-av-actress-official-creators-list)
+**Totals**: 29 confirmed entrants (A5 + B4 + C20) and 7 unverified cases (D). This table covers cases verifiable from public reporting and account checks; it is not an exhaustive census. Retsu's performer plan still contains collaboration posts whose public stage names have not been individually verified, and the many renamed and guest performers on MyFans have not been individually verified either, so the table cannot be used to estimate the number of performers who have transferred. Evidence grades: A = major reporting or the original announcement/post, checked against official-channel post headlines and plan catalogue inclusion; B = an encyclopedia entry quoting the performer's own announcement, the performer's own account, or a page-existence check; C = a forum report or a one-sided identification. [Retsu's MyFans post: Sakura Kurumi](https://myfans.jp/posts/25820570-fac7-45db-a8a7-a01f14e94e77), [Netorishi-tachi's MyFans post: the Jogasaki identification](https://myfans.jp/posts/a0756694-c84f-4859-bc9c-c1982cdafaa8), [Madonna official performer page: Momose Jogasaki](https://madonna-av.com/actress/detail/856362), [Ai Kanou's Japanese Wikipedia entry](https://ja.wikipedia.org/wiki/%E5%8F%B6%E6%84%9B), [Ai Kanou's Fantia fan club](https://fantia.jp/fanclubs/492809), [MyFans performer list aggregation (updated 27 November 2026)](https://wp496014.wpx.jp/myfans-av-actress-official-creators-list), [Tokyo Yabai: Retsu performer-collaboration column](https://tokyoyabai.com/column/retsu-actress-list/), [SPLASH ON: roundup of Retsu's public-name collaborators](https://splash-on.com/creator/retsu-dao8/articles/who-is-retsu-dao8), [OshiScope: Ranran's MyFans channel data](https://oshiscope.com/c/ranrannoran/)
 
 ## Since 2022: law and platform rules shape development
 
